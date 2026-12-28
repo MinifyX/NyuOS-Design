@@ -1,0 +1,29 @@
+NyuOS-Logo
+
+Welche Datei?
+  zeichen/      nur der Ring, z. B. als Profilbild oder wenn der Name danebensteht
+  schriftzug/   Ring mit Namen daneben, die übliche Fassung
+  gestapelt/    Ring über dem Namen, wo es eher hoch als breit ist
+  app-icon/     auf Kachel, mit runden Ecken oder randlos (für Stellen, die selbst abrunden), dazu nyuos.ico
+  favicon/      für Webseiten; favicon.svg wechselt mit dem dunklen Modus
+
+SVG bleibt in jeder Größe scharf. PNG hat einen durchsichtigen Hintergrund, die Zahl ist die Breite in Punkten.
+"farbig-auf-hell" und "farbig-auf-dunkel" sind die normalen Fassungen. "schwarz" und "weiss" sind für einfarbigen
+Druck, Gravur und Stempel.
+
+Farben
+  Ring auf hell   #1B1A1F
+  Ring auf dunkel #FFFFFF
+  Bogen           #FF4D8D  #FF9A3C  #FFD93B  #3DDC84  #38B6FF  #9B5CFF
+
+Bitte beachten
+  Rundherum so viel Platz lassen, wie der Punkt in der Mitte breit ist.
+  Zeichen nicht unter 16, Schriftzug nicht unter 80 Punkten Breite.
+  Nicht verzerren, drehen oder den Bogen anders färben. Einfarbig nur mit den Dateien dafür.
+
+Für die Webseite
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+Der Name ist in UwU Sans Bold gesetzt und schon in Umrisse umgewandelt, die Schrift muss nicht installiert sein.

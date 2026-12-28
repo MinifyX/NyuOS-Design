@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NyuOS-Design</title>
+<link rel="icon" href="logo/favicon/favicon.svg">
+<link rel="stylesheet" href="farben.css">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; overflow-x: hidden; background: var(--canvas); color: var(--ink); font: 16px/1.55 var(--font); }
+main { max-width: 1200px; margin: 0 auto; padding: 0 32px 96px; }
+header { display: grid; grid-template-columns: 1fr 340px; align-items: center; gap: 48px; padding: 72px 0 56px; }
+h1 { font-size: 64px; line-height: 1.05; letter-spacing: -.02em; margin: 0 0 16px; }
+h2 { font-size: 28px; line-height: 1.2; margin: 80px 0 8px; }
+p { margin: 0 0 24px; max-width: 62ch; color: var(--muted); }
+header p { font-size: 19px; }
+canvas { width: 600px; height: 600px; margin: -130px; display: block; cursor: pointer; }
+img { display: block; max-width: 100%; }
+.shot { border-radius: 12px; border: 1px solid var(--border); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.marks { display: grid; grid-template-columns: 1fr 1fr; border-radius: 12px; overflow: hidden; }
+.marks div { display: flex; align-items: center; justify-content: center; gap: 48px; height: 200px; background: #fff; }
+.marks div + div { background: var(--terminal); }
+.marks img:first-child { height: 96px; }
+.marks img + img { height: 52px; }
+.swatches { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px 12px; }
+.swatches i { display: block; height: 72px; border-radius: 8px; border: 1px solid rgb(27 26 31 / .12); margin-bottom: 8px; }
+.swatches b, .swatches span { display: block; font-size: 14px; line-height: 1.4; }
+.swatches span { color: var(--muted); }
+.rainbow { display: flex; gap: 12px; margin-top: 32px; }
+.rainbow i { width: 28px; height: 28px; border-radius: 50%; }
+.type div { padding: 20px 0; border-top: 1px solid var(--border); font-size: 40px; line-height: 1.2; }
+.type div + div { font-family: var(--font-console); font-size: 30px; }
+.type small { display: block; font: 14px/1.6 var(--font); color: var(--muted); }
+.title { display: flex; align-items: center; height: 31px; background: #fff; border: 1px solid var(--border); border-radius: 12px 12px 0 0; padding-left: 12px; font-size: 13px; overflow: hidden; }
+.title span { flex: 1; }
+.title svg { width: 31px; height: 31px; padding: 10px; fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.back { color: var(--muted); }
+.walls { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.walls img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; }
+.walls figure { margin: 0; font-size: 14px; } .walls figcaption { margin-top: 6px; }
+@media (max-width: 760px) {
+  main { padding: 0 20px 64px; }
+  header, .two, .marks { grid-template-columns: 1fr; }
+  header { padding: 32px 0; gap: 24px; } h1 { font-size: 44px; }
+  header canvas { width: 400px; height: 400px; margin: -90px; order: -1; }
+  .swatches { grid-template-columns: repeat(3, 1fr); } .walls { grid-template-columns: 1fr 1fr; }
+  .type div { font-size: 28px; } .type div + div { font-size: 20px; }
+}
+</style>
+<main>
+<header>
+  <div><h1>So sieht NyuOS aus</h1><p>Das System ist ruhig und grau, die Farbe steckt in kleinen Dingen. Klick das Logo ruhig mal an.</p></div>
+  <canvas id="ring" width="680" height="680" role="img" aria-label="Logo von NyuOS"></canvas>
+</header>
+<div class="two">
+  <img class="shot" src="bilder/fenster.png" alt="Schreibtisch mit Konsole und Einstellungen">
+  <img class="shot" src="bilder/startmenue.png" alt="Schreibtisch mit offenem Startmenü">
+  <img class="shot" src="bilder/frage.png" alt="Frage der Firewall, mit der Tastatur bedient">
+  <img class="shot" src="bilder/netzwerk.png" alt="Einstellungen, Seite Netzwerk mit beiden Listen">
+  <img class="shot" src="bilder/zeitzone.png" alt="Einstellungen, Suche nach der Zeitzone mit acht Treffern">
+  <img class="shot" src="bilder/speicher.png" alt="Einstellungen, Seite Speicher mit Balken und Baum">
+  <img class="shot" src="bilder/systemmonitor.png" alt="Systemmonitor, Bereich Apps">
+  <img class="shot" src="bilder/dateien.png" alt="Dateien mit offenem Menü">
+  <img class="shot" src="bilder/administratorrechte.png" alt="Karte „Administratorrechte geben?“ mit Feld für die PIN vor dunklem Schreibtisch">
+</div>
+
+<h2>Logo</h2>
+<p>Ein offener Ring mit einem Punkt. Rundherum bleibt so viel frei, wie der Punkt breit ist. Nicht verzerren, kippen oder umfärben.</p>
+<div class="marks"><div><img src="logo/zeichen/nyuos-zeichen-farbig-auf-hell.svg" alt="Zeichen"><img src="logo/schriftzug/nyuos-schriftzug-farbig-auf-hell.svg" alt="Schriftzug"></div><div><img src="logo/zeichen/nyuos-zeichen-farbig-auf-dunkel.svg" alt="Zeichen"><img src="logo/schriftzug/nyuos-schriftzug-farbig-auf-dunkel.svg" alt="Schriftzug"></div></div>
+
+<h2>Farben</h2>
+<p>Fast alles ist grau. Der Regenbogen gehört nur auf kleine gezeichnete Dinge, nie auf Flächen, Text oder Knöpfe.</p>
+<div class="swatches" id="colors"></div>
+<div class="rainbow" role="img" aria-label="Die sechs Farben des Regenbogens"><i style="background:#ff4d8d"></i><i style="background:#ff9a3c"></i><i style="background:#ffd93b"></i><i style="background:#3ddc84"></i><i style="background:#38b6ff"></i><i style="background:#9b5cff"></i></div>
+
+<h2>Schrift</h2>
+<p>Beide sind frei und liegen im Ordner <code>schriften</code>.</p>
+<div class="type">
+  <div>Zwölf Boxkämpfer jagen Viktor<small>UwU Sans für alles, Text 14, Titelleisten und Statuszeilen 13</small></div>
+  <div>C:\&gt; dir /b Programme<small>UwU Console in der Konsole</small></div>
+</div>
+
+<h2>Fensterzeichen</h2>
+<p>Das Zeichen selbst trägt die Farbe, ohne Kreis dahinter. Im Hintergrund sind alle drei grau.</p>
+<div class="two">
+  <div class="title"><span>Fenster vorn</span><svg viewBox="0 0 11 11" stroke="#e59a00"><path d="M1 5.5h9"/></svg><svg viewBox="0 0 11 11" stroke="#1fae58"><rect x="1" y="1" width="9" height="9" rx="1.5"/></svg><svg viewBox="0 0 11 11" stroke="#ee3f46"><path d="M1 1l9 9M10 1l-9 9"/></svg></div>
+  <div class="title back"><span>Fenster im Hintergrund</span><svg viewBox="0 0 11 11" stroke="#8b8a93"><path d="M1 5.5h9"/></svg><svg viewBox="0 0 11 11" stroke="#8b8a93"><rect x="1" y="1" width="9" height="9" rx="1.5"/></svg><svg viewBox="0 0 11 11" stroke="#8b8a93"><path d="M1 1l9 9M10 1l-9 9"/></svg></div>
+</div>
+
+<h2>Felder und Assistenten</h2>
+<p>Gewählt ist gefüllt, heute hat einen Rahmen. Der Fokus zeigt sich am stärkeren Rand.</p>
+<div class="two">
+  <img class="shot" src="bilder/felder.png" alt="Datumsfeld mit offenem Kalender, Uhrzeit, IP-Adresse und Tastenkürzel">
+  <img class="shot" src="bilder/bedienelemente.png" alt="Bäume mit Symbolen und Kästchen, verschiebbare Leisten und ein Knopf zum Blättern">
+  <img class="shot" src="bilder/assistent.png" alt="Assistent mit Titel, Erklärung und den Knöpfen Zurück, Weiter und Abbrechen">
+  <img class="shot" src="bilder/ziehen.png" alt="Ein Eintrag wird im Baum auf einen Ordner gezogen, sein Name hängt als Karte unter der Maus">
+</div>
+
+<h2>Mauszeiger</h2>
+<p>Dunkle Tinte mit weißem Rand. Beim Warten dreht sich das Logo.</p>
+<img class="shot" src="bilder/zeiger.webp" alt="Alle 17 Mauszeiger auf hellem und dunklem Grund">
+
+<h2>Hintergründe</h2>
+<p>„Ring hell“ ist die Vorgabe. Alle Motive gibt es auch für Ultrawide und MacBook.</p>
+<div class="walls">
+  <figure><img src="bilder/ring-hell.webp" alt=""><figcaption>Ring hell</figcaption></figure>
+  <figure><img src="bilder/ring-dunkel.webp" alt=""><figcaption>Ring dunkel</figcaption></figure>
+  <figure><img src="bilder/ring-nacht.webp" alt=""><figcaption>Ring Nacht</figcaption></figure>
+  <figure><img src="bilder/ring-rosa.webp" alt=""><figcaption>Ring rosa</figcaption></figure>
+  <figure><img src="bilder/mondnacht.webp" alt=""><figcaption>Mondnacht</figcaption></figure>
+</div>
+</main>
+<script type="module">
+import { ring } from "./bewegung/ring.js";
+ring(document.getElementById("ring"), { pad: 0.616 });
+const names = ["canvas", "surface", "elevated", "hairline", "border", "faint", "control", "muted", "accent", "ink", "terminal", "danger"];
+const style = getComputedStyle(document.documentElement);
+document.getElementById("colors").innerHTML = names.map(name => {
+  const value = style.getPropertyValue("--" + name).trim();
+  return `<div><i style="background:${value}"></i><b>${name}</b><span>${value}</span></div>`;
+}).join("");
+</script>
+</html>
