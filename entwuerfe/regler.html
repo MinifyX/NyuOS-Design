@@ -52,14 +52,18 @@ const kurve = t => t >= 1 ? 1 : 1 - (1 - t) ** 3;
 // Farbe im Kreis, 1 ist von einer zur nächsten
 const ZAHLEN = BUNT.map(eine => [1, 3, 5].map(i => parseInt(eine.slice(i, i + 2), 16)));
 const farbe = wo => `rgb(${ZAHLEN[Math.floor(wo) % 6].map((eins, i) => Math.round(eins + (ZAHLEN[(Math.floor(wo) + 1) % 6][i] - eins) * (wo % 1)))})`;
-// Vier Hinweistöne zur Wahl. Jeder Teil: Tonhöhe am Anfang und am Ende, wie lange sie gleitet, Stärke, wie schnell er ausklingt
+// Hinweistöne zur Wahl. Ein Tropfen ist ein kurzes, fallendes Plopp, danach eine Luftblase, deren Ton steigt.
+// Jeder Teil: Beginn, Tonhöhe am Anfang und am Ende, wie lange sie gleitet, Stärke, wie schnell er ausklingt
 const TOENE = {
-  Tropfen: [[420, 880, .05, 1, .055], [840, 1760, .05, .12, .03]],
-  Holz: [[523, 523, 0, 1, .1], [2093, 2093, 0, .22, .025], [5230, 5230, 0, .05, .008]],
-  Plopp: [[330, 165, .04, 1, .05], [660, 330, .03, .25, .02]],
-  Glas: [[1047, 1047, 0, .6, .22], [2890, 2890, 0, .12, .1], [1570, 1570, 0, .2, .16]],
+  'Plopp': [[0, 330, 165, 0.04, 1.316, 0.05], [0, 660, 330, 0.03, 0.329, 0.02]],
+  'Tiefer Tropfen': [[0, 300, 190, 0.018, 0.818, 0.014], [0.016, 250, 560, 0.11, 1.169, 0.05]],
+  'Runder Tropfen': [[0, 340, 200, 0.02, 0.8, 0.016], [0.018, 340, 760, 0.1, 0.9, 0.045]],
+  'Heller Tropfen': [[0, 420, 260, 0.015, 0.532, 0.012], [0.014, 560, 1250, 0.08, 0.709, 0.032]],
+  'Doppeltropfen': [[0, 340, 200, 0.02, 0.835, 0.016], [0.018, 340, 720, 0.09, 0.939, 0.04], [0.125, 520, 1100, 0.07, 0.365, 0.028]],
+  'Blase': [[0, 210, 470, 0.13, 1.263, 0.07], [0.01, 420, 900, 0.12, 0.152, 0.03]],
+  'In der Höhle': [[0, 340, 200, 0.02, 0.791, 0.016], [0.018, 330, 720, 0.1, 0.89, 0.05], [0.09, 335, 730, 0.1, 0.237, 0.07], [0.19, 330, 715, 0.1, 0.129, 0.09], [0.3, 330, 710, 0.1, 0.059, 0.1]]
 };
-let ton, welcher = 'Tropfen';
+let ton, welcher = 'Runder Tropfen';
 function hinweis(anteil) {
   ton ||= new AudioContext();
   ton.resume();
@@ -67,17 +71,17 @@ function hinweis(anteil) {
   weich.type = 'lowpass';
   weich.frequency.value = 5000;
   weich.connect(ton.destination);
-  for (const [von, bis, gleitet, stark, klingt] of TOENE[welcher]) {
-    const quelle = ton.createOscillator(), laut = ton.createGain(), hoch = Math.max(.00001, .3 * stark * anteil * anteil);
-    quelle.frequency.setValueAtTime(von, jetzt);
-    if (gleitet) quelle.frequency.exponentialRampToValueAtTime(bis, jetzt + gleitet);
+  for (const [spaeter, von, bis, gleitet, stark, klingt] of TOENE[welcher]) {
+    const los = jetzt + spaeter, quelle = ton.createOscillator(), laut = ton.createGain(), hoch = Math.max(.00001, .3 * stark * anteil * anteil);
+    quelle.frequency.setValueAtTime(von, los);
+    quelle.frequency.exponentialRampToValueAtTime(bis, los + gleitet);
     // In 4 ms auf voller Höhe, sonst knackt es.
-    laut.gain.setValueAtTime(0, jetzt);
-    laut.gain.linearRampToValueAtTime(hoch, jetzt + .004);
-    laut.gain.setTargetAtTime(0, jetzt + .004, klingt);
+    laut.gain.setValueAtTime(0, los);
+    laut.gain.linearRampToValueAtTime(hoch, los + .004);
+    laut.gain.setTargetAtTime(0, los + .004, klingt);
     quelle.connect(laut).connect(weich);
-    quelle.start(jetzt);
-    quelle.stop(jetzt + klingt * 9);
+    quelle.start(los);
+    quelle.stop(los + klingt * 9);
   }
 }
 const wahl = document.getElementById('toene');
