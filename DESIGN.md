@@ -272,6 +272,7 @@ Bewegung antwortet auf etwas, das jemand getan hat, oder zeigt, dass gewartet wi
 **Schnell los, sanft ans Ziel.** Nichts bewegt sich gleichförmig. Jede Bewegung mit einem Ziel fängt sofort schnell an, wird immer langsamer und kommt genau und sanft an. Die Kurve dafür ist `cubic-bezier(0.16, 1, 0.3, 1)`, in `farben.css` heißt sie `--ease`. Das gilt für Regler, Knöpfe, Ladebalken, Aufklappen und alles, was neu dazukommt.
 
 - Was Schwung hat, darf am Ende ein kleines Stück überschwingen, zum Beispiel Uhr und Ring beim Anmelden.
+- Läuft Farbe über einen langen Weg, geht es ruhiger: `cubic-bezier(0.33, 1, 0.68, 1)`, in `farben.css` heißt sie `--ease-long`. Sonst ist sie vorbei, bevor man hinsieht.
 - Gleichmäßig läuft nur, was kein Ziel hat, zum Beispiel das Logo beim Warten.
 - Beim Schließen darf es andersherum gehen, erst langsam und dann schnell weg.
 
@@ -279,10 +280,12 @@ Bewegung antwortet auf etwas, das jemand getan hat, oder zeigt, dass gewartet wi
 
 Wunsch vom 29.12.2026, wird gerade gebaut. Klickbar: [Regler und Ladebalken](entwuerfe/regler.html).
 
-- **Loslassen:** Über den gefüllten Teil läuft einmal ein Regenbogen, 900 ms lang. Er läuft dorthin, wohin der Regler bewegt wurde, nach links oder nach rechts. Ein einfacher Klick reicht dafür auch. Hat ein Regler eine eigene Farbe, zieht der Regenbogen durch, danach ist die Farbe wieder da.
+- **Loslassen:** Über den gefüllten Teil läuft einmal ein Regenbogen, 900 ms lang. Er läuft dorthin, wohin der Regler bewegt wurde, nach links oder nach rechts. Hat ein Regler eine eigene Farbe, zieht der Regenbogen durch, danach ist die Farbe wieder da.
+- **Nur angeklickt:** Verändert der Klick nichts, laufen vom Knopf zwei bunte Wellen nach beiden Seiten. Sie werden kleiner und verebben nach 84 Punkten, bis ans Ende laufen sie nicht.
+- **Ziehen:** Der Regler folgt der Maus, bis die Taste losgelassen wird, auch wenn sie dabei weit nach oben, unten oder aus dem Fenster fährt. Wer den Knopf neben der Mitte trifft, verschiebt ihn dadurch nicht.
 - **Knopf:** Unter dem Zeiger wird der Rand dunkler. Angefasst wächst er auf 130 % und bekommt einen kräftigen dunklen Rand, losgelassen geht er zurück, beides in 220 ms.
 - **Lautstärke:** Beim Loslassen kommt ein kurzer Hinweiston, genau so laut wie eingestellt. Bei einem Programm oder Kanal ist er so laut, wie dieses Programm jetzt klingt. Stumm bleibt still.
-- **Ladebalken** gleiten in 700 ms zum neuen Stand und zeigen nie mehr, als wirklich geschafft ist. Auch beim Installieren gibt es einen Balken, nicht nur Text.
+- **Ladebalken** laufen in einem Zug. Kommt ein neuer Stand, behält der Balken seinen Schwung und fährt nicht jedes Mal neu an, sonst ruckelt er. Nur am Ende rollt er sanft aus. Er zeigt nie mehr, als wirklich geschafft ist. Auch beim Installieren gibt es einen Balken, nicht nur Text.
 - **Weniger Bewegung:** Regenbogen und Gleiten entfallen. Der Knopf zeigt weiter, dass er angefasst ist.
 
 ### Weitere Bewegungen

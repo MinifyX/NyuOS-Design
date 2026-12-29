@@ -12,26 +12,29 @@ main{width:min(420px,calc(100vw - 32px));padding:24px 0}
 h1{font-size:17px;margin:0 0 12px}
 .karte{background:#fff;border:1px solid #d9d9df;border-radius:12px;padding:12px 14px;margin-bottom:10px}
 .zeile{display:flex;align-items:center;gap:12px}
-.regler{position:relative;flex:1;height:32px;touch-action:none;cursor:pointer;border-radius:8px}
+.regler{position:relative;flex:1;height:32px;touch-action:none;user-select:none;cursor:pointer;border-radius:8px}
 .regler:focus-visible{outline:2px solid #1b1a1f}
 .schiene,.voll{position:absolute;top:13px;height:6px;border-radius:3px;left:0}
 .schiene{right:0;background:#d0d0d6}
 .voll{overflow:hidden}
 .voll canvas{display:block;height:6px}
+.wellen{position:absolute;left:0;top:8px;height:16px;pointer-events:none}
+#toene{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+button[aria-pressed=true]{background:#5c5b66;color:#fff;border-color:#5c5b66}
 .knopf{position:absolute;top:6px;width:20px;height:20px;box-sizing:border-box;border-radius:50%;background:#fff;border:1px solid #b9b9c0;transition:transform .22s var(--kurve),border-width .22s var(--kurve),border-color .22s var(--kurve)}
 .regler:hover .knopf{border-color:#77767f}
 .regler .knopf.unten{transform:scale(1.3);border:3px solid #1b1a1f}
 .wert{min-width:44px;text-align:right;color:#66656e}
 .balken{flex:1;height:8px;border-radius:4px;background:#d0d0d6;overflow:hidden}
-.balken div{height:100%;width:0;border-radius:4px;background:#2f8de4;transition:width .7s var(--kurve)}
+.balken div{height:100%;border-radius:4px;background:#2f8de4;transform:translateX(-100%);will-change:transform}
 button{font:inherit;padding:6px 14px;border:1px solid #d9d9df;border-radius:8px;background:#fff;cursor:pointer}
-@media (prefers-reduced-motion:reduce){.knopf,.balken div{transition:none}}
+@media (prefers-reduced-motion:reduce){.knopf{transition:none}}
 </style>
 </head>
 <body>
 <main>
 <h1>Regler</h1>
-<div class="karte"><div>Lautstärke, mit Hinweiston</div><div class="zeile"><div class="regler" data-wert="35" data-ton="1" aria-label="Lautstärke"></div><span class="wert"></span></div></div>
+<div class="karte"><div>Lautstärke, mit Hinweiston</div><div class="zeile"><div class="regler" data-wert="35" data-ton="1" aria-label="Lautstärke"></div><span class="wert"></span></div><div id="toene" role="group" aria-label="Hinweiston"></div></div>
 <div class="karte"><div>Gespräch</div><div class="zeile"><div class="regler" data-wert="70" data-farbe="#1f9d76" aria-label="Gespräch"></div><span class="wert"></span></div></div>
 <div class="karte"><div>Musik</div><div class="zeile"><div class="regler" data-wert="55" data-farbe="#d6457f" aria-label="Musik"></div><span class="wert"></span></div></div>
 <h1>Ladebalken</h1>
@@ -41,28 +44,60 @@ button{font:inherit;padding:6px 14px;border:1px solid #d9d9df;border-radius:8px;
 // Beispielseite zu DESIGN.md, „Bewegung“. In NyuOS rechnet grafik/src/slide.rs dasselbe.
 const BUNT = ['#ff4d8d', '#ff9a3c', '#ffd93b', '#3ddc84', '#38b6ff', '#9b5cff'];
 const DAUER = 900;
+// So weit laufen die Wellen beim Anklicken, und so breit ist eine
+const WEITE = 84, WELLE = 16;
 const ruhig = matchMedia('(prefers-reduced-motion: reduce)');
-// Schnell los, sanft ans Ziel: dieselbe Form wie cubic-bezier(.16, 1, .3, 1)
-const kurve = t => t >= 1 ? 1 : 1 - Math.pow(2, -10 * t);
-let ton;
+// Schnell los, sanft ans Ziel. Für Farbe auf langem Weg etwas ruhiger als --kurve, sonst ist sie vorbei, bevor man hinsieht.
+const kurve = t => t >= 1 ? 1 : 1 - (1 - t) ** 3;
+// Farbe im Kreis, 1 ist von einer zur nächsten
+const ZAHLEN = BUNT.map(eine => [1, 3, 5].map(i => parseInt(eine.slice(i, i + 2), 16)));
+const farbe = wo => `rgb(${ZAHLEN[Math.floor(wo) % 6].map((eins, i) => Math.round(eins + (ZAHLEN[(Math.floor(wo) + 1) % 6][i] - eins) * (wo % 1)))})`;
+// Vier Hinweistöne zur Wahl. Jeder Teil: Tonhöhe am Anfang und am Ende, wie lange sie gleitet, Stärke, wie schnell er ausklingt
+const TOENE = {
+  Tropfen: [[420, 880, .05, 1, .055], [840, 1760, .05, .12, .03]],
+  Holz: [[523, 523, 0, 1, .1], [2093, 2093, 0, .22, .025], [5230, 5230, 0, .05, .008]],
+  Plopp: [[330, 165, .04, 1, .05], [660, 330, .03, .25, .02]],
+  Glas: [[1047, 1047, 0, .6, .22], [2890, 2890, 0, .12, .1], [1570, 1570, 0, .2, .16]],
+};
+let ton, welcher = 'Tropfen';
 function hinweis(anteil) {
   ton ||= new AudioContext();
-  const jetzt = ton.currentTime + .01;
-  for (const [hertz, spaeter] of [[784, 0], [1175, .07]]) {
-    const quelle = ton.createOscillator(), laut = ton.createGain();
-    quelle.frequency.value = hertz;
-    laut.gain.setValueAtTime(.14 * anteil * anteil, jetzt + spaeter);
-    laut.gain.setTargetAtTime(0, jetzt + spaeter, .06);
-    quelle.connect(laut).connect(ton.destination);
-    quelle.start(jetzt + spaeter);
-    quelle.stop(jetzt + spaeter + .5);
+  ton.resume();
+  const jetzt = ton.currentTime + .01, weich = ton.createBiquadFilter();
+  weich.type = 'lowpass';
+  weich.frequency.value = 5000;
+  weich.connect(ton.destination);
+  for (const [von, bis, gleitet, stark, klingt] of TOENE[welcher]) {
+    const quelle = ton.createOscillator(), laut = ton.createGain(), hoch = Math.max(.00001, .3 * stark * anteil * anteil);
+    quelle.frequency.setValueAtTime(von, jetzt);
+    if (gleitet) quelle.frequency.exponentialRampToValueAtTime(bis, jetzt + gleitet);
+    // In 4 ms auf voller Höhe, sonst knackt es.
+    laut.gain.setValueAtTime(0, jetzt);
+    laut.gain.linearRampToValueAtTime(hoch, jetzt + .004);
+    laut.gain.setTargetAtTime(0, jetzt + .004, klingt);
+    quelle.connect(laut).connect(weich);
+    quelle.start(jetzt);
+    quelle.stop(jetzt + klingt * 9);
   }
 }
+const wahl = document.getElementById('toene');
+Object.keys(TOENE).forEach(name => {
+  const knopf = document.createElement('button');
+  knopf.textContent = name;
+  knopf.setAttribute('aria-pressed', name === welcher);
+  knopf.onclick = () => {
+    welcher = name;
+    wahl.querySelectorAll('button').forEach(einer => einer.setAttribute('aria-pressed', einer === knopf));
+    hinweis(document.querySelector('.regler').getAttribute('aria-valuenow') / 100);
+  };
+  wahl.append(knopf);
+});
 document.querySelectorAll('.regler').forEach(regler => {
   let wert = +regler.dataset.wert, von = wert, richtung = 1, lauf = 0, haelt = false;
   const eigene = regler.dataset.farbe, anzeige = regler.nextElementSibling;
-  regler.innerHTML = '<div class="schiene"></div><div class="voll"><canvas height="12"></canvas></div><div class="knopf"></div>';
+  regler.innerHTML = '<div class="schiene"></div><div class="voll"><canvas height="12"></canvas></div><canvas class="wellen" height="32"></canvas><div class="knopf"></div>';
   const voll = regler.querySelector('.voll'), bild = voll.firstChild, knopf = regler.querySelector('.knopf'), stift = bild.getContext('2d');
+  const wellen = regler.querySelector('.wellen'), wasser = wellen.getContext('2d');
   regler.tabIndex = 0;
   regler.setAttribute('role', 'slider');
   regler.setAttribute('aria-valuemin', 0);
@@ -94,7 +129,39 @@ document.querySelectorAll('.regler').forEach(regler => {
       }
     }
   }
+  // Nur angeklickt: Vom Knopf laufen zwei Wellen nach beiden Seiten und verebben.
+  function woge(t) {
+    const breite = regler.clientWidth, mitte = (breite - 20) * wert / 100 + 10;
+    wellen.width = breite * 2;
+    wellen.style.width = breite + 'px';
+    if (t >= 1) return;
+    for (let x = 0; x < breite * 2; x++) {
+      const weg = Math.abs(x / 2 - mitte);
+      let hoch = 0;
+      for (const [spaeter, stark] of [[0, 1], [.12, .7]]) {
+        const eigen = Math.max(0, t - spaeter) / (1 - spaeter), vorn = kurve(eigen) * WEITE, ab = Math.abs(weg - vorn) / WELLE;
+        if (ab < 1) hoch = Math.max(hoch, (1 - ab * ab) ** 2 * stark * (1 - eigen) ** 1.5);
+      }
+      if (hoch < .01 || x / 2 < 3 || x / 2 > breite - 3) continue;
+      wasser.globalAlpha = Math.min(1, hoch * 1.6);
+      wasser.fillStyle = farbe(weg / 14);
+      const dick = 12 + 14 * hoch;
+      wasser.fillRect(x, 16 - dick / 2, 1, dick);
+    }
+  }
+  function klick() {
+    if (ruhig.matches) return;
+    const nummer = ++lauf, beginn = performance.now();
+    male(0);
+    requestAnimationFrame(function bildchen(jetzt) {
+      if (nummer !== lauf) return;
+      const t = Math.max(0, jetzt - beginn) / DAUER;
+      woge(t);
+      if (t < 1) requestAnimationFrame(bildchen);
+    });
+  }
   function spiele() {
+    woge(1);
     if (ruhig.matches) return;
     const nummer = ++lauf, beginn = performance.now();
     requestAnimationFrame(function bildchen(jetzt) {
@@ -105,18 +172,38 @@ document.querySelectorAll('.regler').forEach(regler => {
     });
   }
   function los() {
-    if (wert !== von) richtung = wert > von ? 1 : -1;
-    spiele();
+    if (Math.round(wert) === Math.round(von)) klick();
+    else { richtung = wert > von ? 1 : -1; spiele(); }
     if (regler.dataset.ton) hinweis(wert / 100);
   }
   function folge(maus) {
     const platz = regler.getBoundingClientRect();
-    wert = Math.min(100, Math.max(0, (maus.clientX - platz.left - 10) / (platz.width - 20) * 100));
+    wert = Math.min(100, Math.max(0, (maus.clientX - griff - platz.left - 10) / (platz.width - 20) * 100));
     male(0);
   }
-  regler.onpointerdown = maus => { regler.setPointerCapture(maus.pointerId); lauf++; haelt = true; von = wert; knopf.classList.add('unten'); folge(maus); };
-  regler.onpointermove = maus => { if (haelt) folge(maus); };
-  regler.onpointerup = regler.onpointercancel = () => { if (!haelt) return; haelt = false; knopf.classList.remove('unten'); los(); };
+  // Der Griff bleibt an der Maus, bis die Taste hochgeht, egal wohin sie dabei fährt. Wer den Knopf selbst trifft, verschiebt ihn dadurch nicht.
+  let griff = 0;
+  regler.onpointerdown = maus => {
+    if (maus.button) return;
+    maus.preventDefault();
+    regler.focus({ focusVisible: false });
+    try { regler.setPointerCapture(maus.pointerId); } catch {}
+    const mitte = regler.getBoundingClientRect().left + 10 + (regler.clientWidth - 20) * wert / 100, daneben = maus.clientX - mitte;
+    griff = Math.abs(daneben) <= 13 ? daneben : 0;
+    lauf++;
+    woge(1);
+    haelt = true;
+    von = wert;
+    knopf.classList.add('unten');
+    folge(maus);
+  };
+  addEventListener('pointermove', maus => { if (haelt) folge(maus); });
+  for (const ende of ['pointerup', 'pointercancel', 'blur']) addEventListener(ende, () => {
+    if (!haelt) return;
+    haelt = false;
+    knopf.classList.remove('unten');
+    los();
+  });
   regler.onkeydown = taste => {
     const um = { ArrowRight: 5, ArrowUp: 5, ArrowLeft: -5, ArrowDown: -5 }[taste.key];
     if (!um) return;
@@ -129,16 +216,33 @@ document.querySelectorAll('.regler').forEach(regler => {
   new ResizeObserver(() => male(0)).observe(regler);
 });
 const fuellung = document.querySelector('.balken div'), stand = document.getElementById('stand');
-let uhr;
+// Der Balken hängt an einer Feder ohne Nachschwingen. Kommt ein neuer Stand, behält er seinen Schwung, statt jedes Mal neu anzufahren.
+const FEDER = .75;
+let ziel = 0, ort = 0, tempo = 0, davor = 0, faehrt = false, uhr;
+function fahre(jetzt) {
+  let rest = Math.min(.05, Math.max(0, (jetzt - davor) / 1000));
+  davor = jetzt;
+  // Am Ende etwas straffer, sonst wartet man auf den letzten Rest.
+  const straff = 2 / (ziel >= 100 ? FEDER * .6 : FEDER);
+  for (; rest > 0; rest -= .004) {
+    const schritt = Math.min(rest, .004);
+    tempo += (straff * straff * (ziel - ort) - 2 * straff * tempo) * schritt;
+    ort = Math.min(ziel, ort + tempo * schritt);
+  }
+  if (ruhig.matches || ziel - ort < .02 && tempo < .1) [ort, tempo] = [ziel, 0];
+  fuellung.style.transform = `translateX(${ort - 100}%)`;
+  stand.textContent = Math.round(ort) + ' %';
+  faehrt = ort < 100 && ziel > 0;
+  if (faehrt) requestAnimationFrame(fahre);
+}
 document.getElementById('los').onclick = () => {
-  let weit = 0;
   clearInterval(uhr);
+  ziel = ort = tempo = 0;
   uhr = setInterval(() => {
-    weit = Math.min(100, weit + 5 + Math.random() * 18);
-    fuellung.style.width = weit + '%';
-    stand.textContent = Math.round(weit) + ' %';
-    if (weit >= 100) clearInterval(uhr);
-  }, 600);
+    ziel = Math.min(100, ziel + 4 + Math.random() * 14);
+    if (!faehrt) { faehrt = true; davor = performance.now(); requestAnimationFrame(fahre); }
+    if (ziel >= 100) clearInterval(uhr);
+  }, 500);
 };
 </script>
 </body>

@@ -33,6 +33,7 @@
 
   /* Schnell los, sanft ans Ziel */
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-long: cubic-bezier(0.33, 1, 0.68, 1);
 
   --window-radius: 12px;
   --control-radius: 8px;
