@@ -269,6 +269,24 @@ Freigegeben am 24.12.2026, wird gebaut. Ab Werk ist es hell.
 
 Bewegung antwortet auf etwas, das jemand getan hat, oder zeigt, dass gewartet wird. Auf der Webseite gilt: Wer im eigenen System weniger Bewegung eingestellt hat, bekommt das ruhende Logo. In NyuOS heißt die Einstellung „Weniger Bewegung“ und steht unter „Aussehen“ und „Bedienungshilfen“.
 
+**Schnell los, sanft ans Ziel.** Nichts bewegt sich gleichförmig. Jede Bewegung mit einem Ziel fängt sofort schnell an, wird immer langsamer und kommt genau und sanft an. Die Kurve dafür ist `cubic-bezier(0.16, 1, 0.3, 1)`, in `farben.css` heißt sie `--ease`. Das gilt für Regler, Knöpfe, Ladebalken, Aufklappen und alles, was neu dazukommt.
+
+- Was Schwung hat, darf am Ende ein kleines Stück überschwingen, zum Beispiel Uhr und Ring beim Anmelden.
+- Gleichmäßig läuft nur, was kein Ziel hat, zum Beispiel das Logo beim Warten.
+- Beim Schließen darf es andersherum gehen, erst langsam und dann schnell weg.
+
+### Regler und Ladebalken
+
+Wunsch vom 29.12.2026, wird gerade gebaut. Klickbar: [Regler und Ladebalken](entwuerfe/regler.html).
+
+- **Loslassen:** Über den gefüllten Teil läuft einmal ein Regenbogen, 900 ms lang. Er läuft dorthin, wohin der Regler bewegt wurde, nach links oder nach rechts. Ein einfacher Klick reicht dafür auch. Hat ein Regler eine eigene Farbe, zieht der Regenbogen durch, danach ist die Farbe wieder da.
+- **Knopf:** Unter dem Zeiger wird der Rand dunkler. Angefasst wächst er auf 130 % und bekommt einen kräftigen dunklen Rand, losgelassen geht er zurück, beides in 220 ms.
+- **Lautstärke:** Beim Loslassen kommt ein kurzer Hinweiston, genau so laut wie eingestellt. Bei einem Programm oder Kanal ist er so laut, wie dieses Programm jetzt klingt. Stumm bleibt still.
+- **Ladebalken** gleiten in 700 ms zum neuen Stand und zeigen nie mehr, als wirklich geschafft ist. Auch beim Installieren gibt es einen Balken, nicht nur Text.
+- **Weniger Bewegung:** Regenbogen und Gleiten entfallen. Der Knopf zeigt weiter, dass er angefasst ist.
+
+### Weitere Bewegungen
+
 Freigegeben am 24.12.2026 und gebaut:
 
 - **Startmenü und Kalender** öffnen ab Werk „Nacheinander“: Das Fenster wächst in 200 ms von 94 % und 10 tiefer auf seine Größe. Die Zeilen rücken von unten nach oben nach, je 190 ms, im Abstand von 13 ms, zusammen etwa 330 ms. Zu geht es in 130 ms.
