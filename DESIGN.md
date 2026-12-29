@@ -32,7 +32,7 @@ Regenbogen, in dieser Reihenfolge: `#ff4d8d` `#ff9a3c` `#ffd93b` `#3ddc84` `#38b
 
 ### Einfärben
 
-In den Einstellungen lässt sich alles auf eine Farbe stimmen. Ab Werk ist das aus. Die Farbe wird so weit abgedunkelt, bis weiße Schrift darauf 4,5:1 erreicht. Symbole behalten ihre Form. Text, `danger`, die Fensterzeichen, Hintergründe und das Logo bleiben, wie sie sind.
+In den Einstellungen lässt sich alles auf eine Farbe stimmen. Ab Werk ist das aus. Sie gilt im ganzen System und in jedem eigenen Programm, auch für Verläufe und Schein. Man wählt sie selbst oder nimmt sie aus dem Hintergrundbild, dann ist es der kräftigste Farbton darin. Die Farbe wird so weit abgedunkelt, bis weiße Schrift darauf 4,5:1 erreicht. Symbole behalten ihre Form. Text, `danger`, die Fensterzeichen, Hintergründe und das Logo bleiben, wie sie sind.
 
 ## Logo
 
@@ -243,6 +243,8 @@ Eine Karte für alles, was der Mensch selbst bestätigen muss: Administratorrech
 
 ### Entsperren
 
+- Das Feld ist immer als Feld zu erkennen: heller Rand, blinkender Strich, ein Punkt je Ziffer. Der bunte Ring kommt dazu, er ersetzt es nicht. Ein Knopf im Feld öffnet Ziffern zum Anklicken.
+- Beim Finger verschwindet das Feld, und der Abdruck zeichnet sich von selbst: gleicher Abstand zwischen allen Rillen, runde Enden, nie der echte Abdruck.
 - Unter dem Feld wählen Knöpfe zwischen PIN und Kennwort, sobald es beides gibt. Der gewählte ist gefüllt.
 - Gilt die PIN noch nicht, steht dort stattdessen ein Satz, warum.
 
@@ -303,6 +305,12 @@ Wunsch vom 29.12.2026, freigegeben als „Klar, Farbkante“. Klickbar: [Regler]
 - **Ladebalken** laufen in einem Zug. Kommt ein neuer Stand, behält der Balken seinen Schwung und fährt nicht jedes Mal neu an, sonst ruckelt er. Nur am Ende rollt er sanft aus. Er zeigt nie mehr, als wirklich geschafft ist. Auch beim Installieren gibt es einen Balken, nicht nur Text.
 - **Weniger Bewegung:** Wellen und Gleiten entfallen. Der Knopf zeigt weiter, dass er angefasst ist.
 
+### Endlose Bewegungen
+
+- Was sich wiederholt, etwa der Ring eines fertigen Timers, läuft ohne Halt und ohne Sprung weiter. Nichts verschwindet und taucht neu auf.
+- Runde Enden tragen den Farbverlauf weiter, damit beim Schließen keine Naht zu sehen ist.
+- Eine Anzeige, die abläuft, ist erst leer, wenn es wirklich vorbei ist.
+
 ### Weitere Bewegungen
 
 Freigegeben am 24.12.2026 und gebaut:
@@ -347,6 +355,13 @@ Die Seite „Bedienungshilfen“ ist da, Größe und weniger Bewegung gehen scho
 - Text mindestens 4,5:1, Ränder von Eingaben mindestens 3:1.
 - Alles geht auch mit der Tastatur, der Fokus ist immer zu sehen.
 - Farbe sagt nie allein etwas aus.
+
+## Entwürfe
+
+- Immer als ganzer Desktop im Format 16:9, gern als Seite zum Anklicken.
+- Mit den echten Symbolen der Programme, sonst mit gezeichneten. Nie Emojis oder Buchstaben als Symbol.
+- In Programmen trägt die Akzentfarbe, nicht der Regenbogen.
+- Bedienung liegt neben dem, was man bearbeitet, nie darüber.
 
 ## Noch offen
 
