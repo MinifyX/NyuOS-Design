@@ -356,6 +356,15 @@ Die Seite „Bedienungshilfen“ ist da, Größe und weniger Bewegung gehen scho
 - Alles geht auch mit der Tastatur, der Fokus ist immer zu sehen.
 - Farbe sagt nie allein etwas aus.
 
+## Mit dem Finger bedienen
+
+Für Convertibles und Tablets, gewünscht am 29.12.2026, noch nicht gebaut.
+
+- Klappt man das Gerät um oder nimmt die Tastatur ab, werden Ziele zum Antippen mindestens 44 groß. Mit Maus und Tastatur bleibt alles, wie es ist.
+- Nichts gibt es nur unter dem Mauszeiger. Langes Drücken ist der Rechtsklick.
+- Der Ziffernblock beim Entsperren und die Bildschirmtastatur kommen dann von selbst.
+- Es bleibt dasselbe Aussehen, nur mit mehr Luft. Kein zweites Startmenü und kein eigener Tablet-Schreibtisch.
+
 ## Entwürfe
 
 - Immer als ganzer Desktop im Format 16:9, gern als Seite zum Anklicken.
