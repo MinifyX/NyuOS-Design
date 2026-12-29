@@ -291,15 +291,17 @@ Bewegung antwortet auf etwas, das jemand getan hat, oder zeigt, dass gewartet wi
 
 ### Regler und Ladebalken
 
-Wunsch vom 29.12.2026, wird gerade gebaut. Klickbar: [Regler und Ladebalken](entwuerfe/regler.html).
+Wunsch vom 29.12.2026, freigegeben als „Klar, Farbkante“. Klickbar: [Regler](entwuerfe/regler-klar.html). Alle Regler sehen gleich aus: Leiste, Kontrollzentrum, Mixer, Einstellungen und Windows-Programme.
 
-- **Loslassen:** Beim Knopf läuft einmal eine kleine bunte Welle, 900 ms lang. Sie fängt am Knopf an, läuft dorthin, wohin der Regler geschoben wurde, und verebbt nach 84 Punkten. Auf der anderen Seite passiert nichts. Nie läuft sie über die ganze Breite.
-- **Nur angeklickt:** Verändert der Klick nichts, laufen vom Knopf zwei solche Wellen nach beiden Seiten.
+- **Strich:** 7 hoch, bis zum Knopf bunt. Wer eine eigene Farbe gewählt hat, bekommt die.
+- **Knopf:** eine klare Linse, 30 × 18, mit bunter Kante. Angefasst wächst sie um 5 zu jeder Seite und 3 nach oben und unten.
+- **Wasser:** Der Strich verhält sich wie zähes, seidiges Wasser. Der Knopf schiebt eine Welle vor sich her. Losgelassen läuft sie dorthin weiter, wohin er geschoben wurde, je weiter, desto kräftiger. Sie fängt am Knopf in dessen Farbe an und verebbt bald, nie läuft sie über die ganze Breite.
+- **Klick auf den Strich:** Der Knopf fährt in 420 ms hin, schnell los und sanft ans Ziel. Er springt nie.
+- **Nur angeklickt:** Verändert der Klick nichts, laufen kleine Wellen nach beiden Seiten.
 - **Ziehen:** Der Regler folgt der Maus, bis die Taste losgelassen wird, auch wenn sie dabei weit nach oben, unten oder aus dem Fenster fährt. Wer den Knopf neben der Mitte trifft, verschiebt ihn dadurch nicht.
-- **Knopf:** Unter dem Zeiger wird der Rand dunkler. Angefasst wächst er auf 130 % und bekommt einen kräftigen dunklen Rand, losgelassen geht er zurück, beides in 220 ms.
-- **Lautstärke:** Beim Loslassen kommt ein kurzer, zurückhaltender Hinweiston: tief (220 bis 350 Hz), leise und mit weichem Anfang, so laut wie die Hinweise anderer Systeme. Er klingt genau so laut wie eingestellt. Bei einem Programm oder Kanal ist er so laut, wie dieses Programm jetzt klingt. Stumm bleibt still.
+- **Lautstärke:** Beim Loslassen kommt der Hinweiston „Strömung“, genau so laut wie eingestellt. Bei einem Programm oder Kanal ist er so laut, wie dieses Programm jetzt klingt. Stumm bleibt still.
 - **Ladebalken** laufen in einem Zug. Kommt ein neuer Stand, behält der Balken seinen Schwung und fährt nicht jedes Mal neu an, sonst ruckelt er. Nur am Ende rollt er sanft aus. Er zeigt nie mehr, als wirklich geschafft ist. Auch beim Installieren gibt es einen Balken, nicht nur Text.
-- **Weniger Bewegung:** Regenbogen und Gleiten entfallen. Der Knopf zeigt weiter, dass er angefasst ist.
+- **Weniger Bewegung:** Wellen und Gleiten entfallen. Der Knopf zeigt weiter, dass er angefasst ist.
 
 ### Weitere Bewegungen
 
