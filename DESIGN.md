@@ -78,7 +78,7 @@ Wartet das System wirklich auf etwas, dreht sich das Logo, eine Runde in 1,25 s.
 
 ### Fenster mit Tiefe
 
-Freigegeben am 29.12.2026 für die Einstellungen und „Mail“, noch nicht gebaut. Danach folgen die übrigen eigenen Programme.
+Freigegeben am 29.12.2026 für alle eigenen Programme, wird gerade gebaut. Den Anfang machen die Einstellungen.
 
 - Die Seitenleiste ist aus Glas und reicht bis an den Fensterrand. Der Inhalt liegt als eigene, fast deckende Fläche darauf, 10 vom Rand, Ecken 14. Das Fenster hat Ecken 20.
 - Karten, Suchfeld und Knöpfe schweben: weicher Schatten statt grauem Rahmen, Ecken der Karten 17. Linien gibt es nur zwischen den Zeilen einer Karte.
@@ -274,7 +274,7 @@ Freigegeben am 24.12.2026, wird gebaut. Ab Werk ist es hell.
 
 - **Gedämpft** bleibt hell, nur wird Weiß zu ruhigem Grau. **Dunkel** hat dunkle Flächen und helle Schrift, der gefüllte Knopf wird hell.
 - Farbige Zeichen, Fensterknöpfe und Logo behalten ihre Farbe. Dunkle Symbole bekommen im Dunkeln einen feinen hellen Rand.
-- **Nach Uhrzeit:** ab 7 Uhr hell, ab 16 Uhr langsam ruhiger, um 20 Uhr dunkel, um 22 Uhr ganz dunkel. Alle Zeiten sind einstellbar.
+- **Nach Uhrzeit:** ab 7 Uhr hell, ab 16 Uhr langsam ruhiger, um 20 Uhr dunkel, um 22 Uhr ganz dunkel. Alle vier Zeiten sind einstellbar, ein Klick auf die Linie setzt einen weiteren Punkt. Das ist der Standard, wenn der Wechsel an ist. „Nach Sonnenstand“ ist ein Schalter dazu. Den Ort trägt man selbst ein, sonst gilt grob die Stadt der Zeitzone. Geortet wird nie.
 - Nie in einem Zug von hell nach dunkel, auf halbem Weg wären Schrift und Fläche gleich grau. Erst wird gedämpft, dann tauschen beide in unter einer halben Sekunde. Der Tausch wartet, solange jemand tippt oder ein Programm im Vollbild läuft.
 - Fremde Programme ohne dunkles Aussehen bleiben hell und werden auf Wunsch gedämpft.
 
