@@ -292,6 +292,7 @@ Freigegeben am 30.12.2026, noch nicht gebaut. Bilder: `entwuerfe/2026-12-30/play
 - Fragen wie „Weiter bei 12:35?“ stehen unten über dem Film, die Untertitel rücken darüber
 - Im Vollbild schweben beide Leisten auf Glas und gehen nach 2,2 Sekunden weg
 - Bei Musik füllt der Visualizer die Fläche. In der Mitte sitzt das Cover oder ein eigenes Logo, die Farben kommen vom Cover, Titel und Name stehen unten links
+- **Visualizer als Widget** (`visualizer-widget*.png`): liegt ohne Rahmen auf dem Schreibtisch. Erst unter der Maus erscheinen eine Glasfläche und oben links die Knöpfe für Stil, Kanal, ganze Fläche und Glas
 
 ### Fragen und Bestätigen
 
