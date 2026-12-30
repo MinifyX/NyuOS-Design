@@ -174,7 +174,7 @@ Einstellungen, Systemmonitor und Dateien sind aus denselben Teilen gebaut.
 ### Einstellungen
 
 - Eine Einstellung ist eine Zeile: links der Name, rechts die Auswahl. 52 hoch, mit einer Erklärung darunter 60. Zusammengehöriges steht in einer Karte, getrennt durch feine Linien.
-- Zwei bis vier kurze Möglichkeiten stehen nebeneinander in einer Fläche in `elevated`, 28 hoch, die gewählte gefüllt in `accent`. Mehr oder längere kommen in ein Auswahlfeld mit Winkel.
+- Zwei bis vier kurze Möglichkeiten stehen nebeneinander in einer Fläche in `elevated`, 28 hoch, die gewählte gefüllt in `accent`. Alle sind gleich breit und einzeilig, beim Umschalten ändern sich weder Breite noch Höhe. Jede hat höchstens 12 Zeichen und kommt ohne Erklärung aus: „Wenn voll“ statt „Wenn wenig Platz ist“. Geht es wirklich nicht kürzer, steht die Erklärung klein unter dem Namen der Einstellung, nie in der Auswahl. Mehr oder längere kommen in ein Auswahlfeld mit Winkel.
 - Passt die Auswahl nicht neben den Namen, rückt sie darunter. Nie breite Kästen für ein einzelnes Wort.
 - Vorschaubilder gibt es nur, wenn man die Wirkung sonst nicht sieht. Ändert sich das Echte beim Einstellen sofort mit, wie bei der Taskleiste, braucht es keine.
 
