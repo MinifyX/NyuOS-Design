@@ -304,6 +304,28 @@ Entwurf vom 30.12.2026: `ideenflaeche*.png`, zum Ausprobieren `neue-apps-ausprob
 - **Vorschläge der KI** liegen blass und gestrichelt daneben, mit Haken und Kreuz. Oben in der Spalte steht immer, wo die KI läuft und was sie sieht
 - **Festhalten:** ein kleines Feld über allem, mit einer Zeile Text und dem Ziel darunter
 
+### Automationen
+
+Entwurf vom 30.12.2026: `automationen*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#auto`. Freigegeben am 30.12.2026.
+
+- **Farbe:** Koralle. Jeder Baustein trägt das farbige Symbol seines Programms, Bausteine für den Ablauf sind braunorange
+- **Auslöser** sind links rund, alle anderen Schritte haben gleichmäßig runde Ecken
+- **Linien** laufen von links nach rechts. Nach einem Lauf sind sie grün und tragen die Zahl der Elemente, ein Klick darauf zeigt die Daten
+- **Übersicht** als Karten mit der Kette der Symbole, nicht als Liste. Ausgeschaltete Karten sind blasser
+- **Rechts** steht immer, was die Automation darf
+
+### Aufgabenplaner
+
+Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Die Freigabe steht noch aus. Liste mit Symbol, Zeit und Ergebnis, rechts die Einzelheiten der gewählten Aufgabe.
+
+### Glücksrad
+
+Entwurf vom 30.12.2026: `gluecksrad*.png`. Die Freigabe steht noch aus.
+
+- Kräftige, aber gedämpfte Farben, weißer Rand, dunkle Schrift. Zwei Felder nebeneinander haben nie dieselbe Farbe
+- Es dreht schnell los und läuft sanft aus. Der Zeiger kippt bei jedem Feld kurz an. Wer Bewegungen abgeschaltet hat, sieht das Ergebnis fast sofort
+- Auf dem Schreibtisch liegt es ohne Rahmen, die Glasfläche kommt erst unter der Maus
+
 ### Fragen und Bestätigen
 
 Eine Karte für alles, was der Mensch selbst entscheiden muss: Internet, Mikrofon, Administratorrechte, PIN ändern, KI-Agenten.
