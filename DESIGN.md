@@ -343,7 +343,7 @@ Klickbar: [Startmenü und Kalender](entwuerfe/startmenue-animationen.html), [Uhr
 
 ## Sprache
 
-Kurz und direkt, mit Du. Ein Fehler sagt, was los ist und was man tun kann. Knöpfe heißen nach dem, was sie tun.
+Kurz und direkt, mit Du. Ein Fehler sagt, was los ist und was man tun kann. Knöpfe heißen nach dem, was sie tun. Der kurze, klare Satz gewinnt: „Niemand hört mit“ statt „Keine Anzeichen gefunden, dass jemand mithört“. Eine Einschränkung steht klein darunter.
 
 ## Treffen
 
