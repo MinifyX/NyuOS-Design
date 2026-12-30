@@ -296,7 +296,7 @@ Freigegeben am 30.12.2026, noch nicht gebaut. Bilder: `entwuerfe/2026-12-30/play
 
 ### Ideenfläche
 
-Entwurf vom 30.12.2026: `ideenflaeche*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#space`. Die Freigabe steht noch aus.
+Entwurf vom 30.12.2026: `ideenflaeche*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#space`. Freigegeben am 30.12.2026.
 
 - **Farbe:** Petrol. Zettel haben sechs weiche Farben, im Dunkeln gedämpft statt grell
 - **Fläche:** feines Punktraster, Bereiche als getönte Rahmen mit Namen oben links, Verbindungen als weiche Kurven mit einem Punkt am Ende
