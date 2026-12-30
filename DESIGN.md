@@ -295,6 +295,18 @@ Freigegeben am 30.12.2026, noch nicht gebaut. Bilder: `entwuerfe/2026-12-30/play
 - Bei Musik füllt der Visualizer die Fläche. In der Mitte sitzt das Cover oder ein eigenes Logo, die Farben kommen vom Cover, Titel und Name stehen unten links
 - **Visualizer als Widget** (freigegeben, `visualizer-widget*.png`): liegt ohne Rahmen auf dem Schreibtisch. Erst unter der Maus erscheinen eine Glasfläche und oben links die Knöpfe für Stil, Kanal, ganze Fläche und Glas
 
+### Widgets auf dem Schreibtisch
+
+Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/widgets*.png`, zum Ausprobieren `entwuerfe/2026-12-30/neue-apps-ausprobieren.html#zuhause`. Wartet auf Freigabe.
+
+- Glaskarten auf einem Raster aus Quadraten: 148 breit, 16 Abstand, Ecken 24. Jede Karte gibt es in festen Größen, der Rest rückt nie von selbst
+- Oben links das Symbol, daneben Name und Zustand. Der Schein geht vom Symbol aus. Nur bei einem Licht, das an ist, wird er stärker und nimmt dessen Farbe an
+- Regler sind breite Balken, die man an jeder Stelle anfassen kann. Klick und Ziehen wirken sofort
+- Antwortet ein Gerät nicht, springt der Schalter zurück, die Karte wackelt kurz und dort steht „Keine Antwort“
+- Beim Ziehen erscheint das Raster, das Ziel leuchtet. Fenster liegen immer darüber
+- Rechts klappt „Widgets“ auf: erst die vom PC, dann die aus Home Assistant. Rechtsklick auf eine Karte ändert Größe und Sperrbildschirm
+- Verläufe haben eine Farbe und nennen den Wert unter der Maus
+
 ### Ideenfläche
 
 Entwurf vom 30.12.2026: `ideenflaeche*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#space`. Freigegeben am 30.12.2026.
