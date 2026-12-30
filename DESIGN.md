@@ -281,6 +281,18 @@ Freigegeben am 30.12.2026, noch nicht gebaut. Bilder: `entwuerfe/2026-12-30/graf
 - Was man einstellt, probiert man direkt daneben aus: die Druckkurve hat ein Feld zum Malen
 - Eine Taste am Tablett leuchtet auf, solange die Maus auf ihrer Zeile steht
 
+### Player
+
+Freigegeben am 30.12.2026, noch nicht gebaut. Bilder: `entwuerfe/2026-12-30/player*.png`, zum Anklicken in `neue-apps-ausprobieren.html`. Die Funktionen folgen der VLC-Studie von [Juxtopposed](https://www.figma.com/community/file/1691465999134370980) (CC BY 4.0), das Aussehen ist unseres.
+
+- Symbol `#8a5ce6`, gefüllte Knöpfe `#7a48dd`. Die Farbe lässt sich im Player ändern
+- Unten steht genau eine Zeile. Die Zeitleiste ist dick und an den Kapiteln unterbrochen, Lesezeichen sind orange Punkte darüber. Darunter lassen sich die Untertitel zeigen
+- Rechts klappt eine Spalte auf, 352 breit: Ablauf, Bild, Ton und Text, oder Warteschlange und Lesezeichen. Immer nur eine
+- Filter, Klangbild und Visualizer zeigen ein kleines Bild von dem, was sie tun
+- Fragen wie „Weiter bei 12:35?“ stehen unten über dem Film, die Untertitel rücken darüber
+- Im Vollbild schweben beide Leisten auf Glas und gehen nach 2,2 Sekunden weg
+- Bei Musik füllt der Visualizer die Fläche. In der Mitte sitzt das Cover oder ein eigenes Logo, die Farben kommen vom Cover, Titel und Name stehen unten links
+
 ### Fragen und Bestätigen
 
 Eine Karte für alles, was der Mensch selbst entscheiden muss: Internet, Mikrofon, Administratorrechte, PIN ändern, KI-Agenten.
