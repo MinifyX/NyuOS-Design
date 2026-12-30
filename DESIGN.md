@@ -292,7 +292,17 @@ Freigegeben am 30.12.2026, noch nicht gebaut. Bilder: `entwuerfe/2026-12-30/play
 - Fragen wie „Weiter bei 12:35?“ stehen unten über dem Film, die Untertitel rücken darüber
 - Im Vollbild schweben beide Leisten auf Glas und gehen nach 2,2 Sekunden weg
 - Bei Musik füllt der Visualizer die Fläche. In der Mitte sitzt das Cover oder ein eigenes Logo, die Farben kommen vom Cover, Titel und Name stehen unten links
-- **Visualizer als Widget** (`visualizer-widget*.png`): liegt ohne Rahmen auf dem Schreibtisch. Erst unter der Maus erscheinen eine Glasfläche und oben links die Knöpfe für Stil, Kanal, ganze Fläche und Glas
+- **Visualizer als Widget** (freigegeben, `visualizer-widget*.png`): liegt ohne Rahmen auf dem Schreibtisch. Erst unter der Maus erscheinen eine Glasfläche und oben links die Knöpfe für Stil, Kanal, ganze Fläche und Glas
+
+### Ideenfläche
+
+Entwurf vom 30.12.2026: `ideenflaeche*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#space`. Die Freigabe steht noch aus.
+
+- **Farbe:** Petrol. Zettel haben sechs weiche Farben, im Dunkeln gedämpft statt grell
+- **Fläche:** feines Punktraster, Bereiche als getönte Rahmen mit Namen oben links, Verbindungen als weiche Kurven mit einem Punkt am Ende
+- **Werkzeuge** schweben unten in der Mitte, Übersicht und Zoom unten rechts
+- **Vorschläge der KI** liegen blass und gestrichelt daneben, mit Haken und Kreuz. Oben in der Spalte steht immer, wo die KI läuft und was sie sieht
+- **Festhalten:** ein kleines Feld über allem, mit einer Zeile Text und dem Ziel darunter
 
 ### Fragen und Bestätigen
 
