@@ -82,10 +82,23 @@ Freigegeben am 29.12.2026 für alle eigenen Programme, wird gerade gebaut. Den A
 
 - Die Seitenleiste ist aus Glas und reicht bis an den Fensterrand. Der Inhalt liegt als eigene, fast deckende Fläche darauf, 10 vom Rand, Ecken 14. Das Fenster hat Ecken 20.
 - Karten, Suchfeld und Knöpfe schweben: weicher Schatten statt grauem Rahmen, Ecken der Karten 17. Linien gibt es nur zwischen den Zeilen einer Karte.
-- Jeder Bereich hat seine Farbe. Sie steht im Symbol, in eingeschalteten Schaltern und im wichtigsten Knopf und liegt als zarter Schein oben auf der Seite. Text bekommt sie nur, wo er lesbar bleibt.
+- Jeder Bereich hat seine Farbe. Sie steht im Symbol, in eingeschalteten Schaltern und im wichtigsten Knopf. Text bekommt sie nur, wo er lesbar bleibt.
 - Links hat jede Zeile ein farbiges Feld mit weißem Zeichen. Die gewählte liegt als helle Karte auf dem Glas.
 - Dunkel ist der Aufbau derselbe: Flächen heller als der Grund, Schatten tiefer, dazu eine feine helle Kante oben.
 - Entwürfe zeigen Programme immer mit ihrem echten Symbol.
+
+#### Schein und Verläufe
+
+Farbe leuchtet nie einfach irgendwo. Jeder Schein hat eine Quelle, die man sieht.
+
+- Die Quelle ist das Symbol neben dem Titel. Der Schein ist ein Kreis um seine Mitte, 220 im Radius, und läuft weich aus: ganz innen 24 % der Farbe, nach 45 % des Wegs noch 9 %, am Rand nichts. Dunkel sind es innen 34 %.
+- Er hat genau die Farbe dieses Symbols. Ist etwas schiefgegangen, wechseln Symbol und Schein zusammen: `#e58a2b`, wenn man es noch einmal versuchen kann, `#d92d44`, wenn etwas falsch ist.
+- Je Fenster gibt es höchstens einen. Ohne Symbol neben dem Titel gibt es keinen, also nicht über Dateilisten, Mails und Tabellen.
+- Er liegt unter allem. Karten, Felder, Listen und Knöpfe decken ihn ganz zu und bleiben einfarbig.
+- Rollt der Titel weg, rollt der Schein mit.
+- Einen Verlauf auf einer Karte bekommt nur ein Hinweis, der etwas von dir will. Er beginnt links hinter dem Symbol der Karte mit 20 % ihrer Farbe und ist nach drei Vierteln der Breite zu Ende. Je Seite höchstens eine solche Karte.
+
+Zu sehen in `entwuerfe/2026-12-29/tiefe.png`, `dunkel.png` und `entwuerfe/2026-12-30/netzlaufwerk-verbinden.png`.
 
 ## Felder, Kalender und Assistenten
 
