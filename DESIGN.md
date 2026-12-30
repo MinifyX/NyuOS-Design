@@ -107,6 +107,7 @@ Zu sehen in `entwuerfe/2026-12-29/tiefe.png`, `dunkel.png` und `entwuerfe/2026-1
 ## Felder, Kalender und Assistenten
 
 - Felder sind 32 hoch, Rahmen `control`. Mit Fokus wird der Rahmen 2 stark und `accent`, der gewählte Teil ist gefüllt mit weißer Schrift.
+- **Schreibstelle:** Zwei Tropfen zeigen auf den Schreibstrich, einer von oben und einer von unten, je 8 breit und 11 hoch mit feinem Rand in `surface`. Sie haben die eigene Farbe, ohne eine der obere Rosa und der untere Blau aus dem Regenbogen. Im Hellen sind sie abgedunkelt, im Dunkeln leuchten sie voll. Der Strich bleibt frei. Sie wachsen in 180 ms, stehen beim Tippen still und verschwinden beim Rollen und in Fenstern ohne Tastatur. Eigene Programme zeichnen den Strich 2 breit. Zu sehen in `entwuerfe/2026-12-30/schreibstelle.png`.
 - Winkel zum Aufklappen, Blättern und Zählen sind 1,4 stark, haben runde Enden und glatte Kanten. Farbe `muted`, abgeschaltet `faint`.
 - Der Kalender ist eine Karte mit Ecken 12, jeder Tag 33 × 28. Gewählt ist gefüllt in `accent`, heute hat einen Rahmen, die Nachbarmonate sind `muted`. Kalenderwochen stehen links hinter einer feinen Linie, unten steht „Heute, 23. Dezember“.
 - Aufgeklappt liegt er 4 unter dem Feld.
