@@ -345,7 +345,7 @@ Klickbar: [Startmenü und Kalender](entwuerfe/startmenue-animationen.html), [Uhr
 
 Kurz und direkt, mit Du. Ein Fehler sagt, was los ist und was man tun kann. Knöpfe heißen nach dem, was sie tun. Der kurze, klare Satz gewinnt: „Niemand hört mit“ statt „Keine Anzeichen gefunden, dass jemand mithört“. Eine Einschränkung steht klein darunter.
 
-**Fehlercodes gehen nie verloren.** Vorne steht der verständliche Satz ohne Code. Darunter öffnet „Mehr anzeigen“ den Fehlercode, zum Beispiel `0x8007052E`, zum Markieren und Kopieren. Beim Zuklappen heißt es „Weniger anzeigen“.
+**Fehlercodes gehen nie verloren.** Vorne steht der verständliche Satz ohne Code. Darunter öffnet „Mehr anzeigen“ den Fehlercode, zum Beispiel `0x8007052E`, und „Kopieren“ legt ihn in die Zwischenablage. Beim Zuklappen heißt es „Weniger anzeigen“.
 
 ## Treffen
 
