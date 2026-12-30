@@ -321,6 +321,9 @@ Klickbar: [Regler](entwuerfe/regler-klar.html). Alle Regler sehen gleich aus: Le
 - **Lautstärke:** Beim Loslassen kommt der Hinweiston „Strömung“, genau so laut wie eingestellt. Bei einem Programm oder Kanal ist er so laut, wie dieses Programm jetzt klingt. Stumm bleibt still.
 - **Ladebalken** laufen in einem Zug. Kommt ein neuer Stand, behält der Balken seinen Schwung und fährt nicht jedes Mal neu an, sonst ruckelt er. Nur am Ende rollt er sanft aus. Er überholt den Stand nie und geht nie zurück. Auch beim Installieren gibt es einen Balken, nicht nur Text.
 - **Prozent beim Laden und Installieren:** Laden zählt 60, Installieren 40. Laden ist gemessen (Bytes durch die Größe vom Server). Installieren ist geschätzt nach dem, was auf der Platte dazukommt. Erwartet wird das Vierfache der geladenen Datei, mindestens 400 MB. Kommt mehr, wird der Balken immer langsamer und wartet unter 100. Fertig ist er erst, wenn der Installer sich beendet.
+- **Restzeit beim Kopieren:** Der Balken zeigt den Anteil der Zeit, nicht der Bytes, und geht nie zurück. Darunter steht ein Satz: „Noch etwa 3 Minuten“, bei Zweifel eine Spanne „Noch 2 bis 5 Minuten“, unter 10 Sekunden „Gleich fertig“. Eine Zahl ändert sich erst, wenn sie eine Weile deutlich danebenliegt. Kommt nichts mehr, steht das da.
+- **Regenbogen im Balken:** Er läuft in 1,1 s einmal durch den gefüllten Teil, höchstens alle 3 s, und nur, wenn seit dem letzten Mal wirklich etwas fertig wurde. Sonst bleibt der Balken einfarbig.
+- **Verlauf:** Ein Klick auf das Zeichen mit der Kurve klappt ihn auf: zwei Kurven (Tempo und Dateien je Sekunde), daneben Fertig um, Noch zu tun, Läuft seit, Am Start geschätzt, Gerade. Zugeklappt ist der Normalfall, die Wahl wird gemerkt.
 - **Haken in Kästchen** schreiben sich wie mit einem Stift, in 380 ms: kurz runter, am Knick fast stehen, dann mit Schwung hoch. Enden und Knick sind rund, der lange Strich ist leicht gebogen. Beim Abwählen verblasst er in 120 ms. Er ploppt nie auf.
 - **Weniger Bewegung:** Wellen und Gleiten entfallen, der Haken ist sofort da. Der Knopf zeigt weiter, dass er angefasst ist.
 
@@ -346,6 +349,10 @@ Klickbar: [Startmenü und Kalender](entwuerfe/startmenue-animationen.html), [Uhr
 Kurz und direkt, mit Du. Ein Fehler sagt, was los ist und was man tun kann. Knöpfe heißen nach dem, was sie tun. Der kurze, klare Satz gewinnt: „Niemand hört mit“ statt „Keine Anzeichen gefunden, dass jemand mithört“. Eine Einschränkung steht klein darunter.
 
 **Fehlercodes gehen nie verloren.** Vorne steht der verständliche Satz ohne Code. Darunter öffnet „Mehr anzeigen“ den Fehlercode, zum Beispiel `0x8007052E`, und „Kopieren“ legt ihn in die Zwischenablage. Beim Zuklappen heißt es „Weniger anzeigen“.
+
+## Webseite
+
+Aufzählungen stehen auf nyuos.de als Kärtchen mit dem echten Zeichen aus NyuOS, einem Namen und einem kurzen Satz, nie als nackte Liste.
 
 ## Treffen
 
