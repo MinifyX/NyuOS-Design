@@ -319,6 +319,21 @@ Entwurf vom 30.12.2026: `automationen*.png`, zum Ausprobieren `neue-apps-ausprob
 
 Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Die Freigabe steht noch aus. Liste mit Symbol, Zeit und Ergebnis, rechts die Einzelheiten der gewählten Aufgabe.
 
+### Tags in „Dateien“
+
+Entwurf vom 30.12.2026: `tags*.png`. Die Freigabe steht noch aus.
+
+- Ein Tag ist ein kleines Schild mit Farbpunkt und Namen, nie nur eine Farbe. Vorschläge haben statt der Füllung nur einen Rand
+- Links stehen Tags und kluge Ordner, rechts die Tags der gewählten Dateien. Dateien zieht man auf einen Tag
+- Bei jedem Vorschlag steht in einem Satz, woran er erkannt wurde. Übernehmen und Ablehnen lassen sich zurücknehmen
+
+### Erweiterte Firewall
+
+Entwurf vom 30.12.2026: `firewall*.png`, Teil des Admin Centers. Die Freigabe steht noch aus.
+
+- Eingehend, Ausgehend, Blockiert und Prüfen liegen oben als Auswahl. Rechts steht die gewählte Regel
+- Ganz oben sagt ein Satz, was die Regel tut. Grün heißt erlaubt, Rot blockiert, das Wort steht immer dabei
+
 ### Glücksrad
 
 Entwurf vom 30.12.2026: `gluecksrad*.png`. Freigegeben am 30.12.2026.
