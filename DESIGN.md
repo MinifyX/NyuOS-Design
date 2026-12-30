@@ -330,6 +330,16 @@ Entwurf vom 30.12.2026: `tags*.png`. Die Freigabe steht noch aus.
 - In der Suche über den ganzen Bildschirm steht der Tag als eigener Treffer, darunter die Dateien mit Farbpunkten. Rechts liegt die Vorschau mit ausgeschriebenen Tags
 - Bei jedem Vorschlag steht in einem Satz, woran er erkannt wurde. Übernehmen und Ablehnen lassen sich zurücknehmen
 
+### Vorschau in „Dateien“
+
+Entwurf vom 31.12.2026: `dateien-vorschau*.png`. Die Freigabe steht noch aus.
+
+- Rechts steht der echte Inhalt statt eines Symbols: Seiten bei PDF und Word, Blätter bei Excel, formatierter Text bei Markdown, Foto und Video. Darunter Name, Größe und Tags
+- Die Leertaste öffnet dieselbe Vorschau groß, mit Glasrahmen und nur vier Knöpfen: Vorige, Nächste, Öffnen, Schließen. Fotos lassen sich dazu drehen
+- Das Fenster passt sich dem Inhalt an: hoch für Seiten, breit für Tabellen und Videos. Der Wechsel folgt der Bewegungskurve
+- Seiten bleiben auch im Dunkeln weiß, Text und Tabellen werden dunkel
+- Seitenzahl, Blätter und Umschalter liegen klein am unteren Rand
+
 ### Erweiterte Firewall
 
 Entwurf vom 30.12.2026: `firewall*.png`, Teil des Admin Centers. Die Freigabe steht noch aus.
