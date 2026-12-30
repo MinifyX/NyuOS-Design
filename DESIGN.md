@@ -290,7 +290,7 @@ Freigegeben am 24.12.2026, wird gebaut. Ab Werk ist es hell.
 
 - **Gedämpft** bleibt hell, nur wird Weiß zu ruhigem Grau. **Dunkel** hat dunkle Flächen und helle Schrift, der gefüllte Knopf wird hell.
 - Farbige Zeichen, Fensterknöpfe und Logo behalten ihre Farbe. Dunkle Symbole bekommen im Dunkeln einen feinen hellen Rand.
-- **Nach Uhrzeit:** ab 7 Uhr hell, ab 16 Uhr langsam ruhiger, um 20 Uhr dunkel, um 22 Uhr ganz dunkel. Alle vier Zeiten sind einstellbar, ein Klick auf die Linie setzt einen weiteren Punkt. Das ist der Standard, wenn der Wechsel an ist. „Nach Sonnenstand“ ist ein Schalter dazu. Den Ort trägt man selbst ein, sonst gilt grob die Stadt der Zeitzone. Beim Einschalten steht direkt am Schalter: „Dafür braucht NyuOS deinen Standort. Er bleibt auf diesem PC.“ Dazu, welcher Ort gerade gilt, mit „Ändern“.
+- **Nach Uhrzeit:** ab 7 Uhr hell, ab 16 Uhr langsam ruhiger, um 20 Uhr dunkel, um 22 Uhr ganz dunkel. Alle vier Zeiten sind einstellbar, ein Klick auf die Linie setzt einen weiteren Punkt. Das ist der Standard, wenn der Wechsel an ist. „Nach Sonnenstand“ ist ein Schalter dazu. Der Ort kommt von selbst aus dem Standort des Geräts. Kann es ihn nicht bestimmen, gilt grob die Stadt der Zeitzone. Eintippen muss man ihn nie. Beim Einschalten steht direkt am Schalter: „Dafür braucht NyuOS deinen Standort. Er bleibt auf diesem PC.“ Dazu, welcher Ort gerade gilt.
 - Nie in einem Zug von hell nach dunkel, auf halbem Weg wären Schrift und Fläche gleich grau. Erst wird gedämpft, dann tauschen beide in unter einer halben Sekunde. Der Tausch wartet, solange jemand tippt oder ein Programm im Vollbild läuft.
 - Fremde Programme ohne dunkles Aussehen bleiben hell und werden auf Wunsch gedämpft.
 
