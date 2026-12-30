@@ -269,6 +269,18 @@ Freigegeben am 30.12.2026, noch nicht gebaut. Zum Ausprobieren: `entwuerfe/2026-
 - **Danach** kommt unten rechts eine kleine Karte mit dem Bild. Ein Klick führt zum Bearbeiten. Es öffnet sich nie von selbst ein Fenster. Erkannter Text steht rechts neben dem Bild, Verdecktes heißt dort „[verdeckt]“. Angeheftete Bilder zeigen ihr Kreuz erst unter der Maus.
 - **Malen:** Werkzeuge stehen links auf dem Glas, Farben und Dicke oben. Die gewählte Farbe steht größer vor den anderen und hat in der Reihe einen Ring. Pfeil, Rahmen, Stift und Text sind dieselben wie beim Bildschirmfoto. Pinsel, Ebenen, Farben und Filter klappen rechts in einer Leiste auf, 290 breit, immer nur eine davon. Das Fenster wird dabei breiter, das Bild bleibt ganz zu sehen. Jeder Pinsel zeigt einen gemalten Strich, jede Ebene ein kleines Bild. Durchsichtiges ist grau-weiß kariert.
 
+### Einstellungen: Grafiktablett
+
+Freigegeben am 30.12.2026, noch nicht gebaut. Bilder: `entwuerfe/2026-12-30/grafiktablett*.png`, zum Anklicken in `neue-apps-ausprobieren.html` hinter dem Zahnrad.
+
+- Oben je Gerät eine Karte, das gewählte hat einen Rahmen in der Farbe der Seite
+- Tablett und Bildschirme sind gezeichnet, wie sie wirklich stehen. Das Rechteck auf dem Tablett zeigt seine Größe in Millimetern
+- **Rechtecke zum Ziehen:** Griffe nur in den Ecken, ziehen geht auch an jeder Kante. In der Mitte zeigt die Maus vier Pfeile, an Kante und Ecke zwei. Gilt überall, wo man eine Fläche aufzieht
+- Ab Werk wählt man einen ganzen Bildschirm. „Nur ein Teil vom Bildschirm“ legt dort ein zweites Rechteck an
+- „Absolut“ und „Relativ“ stehen neben der Überschrift. Bei „Relativ“ fällt weg, was dann nichts tut
+- Was man einstellt, probiert man direkt daneben aus: die Druckkurve hat ein Feld zum Malen
+- Eine Taste am Tablett leuchtet auf, solange die Maus auf ihrer Zeile steht
+
 ### Fragen und Bestätigen
 
 Eine Karte für alles, was der Mensch selbst entscheiden muss: Internet, Mikrofon, Administratorrechte, PIN ändern, KI-Agenten.
