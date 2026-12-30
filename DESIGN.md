@@ -319,8 +319,10 @@ Klickbar: [Regler](entwuerfe/regler-klar.html). Alle Regler sehen gleich aus: Le
 - **Nur angeklickt:** Verändert der Klick nichts, laufen kleine Wellen nach beiden Seiten.
 - **Ziehen:** Der Regler folgt der Maus, bis die Taste losgelassen wird, auch wenn sie dabei weit nach oben, unten oder aus dem Fenster fährt. Wer den Knopf neben der Mitte trifft, verschiebt ihn dadurch nicht.
 - **Lautstärke:** Beim Loslassen kommt der Hinweiston „Strömung“, genau so laut wie eingestellt. Bei einem Programm oder Kanal ist er so laut, wie dieses Programm jetzt klingt. Stumm bleibt still.
-- **Ladebalken** laufen in einem Zug. Kommt ein neuer Stand, behält der Balken seinen Schwung und fährt nicht jedes Mal neu an, sonst ruckelt er. Nur am Ende rollt er sanft aus. Er zeigt nie mehr, als wirklich geschafft ist. Auch beim Installieren gibt es einen Balken, nicht nur Text.
-- **Weniger Bewegung:** Wellen und Gleiten entfallen. Der Knopf zeigt weiter, dass er angefasst ist.
+- **Ladebalken** laufen in einem Zug. Kommt ein neuer Stand, behält der Balken seinen Schwung und fährt nicht jedes Mal neu an, sonst ruckelt er. Nur am Ende rollt er sanft aus. Er überholt den Stand nie und geht nie zurück. Auch beim Installieren gibt es einen Balken, nicht nur Text.
+- **Prozent beim Laden und Installieren:** Laden zählt 60, Installieren 40. Laden ist gemessen (Bytes durch die Größe vom Server). Installieren ist geschätzt nach dem, was auf der Platte dazukommt. Erwartet wird das Vierfache der geladenen Datei, mindestens 400 MB. Kommt mehr, wird der Balken immer langsamer und wartet unter 100. Fertig ist er erst, wenn der Installer sich beendet.
+- **Haken in Kästchen** schreiben sich wie mit einem Stift, in 380 ms: kurz runter, am Knick fast stehen, dann mit Schwung hoch. Enden und Knick sind rund, der lange Strich ist leicht gebogen. Beim Abwählen verblasst er in 120 ms. Er ploppt nie auf.
+- **Weniger Bewegung:** Wellen und Gleiten entfallen, der Haken ist sofort da. Der Knopf zeigt weiter, dass er angefasst ist.
 
 ### Endlose Bewegungen
 
