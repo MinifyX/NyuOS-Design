@@ -321,7 +321,7 @@ Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Die Freig
 
 ### Glücksrad
 
-Entwurf vom 30.12.2026: `gluecksrad*.png`. Die Freigabe steht noch aus.
+Entwurf vom 30.12.2026: `gluecksrad*.png`. Freigegeben am 30.12.2026.
 
 - Kräftige, aber gedämpfte Farben, weißer Rand, dunkle Schrift. Zwei Felder nebeneinander haben nie dieselbe Farbe
 - Es dreht schnell los und läuft sanft aus. Der Zeiger kippt bei jedem Feld kurz an. Wer Bewegungen abgeschaltet hat, sieht das Ergebnis fast sofort
