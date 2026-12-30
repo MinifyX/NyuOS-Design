@@ -166,7 +166,8 @@ Einstellungen, Systemmonitor und Dateien sind aus denselben Teilen gebaut.
 - Inhalt liegt in schwebenden Karten. Zeilen sind 44 hoch, mit zweiter Zeile 60.
 - Schaltet man zwischen zwei Ansichten um, stehen beide nebeneinander auf `elevated`, die gewählte ist gefüllt in `accent`.
 - Kurven sind grau. Farbe steht nur am Zeichen und dort, wo etwas auffällt.
-- Unterseiten nennen den Weg im Titel: ein Pfeil zurück, „Standardprogramme ›“ in `muted`, dahinter die Seite selbst.
+- **Zurück führt immer zu der Seite, die man davor gesehen hat.** Das gilt überall und in jedem Programm, auch wenn ein Knopf, die Suche oder die Seitenleiste in einen anderen Bereich geführt hat. Die Seite steht danach an derselben Stelle wie vorher, mit derselben Auswahl. Was es nicht mehr gibt, wird übersprungen. Nur wer eine Unterseite direkt geöffnet hat, kommt zum übergeordneten Bereich.
+- Unterseiten nennen den Weg im Titel: ein Pfeil zurück, die davor gesehene Seite wie „Nach Uhrzeit ›“ in `muted`, dahinter die Seite, auf der man ist. Wer von einer Hauptseite zurück kann, sieht nur den Pfeil.
 - Tabs stehen in der Titelleiste, rechts daneben die Fensterknöpfe. Sie sind 42 hoch, der aktive hat die Farbe des Inhalts. Dateien und Konsole haben sie.
 - Balken haben immer zwei runde Enden, der gefüllte Teil genauso wie der Rest. Sehr kleine Anteile werden zum Punkt, nie zum Strich.
 - Wer Aussehen oder Bewegung einstellt, sieht eine kleine Vorschau. Sie läuft nur unter dem Zeiger oder mit Fokus.
@@ -174,6 +175,7 @@ Einstellungen, Systemmonitor und Dateien sind aus denselben Teilen gebaut.
 ### Einstellungen
 
 - Eine Einstellung ist eine Zeile: links der Name, rechts die Auswahl. 52 hoch, mit einer Erklärung darunter 60. Zusammengehöriges steht in einer Karte, getrennt durch feine Linien.
+- Eine Auswahl sagt ohne Erklärung, was sie bewirkt. In „Unerkannt in fremden Netzen“ heißt es „Erkennbar“ und „Unerkannt“, nicht „Echt“ und „Zufällig“.
 - Zwei bis vier kurze Möglichkeiten stehen nebeneinander in einer Fläche in `elevated`, 28 hoch, die gewählte gefüllt in `accent`. Alle sind gleich breit und einzeilig, beim Umschalten ändern sich weder Breite noch Höhe. Jede hat höchstens 12 Zeichen und kommt ohne Erklärung aus: „Wenn voll“ statt „Wenn wenig Platz ist“. Geht es wirklich nicht kürzer, steht die Erklärung klein unter dem Namen der Einstellung, nie in der Auswahl. Mehr oder längere kommen in ein Auswahlfeld mit Winkel.
 - Passt die Auswahl nicht neben den Namen, rückt sie darunter. Nie breite Kästen für ein einzelnes Wort.
 - Vorschaubilder gibt es nur, wenn man die Wirkung sonst nicht sieht. Ändert sich das Echte beim Einstellen sofort mit, wie bei der Taskleiste, braucht es keine.
