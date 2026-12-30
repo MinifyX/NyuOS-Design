@@ -319,12 +319,15 @@ Entwurf vom 30.12.2026: `automationen*.png`, zum Ausprobieren `neue-apps-ausprob
 
 Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Die Freigabe steht noch aus. Liste mit Symbol, Zeit und Ergebnis, rechts die Einzelheiten der gewählten Aufgabe.
 
-### Tags in „Dateien“
+### Tags in „Dateien“ und in der Suche
 
 Entwurf vom 30.12.2026: `tags*.png`. Die Freigabe steht noch aus.
 
+- „Dateien“ bleibt der gewohnte Explorer mit Tabs, Pfad, Ordnern, Spalten und Statuszeile. Tags kommen dazu und ersetzen nichts. Wer keine benutzt, sieht keine Spalte dafür und blendet sie links aus
 - Ein Tag ist ein kleines Schild mit Farbpunkt und Namen, nie nur eine Farbe. Vorschläge haben statt der Füllung nur einen Rand
-- Links stehen Tags und kluge Ordner, rechts die Tags der gewählten Dateien. Dateien zieht man auf einen Tag
+- Links stehen die Tags unter den Laufwerken. Dateien zieht man auf einen Tag, oder man nimmt die Farbzeile unten im Kontextmenü
+- Ein Klick auf einen Tag zeigt Treffer aus allen Ordnern, dann gibt es die Spalte „Ordner“. „Zurück“ führt wieder in den Ordner davor
+- In der Suche über den ganzen Bildschirm steht der Tag als eigener Treffer, darunter die Dateien mit Farbpunkten. Rechts liegt die Vorschau mit ausgeschriebenen Tags
 - Bei jedem Vorschlag steht in einem Satz, woran er erkannt wurde. Übernehmen und Ablehnen lassen sich zurücknehmen
 
 ### Erweiterte Firewall
