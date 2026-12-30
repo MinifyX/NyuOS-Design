@@ -202,7 +202,7 @@ Freigegeben am 24.12.2026 und gebaut. Neben „CPU“ steht der Umschalter „Ge
 
 ### Speicher
 
-Je Laufwerk eine Karte mit einem einfarbigen Balken, belegt von gesamt. Darunter „Was Platz braucht“: ein Balken, 22 hoch, der nur das Belegte aufteilt, und ein Baum von groß nach klein. Zwischen den Stücken sind 2 Punkte Luft, nur außen ist er rund. So bleibt auch auf einem fast leeren Laufwerk jede Art zu erkennen. Neben jeder Farbe steht Text.
+Je Laufwerk eine Karte mit einem einfarbigen Balken, belegt von gesamt. Darunter „Was Platz braucht“: ein Balken, 22 hoch, für das ganze Laufwerk, und die Arten von groß nach klein. Rechts im Balken steht immer der freie Platz in `border`, und die letzte Zeile heißt „Frei“. Sonst sähe ein fast leeres Laufwerk voll aus. Zwischen den Stücken sind 2 Punkte Luft, nur außen ist er rund. Jede Art ist mindestens 8 breit, so bleibt sie auch auf einem großen, leeren Laufwerk zu erkennen. Anteile zählen immer vom ganzen Laufwerk. Neben jeder Farbe steht Text.
 
 | Was | Farbe |
 | --- | --- |
@@ -211,7 +211,8 @@ Je Laufwerk eine Karte mit einem einfarbigen Balken, belegt von gesamt. Darunter
 | Eigene Dateien | `#00b894` |
 | Downloads | `#f2a600` |
 | Papierkorb | `#ee7fac` |
-| Anderes | `#a0a0a8` |
+| Anderes, noch nicht Gezähltes | `#a0a0a8` |
+| Frei | `border` |
 
 Die Reihenfolge ist auf Farbsehschwächen geprüft und bleibt immer gleich, auch wenn eine Art fehlt.
 
