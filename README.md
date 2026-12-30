@@ -2,7 +2,9 @@
 
 Logo, Farben, Schriften, Zeiger, Hintergründe und Regeln für alles, was zu [NyuOS](https://nyuos.de) gehört: das System, die Webseite und eigene System-Programme.
 
-`uebersicht.html` zeigt alles auf einer Seite. Zum Ansehen im Ordner `python -m http.server` starten und `http://localhost:8000/uebersicht.html` öffnen.
+Alles zum Ansehen und Ausprobieren gibt es auf [nyuos.de/design](https://nyuos.de/design/).
+
+Hier liegt immer nur, was gerade gilt. Überholte Regeln, Entwürfe und Bilder werden gelöscht, ältere Fassungen hebt Git auf.
 
 | Wo | Was |
 | --- | --- |
@@ -13,7 +15,7 @@ Logo, Farben, Schriften, Zeiger, Hintergründe und Regeln für alles, was zu [Ny
 | `zeiger/` | Mauszeiger für Windows und macOS |
 | `hintergruende/` | Hintergründe für 16:9, Ultrawide und MacBook |
 | `bewegung/ring.js` | Das Logo, das auf Klicks reagiert |
-| `entwuerfe/` | Freigegebene Entwürfe, zum Ansehen und Durchklicken |
+| `entwuerfe/` | Gültige Entwürfe, zum Ansehen und Durchklicken |
 
 ## Woher die Werte kommen
 

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Regler Klar: der Rand</title>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Regler</title>
 <link rel="stylesheet" href="../farben.css">
 <style>
 *{box-sizing:border-box}
@@ -13,7 +13,7 @@ h2{font-size:16px;margin:0}section>p{margin:2px 0 14px;color:#55545c;min-height:
 canvas{display:block;width:100%;height:72px;margin:-12px 0;touch-action:none;cursor:pointer;border-radius:12px}canvas:focus-visible{outline:2px solid var(--accent,#5f5d66);outline-offset:1px}
 label{display:inline-flex;gap:8px;margin-top:22px}
 </style></head><body><main>
-<h1>Regler „Klar“: der Rand des Knopfs</h1>
+<h1>Regler</h1>
 <p>Zieh sie, klick auf den Knopf und klick irgendwo auf den Strich. Langsam und kurz macht kleine Wellen, schnell und weit große.</p>
 <div class="wahl" id="wahl"></div>
 <label><input type="checkbox" id="ruhig"> Weniger Bewegung</label>
@@ -23,10 +23,7 @@ const misch=(a,b,t)=>a.map((x,i)=>x+(b[i]-x)*t),rgb=(f,a=1)=>`rgba(${f.map(Math.
 const kreis=wo=>{wo=((wo%6)+6)%6;return misch(BUNT[Math.floor(wo)],BUNT[(Math.floor(wo)+1)%6],wo%1)};
 const EASE=t=>t>=1?1:1-2**(-10*t);
 const REGLER=[['Lautstärke',55,null,5],['Gespräch',70,[31,157,118],3],['Musik',38,[217,70,126],0]];
-const FORMEN=[
- ['1','Lichtkante','Eine haarfeine Linie, oben hell, zur Seite läuft sie aus. So fällt Licht auf Glas.','licht'],
- ['2','Randlos','Gar keine Linie. Nur die Wölbung und der Schatten zeigen, wo das Glas aufhört.','ohne'],
- ['3','Farbkante','Der Rand nimmt die Farbe auf, die unter ihm liegt.','farbe']];
+const FORMEN=[['Farbkante','Der Rand nimmt die Farbe auf, die unter ihm liegt.','farbe']];
 // Farben mischen, wie das Auge sie sieht (Oklab). Sonst liegt zwischen Grün und Orange ein schmutziges Grau.
 const hin=f=>{const [r,g,b]=f.map(v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4),l=Math.cbrt(.4122214708*r+.5363325363*g+.0514459929*b),m=Math.cbrt(.2119034982*r+.6806995451*g+.1073969566*b),s=Math.cbrt(.0883024619*r+.2817188376*g+.6299787005*b);
   return[.2104542553*l+.793617785*m-.0040720468*s,1.9779984951*l-2.428592205*m+.4505937099*s,.0259040371*l+.7827717662*m-.808675766*s]};
@@ -122,5 +119,5 @@ function bau(form,[name,wert,eigen,anfang],wohin){
   c.onkeydown=e=>{const um={ArrowRight:5,ArrowUp:5,ArrowLeft:-5,ArrowDown:-5}[e.key];if(!um)return;e.preventDefault();const alt=wert;ab=ruhig?null:{von:zeigt,seit:performance.now()};wert=Math.max(0,Math.min(100,wert+um));offen={um:wert-alt};los()};
   new ResizeObserver(()=>{if(c.clientWidth!==B){B=c.clientWidth;wasser=new Wasser(B);male()}}).observe(c);
 }
-for(const [zeichen,name,text,form] of FORMEN){const o=document.createElement('section');o.innerHTML=`<h2>${zeichen}. ${name}</h2><p>${text}</p>`;document.getElementById('wahl').append(o);REGLER.forEach(r=>bau(form,r,o))}
+for(const [name,text,form] of FORMEN){const o=document.createElement('section');o.innerHTML=`<h2>${name}</h2><p>${text}</p>`;document.getElementById('wahl').append(o);REGLER.forEach(r=>bau(form,r,o))}
 </script></body></html>

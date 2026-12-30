@@ -70,7 +70,7 @@ export function ring(canvas, { ink = "#1b1a1f", pad = 0, depth = 0.05 } = {}) {
     place(inner);
     g.lineWidth = 10;
     g.lineCap = "round";
-    g.strokeStyle = g.fillStyle = ink;
+    g.strokeStyle = g.fillStyle = typeof ink === "function" ? ink() : ink;
     g.beginPath(), g.arc(0, 0, 6, 0, 7), g.fill();
     place(outer);
     // Unter dem bunten Bogen bleibt das Dunkle weg, sonst schiene es an dessen geglätteten Kanten durch.
@@ -117,6 +117,8 @@ export function ring(canvas, { ink = "#1b1a1f", pad = 0, depth = 0.05 } = {}) {
     if (count >= 6) burst(8);
   };
   return {
+    // Neu malen, wenn sich die Farbe geändert hat. `ink` darf dafür auch eine Funktion sein.
+    draw,
     // Was liegt unter der Maus? Nur, wo wirklich etwas gezeichnet ist, dazu ein schmaler Rand für Finger.
     find(event) {
       const box = canvas.getBoundingClientRect(), unit = box.width / (64 * (1 + 2 * pad)), edge = event.pointerType === "touch" ? 2 : 0.5;

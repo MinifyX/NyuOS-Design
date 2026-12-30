@@ -1,5 +1,9 @@
 # So sieht NyuOS aus
 
+Hier steht immer nur, was gerade gilt. Wird etwas anders entschieden, ändert sich die Regel hier, und überholte Regeln, Entwürfe und Bilder verschwinden im selben Zug. Ältere Fassungen hebt Git auf.
+
+Zum Ausprobieren: [nyuos.de/design](https://nyuos.de/design/)
+
 ## Grundsatz
 
 Das System ist ruhig und grau, die Programme bringen die Farbe mit. Bunt wird es nur an kleinen Stellen, vor allem am Logo. Die Regenbogenfarben stehen für die Vielfalt der Systeme, die hier zusammenkommen, und für Pride.
@@ -65,7 +69,7 @@ Wartet das System wirklich auf etwas, dreht sich das Logo, eine Runde in 1,25 s.
 
 ## Fenster
 
-- Ecken 12, Schatten weich und 8 nach unten versetzt.
+- Fremde Programme: Ecken 12, Schatten weich und 8 nach unten versetzt. Eigene Programme haben „Fenster mit Tiefe“.
 - Verkleinern, Vergrößern und Schließen stehen rechts, je 31 breit. Das Zeichen selbst ist farbig (`#e59a00`, `#1fae58`, `#ee3f46`), ohne Kreis dahinter.
 - Im Hintergrund sind alle drei grau (`#8b8a93`).
 - Knöpfe, Felder und Listen haben Ecken von 8.
@@ -78,7 +82,7 @@ Wartet das System wirklich auf etwas, dreht sich das Logo, eine Runde in 1,25 s.
 
 ### Fenster mit Tiefe
 
-Freigegeben am 29.12.2026 für alle eigenen Programme, wird gerade gebaut. Den Anfang machen die Einstellungen.
+Gilt für alle eigenen Programme.
 
 - Die Seitenleiste ist aus Glas und reicht bis an den Fensterrand. Der Inhalt liegt als eigene, fast deckende Fläche darauf, 10 vom Rand, Ecken 14. Das Fenster hat Ecken 20.
 - Karten, Suchfeld und Knöpfe schweben: weicher Schatten statt grauem Rahmen, Ecken der Karten 17. Linien gibt es nur zwischen den Zeilen einer Karte.
@@ -119,16 +123,16 @@ Zu sehen in `entwuerfe/2026-12-29/tiefe.png`, `dunkel.png` und `entwuerfe/2026-1
 - Die Leiste schwebt: 50 hoch, 10 über dem unteren Rand, 12 von den Seiten, Ecken 16. Nur der Hintergrund scheint durch, keine Fenster.
 - Links das Logo, Programme mittig als Symbole, rechts Uhr und Status. Der Name erscheint unter dem Zeiger.
 - **Ziffern einer Uhr sind alle gleich breit.** Beim Weiterzählen bewegt sich nichts, auch mit Sekunden nicht. Das gilt überall, wo eine Uhrzeit läuft: Leiste, Dock, Kalender, Sperrbild und Einstellungen.
-- Das Startmenü ist 532 breit. Oben steht die Suche, darunter „Angeheftet“ mit großen Symbolen, „Zuletzt benutzt“ und „Alle Programme“ als Kacheln je Kategorie, mit bis zu vier kleinen Symbolen und der Anzahl.
-- Ein Klick auf eine Kategorie führt eine Ebene tiefer, „A bis Z“ zeigt alles in einer Liste. Die Suche findet Programme und eigene Dateien und ersetzt solange den ganzen Inhalt.
+- Das Startmenü ist 532 breit. Oben steht „Angeheftet“ mit großen Symbolen, darunter „Zuletzt benutzt“ und „Alle Programme“ als Kacheln je Kategorie, mit bis zu vier kleinen Symbolen und der Anzahl.
+- Ein Klick auf eine Kategorie führt eine Ebene tiefer, „A bis Z“ zeigt alles in einer Liste.
+- Ein Suchfeld hat das Startmenü nicht. Wer lostippt, sieht, wie dieselbe Fläche in die Suche übergeht. Ist der Text gelöscht, ist das Menü wieder da.
+- **Suche:** mitten auf dem Bildschirm, über jedem Programm, mit Starttaste+Leertaste oder der Lupe in der Leiste. Sie ist 780 breit, das Feld 66 hoch, jeder Treffer 56. Sie findet Programme, Dateien und Einstellungen, rechnet und stellt Timer. Neben den Treffern steht eine Vorschau.
 - Unten im Startmenü stehen links Bild und Name, ein Klick darauf öffnet „Konto“. Rechts stehen Sperren und ganz außen Ausschalten. Hinter Ausschalten liegt ein kleines Menü mit Abmelden, Neustart und Ausschalten. Es fragt nach, wenn noch etwas offen ist.
-- Mitteilungen kommen immer in die Pille oben in der Mitte. Nur Fragen des Systems, auf die jemand warten muss, sind Karten unten rechts, 400 breit, höchstens vier auf einmal. Wer die Pille abschaltet, bekommt alles als Karte.
-- Eine Frage hat ein graues „?“, Titel, Pfad, ein bis zwei kleine graue Zeilen und zwei Knöpfe, 112 × 32: links gefüllt „Erlauben“, rechts mit Rand „Verbieten“. Sie ist 146 hoch, mit zweiter Zeile 164.
-- Die Karte nimmt sich die Tastatur nie selbst. Win+N springt darauf, vorausgewählt ist „Verbieten“. Den gewählten Knopf zeigt ein Ring in Tinte: 2 stark, 2 Abstand.
+- Mitteilungen kommen immer in die Pille oben in der Mitte. Wer die Pille abschaltet, bekommt sie als Karten unten rechts. Fragen des Systems stehen in der Mitte, siehe „Fragen und Bestätigen“.
 
 ### Dock und Glas
 
-Freigegeben am 24.12.2026 und gebaut. Ab Werk bleibt es bei Leiste und Milchglas, beides lässt sich einzeln umstellen.
+Ab Werk bleibt es bei Leiste und Milchglas, beides lässt sich einzeln umstellen.
 
 - **Dock:** nur so breit wie sein Inhalt und mittig: Logo, Programme, Trennlinie, Papierkorb. Uhr und Status schweben daneben in einer eigenen Fläche.
 - Im Dock einstellbar: Größe, Vergrößern unter der Maus, Hüpfen beim Öffnen, Fenster ins Programmsymbol verkleinern, zuletzt benutzte Programme (bis zu drei), Papierkorb am Ende.
@@ -144,8 +148,6 @@ Freigegeben am 24.12.2026 und gebaut. Ab Werk bleibt es bei Leiste und Milchglas
 
 ## Schreibtisch
 
-Freigegeben am 24.12.2026 und gebaut.
-
 - Der Schreibtisch zeigt den Ordner „Desktop“. Der Papierkorb steht oben links, alles Weitere reiht sich darunter ein und lässt sich frei verschieben.
 - Namen haben höchstens zwei Zeilen, gewählt steht der ganze Name da. Auf dunklen Bildern wird die Schrift weiß.
 - Zeiger darüber: helle Fläche. Gewählt: Rahmen und Fläche. Gezogen: Das Symbol bleibt blass liegen.
@@ -157,11 +159,11 @@ Freigegeben am 24.12.2026 und gebaut.
 
 Einstellungen, Systemmonitor und Dateien sind aus denselben Teilen gebaut.
 
-- Links die Seitenleiste auf `surface`, rechts der Inhalt auf `canvas` mit 28 Rand. Unter 640 Breite fällt sie weg.
-- Jede Seite hat ein weißes Zeichen auf einem farbigen Quadrat, 24 × 24, Ecken 7. Die gewählte Seite liegt auf `elevated`, das Zeichen behält seine Farbe.
+- Aufbau wie in „Fenster mit Tiefe“: links die Seitenleiste, rechts der Inhalt mit 28 Rand. Unter 640 Breite fällt sie weg.
+- Jede Seite hat ein weißes Zeichen auf einem farbigen Quadrat, 24 × 24, Ecken 7. Das Zeichen behält seine Farbe, auch wenn die Seite gewählt ist.
 - Farben der Einstellungen: Aussehen `#e8628f`, Konto `#4f6bd8`, Speicher `#2f8fe0`, Netzwerk `#1f9d76`, Datum und Uhrzeit `#e58a2b`, Energie `#1f9d76`, Bedienungshilfen `#8a5ce6`, Standardprogramme `#d9534f`, Datenschutz & Sicherheit `#55555e`, Über dieses System `#8a5ce6`.
-- Der Name des Programms steht nur in der Titelleiste, darunter steht groß der Name der Seite. Knöpfe zur Seite stehen rechts daneben.
-- Inhalt liegt in weißen Karten mit feinen Linien dazwischen. Zeilen sind 44 hoch, mit zweiter Zeile 60.
+- Der Name des Programms steht nur in der Titelleiste, darunter steht groß der Name der Seite, davor ihr Symbol, 36 groß. Knöpfe zur Seite stehen rechts daneben.
+- Inhalt liegt in schwebenden Karten. Zeilen sind 44 hoch, mit zweiter Zeile 60.
 - Schaltet man zwischen zwei Ansichten um, stehen beide nebeneinander auf `elevated`, die gewählte ist gefüllt in `accent`.
 - Kurven sind grau. Farbe steht nur am Zeichen und dort, wo etwas auffällt.
 - Unterseiten nennen den Weg im Titel: ein Pfeil zurück, „Standardprogramme ›“ in `muted`, dahinter die Seite selbst.
@@ -185,18 +187,19 @@ Einstellungen, Systemmonitor und Dateien sind aus denselben Teilen gebaut.
 
 ### CPU je Kern
 
-Freigegeben am 24.12.2026 und gebaut. Neben „CPU“ steht der Umschalter „Gesamt“ und „Je Kern“, er merkt sich die Wahl. Bis acht Kerne stehen alle da, sonst die acht, die in der letzten Minute am meisten zu tun hatten, und „Alle Kerne anzeigen“. Kurven bleiben grau, über 90 % wird die Zahl fett.
+Neben „CPU“ steht der Umschalter „Gesamt“ und „Je Kern“, er merkt sich die Wahl. Bis acht Kerne stehen alle da, sonst die acht, die in der letzten Minute am meisten zu tun hatten, und „Alle Kerne anzeigen“. Kurven bleiben grau, über 90 % wird die Zahl fett.
 
 ### Dateien
 
-- Unter der Titelleiste Pfad, Suche und Ansichten (50 hoch). Die Seitenleiste ist 206 breit und liegt auf `canvas`, die Vorschau 272. Unten eine Statuszeile, 32 hoch.
-- Die Tabs liegen in der Titelleiste, nicht mehr in einer eigenen Zeile.
+- Unter der Titelleiste Pfad, Suche und Ansichten (50 hoch). Die Seitenleiste ist 230 breit und liegt auf dem Rahmen, der Inhalt daneben auf `surface`. Die Vorschau ist 272 breit. Unten eine Statuszeile, 32 hoch.
+- Die Tabs liegen in der Titelleiste.
+- **Zwei Ordner nebeneinander** sind zwei Karten mit runden Ecken und eigenem Rand, dazwischen liegen 12 Punkte Rahmen. Wo man gerade arbeitet, ist der Rand dunkler (`control` statt `border`), der Name steht fett und hat einen Strich in `accent` darunter.
 - Das Kontextmenü hat oben Ausschneiden, Kopieren, Einfügen, Umbenennen und Löschen als Zeichen, darunter Einträge mit Text und Untermenüs.
 - Links lässt sich ein Ordnerbaum einblenden. Gruppiert wird mit kleinen Überschriften und einer Anzahl, jeder Ordner merkt sich seine Ansicht.
 - Die Eigenschaften sind ein eigenes Fenster mit Seiten für Allgemeines und Rechte. Bei den Rechten steht zuerst nur das Wichtigste, der Rest hinter „Erweitert“.
 - Zeilen sind 34 hoch. Ordner sind blau, Dateien ein weißes Blatt mit farbigem Zeichen für die Art. Dieselben Symbole stehen in den Dialogen und in fremden Programmen.
 - Ein leerer Ordner sagt „Dieser Ordner ist leer.“
-- Startseite „Start“, freigegeben und gebaut am 26.12.2026: Je Laufwerk eine Karte, 86 hoch, Ecken 12, Abstand 12, in zwei Spalten, unter 560 Breite untereinander. Darauf ein Zeichen von 48 Punkten, der Name fett, ein Balken 8 hoch und „412 GB frei von 640 GB“. Das Laufwerk mit dem System trägt oben links das Logo. Darunter „Zuletzt benutzt“ und „Favoriten“ zum Umschalten, mit Name, Ort und Zeit. Was es nicht gibt, steht nicht da.
+- Startseite „Start“: Je Laufwerk eine Karte, 86 hoch, Ecken 12, Abstand 12, in zwei Spalten, unter 560 Breite untereinander. Darauf ein Zeichen von 48 Punkten, der Name fett, ein Balken 8 hoch und „412 GB frei von 640 GB“. Das Laufwerk mit dem System trägt oben links das Logo. Darunter „Zuletzt benutzt“ und „Favoriten“ zum Umschalten, mit Name, Ort und Zeit. Was es nicht gibt, steht nicht da.
 - Wird ein Laufwerk knapp, sind Balken und Zeichen der Karte orange und darunter steht „Wird knapp, 19 GB frei von 640 GB“. Fast voll ist rot und zeigt zusätzlich den Knopf „Aufräumen“. In der Seitenleiste bekommt nur ein fast volles Laufwerk ein rotes Zeichen. Farbe steht nie allein, immer mit Text.
 - In der Seitenleiste haben bekannte Ordner eine eigene Farbe und ein weißes Zeichen: Desktop `#2f8fe0`, Downloads `#1f9d76`, Dokumente `#5f5d66`, Bilder `#e8628f`, Musik `#e58a2b`, Videos `#8a5ce6`. „Start“ steht ganz oben mit einem Haus.
 
@@ -229,7 +232,7 @@ Ein eigenes Programm für „Was braucht so viel Platz?“. Zwei Hälften, mehr 
 - Farben der Reihe nach: `#1f9d76`, `#2f8fe0`, `#5f5d66`, `#e8628f`, `#8a5ce6`, `#e58a2b`, `#b07a2a`, der Rest `#86858e`.
 - Kleines fasst „Weitere 6“ zusammen. Unten steht, was gewählt ist, daneben „Im Dateimanager zeigen“ und „Löschen …“. Löschen ist endgültig und fragt nach, vorausgewählt ist „Nein“.
 - Oben rechts „Ordner“ und „Aufräumen“ zum Umschalten, in schmalen Fenstern steht der Knopf unten.
-- „Aufräumen“, freigegeben und gebaut am 26.12.2026: Groß steht, wie viel weg kann. Darunter eine Karte mit Zeilen zu 66, je Gruppe ein Kästchen, ein farbiges Zeichen, Name, ein Satz dazu, Größe und Pfeil zum Aufklappen. Angekreuzt ist nur, was sicher weg kann. Unten steht, wie viel gewählt ist und wie viel danach frei ist. Nach dem Löschen ist nichts mehr angekreuzt.
+- „Aufräumen“: Groß steht, wie viel weg kann. Darunter eine Karte mit Zeilen zu 66, je Gruppe ein Kästchen, ein farbiges Zeichen, Name, ein Satz dazu, Größe und Pfeil zum Aufklappen. Angekreuzt ist nur, was sicher weg kann. Unten steht, wie viel gewählt ist und wie viel danach frei ist. Nach dem Löschen ist nichts mehr angekreuzt.
 
 ### Standardprogramme
 
@@ -244,14 +247,14 @@ Ein eigenes Programm für „Was braucht so viel Platz?“. Zwei Hälften, mehr 
 - **Benutzer:** je Konto eine Zeile mit CPU, Arbeitsspeicher, Datenträger und Netzwerk, aufgeklappt die Programme dazu.
 - **Dienste:** Suche, Zustand und Starttyp in einer Liste. Starten, Anhalten und Neu starten stehen bei der gewählten Zeile.
 
-### Bestätigen
+### Fragen und Bestätigen
 
-Eine Karte für alles, was der Mensch selbst bestätigen muss: Administratorrechte, PIN ändern, später auch KI-Agenten und gespeicherte Schlüssel.
+Eine Karte für alles, was der Mensch selbst entscheiden muss: Internet, Mikrofon, Administratorrechte, PIN ändern, KI-Agenten.
 
-- Eine weiße Karte, 500 breit, mit 26 Rand, in der Mitte. Dahinter ist alles dunkel (`#14121a`, 45 %), und bis zur Antwort geht nichts anderes.
-- Oben Zeichen, Name und Herkunft des Programms, dann die Frage mit einem Satz darunter, dann eine Tabelle mit feinen Linien: Hersteller aus der geprüften Unterschrift (oder dass es keine gibt), Datei und Auftrag oder Befehl. Lange Angaben brechen um und werden nie abgeschnitten.
-- Rechts unten „Nicht erlauben“ (mit Rand, vorausgewählt) und „Erlauben“ (gefüllt). In den ersten 800 ms nimmt die Karte nichts an, damit niemand aus Versehen zustimmt.
-- Administratoren klicken oder tippen PIN oder Kennwort, je nach Einstellung. Alle anderen brauchen PIN oder Kennwort eines Administrators. Das Feld steht zwischen Tabelle und Knöpfen, „Stattdessen Kennwort“ links neben „Nicht erlauben“.
+- Sie ist 500 breit, steht in der Mitte und hat Ecken 24. Sie ist aus Glas, wenn die Leiste es ist. Bei Rechten und PIN ist dahinter alles dunkel (`#14121a`, 45 %), und bis zur Antwort geht nichts anderes.
+- Oben steht groß das Symbol des Programms mit einem Schein in dessen Farbe, darunter die Frage mit einem Satz. Dann kommt, was zu wissen und zu wählen ist, bei Rechten eine Tabelle mit feinen Linien: Hersteller aus der geprüften Unterschrift (oder dass es keine gibt), Datei und Auftrag oder Befehl. Lange Angaben brechen um und werden nie abgeschnitten.
+- Unten zwei gleich breite Knöpfe, 44 hoch: links „Nicht erlauben“, rechts gefüllt „Erlauben“. Vorausgewählt ist immer „Nicht erlauben“. In den ersten 800 ms nimmt die Karte nichts an, damit niemand aus Versehen zustimmt.
+- Administratoren klicken oder tippen PIN oder Kennwort, je nach Einstellung. Alle anderen brauchen PIN oder Kennwort eines Administrators. Das Feld steht zwischen Tabelle und Knöpfen, dazu „Stattdessen Kennwort“.
 - Nach einem Fehler werden Rahmen und Satz unter dem Feld rot, das Feld ist wieder leer.
 - Eine neue PIN legt man auf derselben Karte fest: ausweisen, neue PIN, noch einmal. Oben steht dabei immer nur ein Schritt.
 
@@ -274,7 +277,7 @@ Dunkle Tinte mit weißem Rand, runde Enden, 17 Formen. Farbe steht nur dort, wo 
 
 „Ring hell“ ist die Vorgabe. Jedes Motiv gibt es für 16:9, Ultrawide (21:9) und MacBook (16:10), den Ring auch für Superwide (32:9). Motive werden für das Format neu gesetzt und nie gestreckt.
 
-Eigene Bilder liegen im Ordner „Bilder\Wallpaper“ des Benutzers und erscheinen von selbst. Freigegeben am 24.12.2026 und gebaut:
+Eigene Bilder liegen im Ordner „Bilder\Wallpaper“ des Benutzers und erscheinen von selbst:
 
 - In „Aussehen“ stehen höchstens zwei Reihen: das gewählte Bild, die neuesten eigenen, dann einige von NyuOS. Der Rest liegt in „Alle Hintergründe“, getrennt nach „Eigene“ und „Von NyuOS“.
 - Umbenannt wird direkt am Namen, mit dem Stift oder F2. Bilder von NyuOS haben keinen Stift.
@@ -286,7 +289,7 @@ Vier Farbschemata zur Wahl, dazu eigene Farben. Schriftgröße auch mit Strg und
 
 ## Hell, gedämpft, dunkel
 
-Freigegeben am 24.12.2026, wird gebaut. Ab Werk ist es hell.
+Ab Werk ist es hell.
 
 - **Gedämpft** bleibt hell, nur wird Weiß zu ruhigem Grau. **Dunkel** hat dunkle Flächen und helle Schrift, der gefüllte Knopf wird hell.
 - Farbige Zeichen, Fensterknöpfe und Logo behalten ihre Farbe. Dunkle Symbole bekommen im Dunkeln einen feinen hellen Rand.
@@ -307,7 +310,7 @@ Bewegung antwortet auf etwas, das jemand getan hat, oder zeigt, dass gewartet wi
 
 ### Regler und Ladebalken
 
-Wunsch vom 29.12.2026, freigegeben als „Klar, Farbkante“. Klickbar: [Regler](entwuerfe/regler-klar.html). Alle Regler sehen gleich aus: Leiste, Kontrollzentrum, Mixer, Einstellungen und Windows-Programme.
+Klickbar: [Regler](entwuerfe/regler-klar.html). Alle Regler sehen gleich aus: Leiste, Kontrollzentrum, Mixer, Einstellungen und Windows-Programme.
 
 - **Strich:** 7 hoch, bis zum Knopf bunt. Wer eine eigene Farbe gewählt hat, bekommt die.
 - **Knopf:** eine klare Linse, 30 × 18, mit bunter Kante. Angefasst wächst sie um 5 zu jeder Seite und 3 nach oben und unten.
@@ -326,8 +329,6 @@ Wunsch vom 29.12.2026, freigegeben als „Klar, Farbkante“. Klickbar: [Regler]
 - Eine Anzeige, die abläuft, ist erst leer, wenn es wirklich vorbei ist.
 
 ### Weitere Bewegungen
-
-Freigegeben am 24.12.2026 und gebaut:
 
 - **Startmenü und Kalender** öffnen ab Werk „Nacheinander“: Das Fenster wächst in 200 ms von 94 % und 10 tiefer auf seine Größe. Die Zeilen rücken von unten nach oben nach, je 190 ms, im Abstand von 13 ms, zusammen etwa 330 ms. Zu geht es in 130 ms.
 - In „Aussehen“ lässt sich das ändern: Aufklappen (180 ms), Hochgleiten (240 ms), Nacheinander, Kreis (320 ms) oder Aus.
@@ -384,11 +385,11 @@ Für Convertibles und Tablets, gewünscht am 29.12.2026, noch nicht gebaut.
 - Immer als ganzer Desktop im Format 16:9, gern als Seite zum Anklicken.
 - Mit den echten Symbolen der Programme, sonst mit gezeichneten. Nie Emojis oder Buchstaben als Symbol.
 - In Programmen trägt die Akzentfarbe, nicht der Regenbogen.
+- In `entwuerfe` liegt je Thema nur die gültige Fassung. Kommt eine neue, wird die alte gelöscht.
 - Bedienung liegt neben dem, was man bearbeitet, nie darüber.
 
 ## Noch offen
 
-- Gedämpft und Dunkel einbauen. Die Bilder dazu liegen in `entwuerfe`.
-- Suche nach Datum und Inhalt, Formatieren und Netzlaufwerke in „Dateien“ zeichnen
+- Suche nach Datum und Inhalt und Formatieren in „Dateien“ zeichnen
 - Eigene Symbole für alle System-Programme
 - Spaltenansicht und Pro-Modus in „Dateien“
