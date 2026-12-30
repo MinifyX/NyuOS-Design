@@ -307,6 +307,16 @@ Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/widgets*.png`, zum Ausprobieren `e
 - Rechts klappt „Widgets“ auf: erst die vom PC, dann die aus Home Assistant. Rechtsklick auf eine Karte ändert Größe und Sperrbildschirm
 - Verläufe haben eine Farbe und nennen den Wert unter der Maus
 
+### Zusatzfunktionen in den Einstellungen
+
+Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/zusatzfunktionen*.png`, zum Ausprobieren `entwuerfe/2026-12-30/neue-apps-ausprobieren.html#zusatz`. Wartet auf Freigabe.
+
+- Neun Gruppen als Karten statt einer Liste aus 130 Namen: Symbol, Name, ein Satz und wie viel davon an ist. Was es noch gar nicht gibt, ist blasser und sagt „Noch nicht da“
+- In der Gruppe steht je Funktion ein Satz, die Größe und ein Schalter. „Noch nicht da“ hat keinen Schalter. Einzelheiten klappen auf: Name in Windows, Dienst, Neustart
+- Die Suche findet auch den Namen aus Windows
+- Beim Einrichten läuft unten in der Zeile ein bunter Strich. Nur wenn ein Neustart nötig ist, erscheint unten eine Karte mit „Später“ und „Neu starten“
+- Unsicheres wie SMB 1.0 fragt vorher und gilt nur für das eine Gerät, das man nennt
+
 ### Ideenfläche
 
 Entwurf vom 30.12.2026: `ideenflaeche*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#space`. Freigegeben am 30.12.2026.
