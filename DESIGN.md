@@ -464,6 +464,7 @@ Klickbar: [Regler](entwuerfe/regler-klar.html). Alle Regler sehen gleich aus: Le
 - Bei falschem Kennwort wackelt das Feld kurz, dazu steht der Grund als Text darunter.
 - **Vom Anmelden zum Schreibtisch:** Ab Werk wird der Ring rundherum bunt, dreht sich mit Schwung und öffnet sich, dahinter liegt der Schreibtisch. Zur Wahl stehen auch Zum Startknopf, Hochgleiten, Überblenden, Nacheinander und Keine, in drei Tempi. Das Glas im Ring steht, nur die Farbe läuft, und ihr Tempo springt nie. Beim Sperren läuft es rückwärts.
 - **Fenster:** Verkleinern fliegt in 230 ms zum Symbol in Leiste oder Dock, Zeigen kommt von dort zurück. Vergrößern, Zurück und Anordnen wachsen in 240 ms an den neuen Platz (`cubic-bezier(0.16, 1, 0.3, 1)`), danach geht das alte Bild in 110 ms in das neue über. Umkehren geht mittendrin. Das gilt auch für Programme mit eigener Titelleiste.
+- **Ein Programm meldet sich:** Möchte ein Fenster im Hintergrund gesehen werden, hüpft sein Symbol einmal. Der Strich darunter wird 18 breit und orange (`#e08a2e`) und bleibt so, bis das Fenster nach vorn kommt. Es blinkt nie. Nach vorn drängen kann sich ein Programm nicht.
 - Eine Bewegung hält nie auf: Tippen und Klicken gehen sofort, auch mittendrin.
 
 Klickbar: [Startmenü und Kalender](entwuerfe/startmenue-animationen.html), [Uhr und Anmelden](entwuerfe/anmelden-bewegung.html), [Entsperren und Sperren](entwuerfe/entsperren.html), [Dock und Glas](entwuerfe/dock-glas.html).
