@@ -321,7 +321,7 @@ Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Die Freig
 
 ### Tags in „Dateien“ und in der Suche
 
-Entwurf vom 30.12.2026: `tags*.png`. Die Freigabe steht noch aus.
+Entwurf vom 30.12.2026: `tags*.png`. Freigegeben am 31.12.2026.
 
 - „Dateien“ bleibt der gewohnte Explorer mit Tabs, Pfad, Ordnern, Spalten und Statuszeile. Tags kommen dazu und ersetzen nichts. Wer keine benutzt, sieht keine Spalte dafür und blendet sie links aus
 - Ein Tag ist ein kleines Schild mit Farbpunkt und Namen, nie nur eine Farbe. Vorschläge haben statt der Füllung nur einen Rand
@@ -332,7 +332,7 @@ Entwurf vom 30.12.2026: `tags*.png`. Die Freigabe steht noch aus.
 
 ### Vorschau in „Dateien“
 
-Entwurf vom 31.12.2026: `dateien-vorschau*.png`. Die Freigabe steht noch aus.
+Entwurf vom 31.12.2026: `dateien-vorschau*.png`. Freigegeben am 31.12.2026.
 
 - Rechts steht der echte Inhalt statt eines Symbols: Seiten bei PDF und Word, Blätter bei Excel, formatierter Text bei Markdown, Foto und Video. Darunter Name, Größe und Tags
 - Die Leertaste öffnet dieselbe Vorschau groß, mit Glasrahmen und nur vier Knöpfen: Vorige, Nächste, Öffnen, Schließen. Fotos lassen sich dazu drehen
