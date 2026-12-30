@@ -317,7 +317,7 @@ Entwurf vom 30.12.2026: `automationen*.png`, zum Ausprobieren `neue-apps-ausprob
 
 ### Aufgabenplaner
 
-Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Die Freigabe steht noch aus. Liste mit Symbol, Zeit und Ergebnis, rechts die Einzelheiten der gewählten Aufgabe.
+Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Freigegeben am 31.12.2026. Liste mit Symbol, Zeit und Ergebnis, rechts die Einzelheiten der gewählten Aufgabe.
 
 ### Tags in „Dateien“ und in der Suche
 
@@ -342,7 +342,7 @@ Entwurf vom 31.12.2026: `dateien-vorschau*.png`. Freigegeben am 31.12.2026.
 
 ### Erweiterte Firewall
 
-Entwurf vom 30.12.2026: `firewall*.png`, Teil des Admin Centers. Die Freigabe steht noch aus.
+Entwurf vom 30.12.2026: `firewall*.png`, Teil des Admin Centers. Freigegeben am 31.12.2026.
 
 - Eingehend, Ausgehend, Blockiert und Prüfen liegen oben als Auswahl. Rechts steht die gewählte Regel
 - Ganz oben sagt ein Satz, was die Regel tut. Grün heißt erlaubt, Rot blockiert, das Wort steht immer dabei
