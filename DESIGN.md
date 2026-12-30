@@ -249,6 +249,26 @@ Ein eigenes Programm für „Was braucht so viel Platz?“. Zwei Hälften, mehr 
 - **Benutzer:** je Konto eine Zeile mit CPU, Arbeitsspeicher, Datenträger und Netzwerk, aufgeklappt die Programme dazu.
 - **Dienste:** Suche, Zustand und Starttyp in einer Liste. Starten, Anhalten und Neu starten stehen bei der gewählten Zeile.
 
+### Editor, Rechner, Bildschirmfoto und Malen
+
+Freigegeben am 30.12.2026, noch nicht gebaut. Zum Ausprobieren: `entwuerfe/2026-12-30/neue-apps-ausprobieren.html`.
+
+| Programm | Symbol | Gefüllte Knöpfe |
+| --- | --- | --- |
+| Editor | `#2f8fe0` | `#2373bd` |
+| Rechner | `#e58a2b` | `#c9731a` |
+| Bildschirmfoto | `#1f9d76` | `#17805f` |
+| Malen | `#e8628f` | `#c23f6d` |
+
+- Alle vier haben den Aufbau aus „Fenster mit Tiefe“, aber keine Seitenleiste mit Bereichen. Oben in der Fläche liegen die Werkzeuge, unten eine schmale Zeile mit Angaben zum Inhalt. Der Rechner hat statt beidem Anzeige und Tasten.
+- Das gewählte Werkzeug liegt als helle Karte in der Farbe des Programms. Jedes Werkzeug ist ein Zeichen mit Namen unter dem Zeiger.
+- Einen Schein gibt es in keinem der vier, denn neben dem Symbol steht kein großer Titel.
+- **Editor:** Die Dateien sind Tabs in der Titelleiste, ein Punkt statt des Kreuzes heißt „noch nicht gespeichert“. Suchen und Ersetzen klappt als eine Zeile über dem Text auf. Zoom, Zeilenenden und Zeichensatz stehen unten rechts und lassen sich dort anklicken. Der Text steht in UwU Console.
+- **Rechner:** Die Art (Standard, Wissenschaft, Programmierer, Umrechnen) wählt man am Namen in der Titelleiste. Über dem Ergebnis steht die ganze Rechnung. Solange sie nicht abgeschlossen ist, ist das Ergebnis `muted`. Ziffern sind weiß, Rechenzeichen getönt, nur „=“ ist gefüllt. Der Verlauf klappt rechts daneben auf und macht das Fenster breiter.
+- **Aufnehmen:** Der Bildschirm wird dunkler, oben schwebt eine Leiste mit Bereich, Fenster, Bildschirm, Alles und der Verzögerung. Der gewählte Teil bleibt hell und hat einen weißen Rand, seine Größe in Punkten steht darunter.
+- **Danach** kommt unten rechts eine kleine Karte mit dem Bild. Ein Klick führt zum Bearbeiten. Es öffnet sich nie von selbst ein Fenster.
+- **Malen:** Werkzeuge stehen links auf dem Glas, Farben und Dicke oben. Die gewählte Farbe steht größer vor den anderen und hat in der Reihe einen Ring. Pfeil, Rahmen, Stift und Text sind dieselben wie beim Bildschirmfoto.
+
 ### Fragen und Bestätigen
 
 Eine Karte für alles, was der Mensch selbst entscheiden muss: Internet, Mikrofon, Administratorrechte, PIN ändern, KI-Agenten.
