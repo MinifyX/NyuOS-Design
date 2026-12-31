@@ -385,6 +385,15 @@ Entwurf vom 30.12.2026: `tags*.png`. Freigegeben am 31.12.2026.
 - In der Suche über den ganzen Bildschirm steht der Tag als eigener Treffer, darunter die Dateien mit Farbpunkten. Rechts liegt die Vorschau mit ausgeschriebenen Tags
 - Bei jedem Vorschlag steht in einem Satz, woran er erkannt wurde. Übernehmen und Ablehnen lassen sich zurücknehmen
 
+### Befehle in der Suche
+
+Gebaut am 31.12.2026.
+
+- Befehle sind normale Treffer mit Zeichen, Namen und einem Satz darunter. Es gibt kein eigenes Fenster und keine Kürzel, die man kennen muss
+- Reihenfolge: eindeutige Antworten, Programme, Befehle und Fenster, die so anfangen, Einstellungen, der Rest, Dateien, das Web. Höchstens drei Befehle und drei Fenster
+- Ein Schalter sagt im Satz darunter, wie er gerade steht und was Enter tut
+- Was ausschaltet oder abmeldet, fragt in derselben Zeile nach: Der Name bekommt ein Fragezeichen, der Satz nennt die Folge. Rot ist nur das Zeichen
+
 ### Vorschau in „Dateien“
 
 Entwurf vom 31.12.2026: `dateien-vorschau*.png`. Freigegeben am 31.12.2026.
