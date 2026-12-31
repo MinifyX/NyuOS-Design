@@ -194,7 +194,7 @@ Neben „CPU“ steht der Umschalter „Gesamt“ und „Je Kern“, er merkt si
 
 ### Dateien
 
-- Unter der Titelleiste Pfad, Suche und Ansichten (50 hoch). Die Seitenleiste ist 230 breit und liegt auf dem Rahmen, der Inhalt daneben auf `surface`. Die Vorschau ist 272 breit. Unten eine Statuszeile, 32 hoch.
+- Unter der Titelleiste Pfad, Suche und Ansichten (50 hoch). Die Seitenleiste ist 230 breit und liegt auf dem Rahmen, der Inhalt daneben auf `surface`. Die Vorschau ist 328 breit. Unten eine Statuszeile, 32 hoch.
 - Die Tabs liegen in der Titelleiste.
 - **Zwei Ordner nebeneinander** sind zwei Karten mit runden Ecken und eigenem Rand, dazwischen liegen 12 Punkte Rahmen. Wo man gerade arbeitet, ist der Rand dunkler (`control` statt `border`), der Name steht fett und hat einen Strich in `accent` darunter.
 - Das Kontextmenü hat oben Ausschneiden, Kopieren, Einfügen, Umbenennen und Löschen als Zeichen, darunter Einträge mit Text und Untermenüs.
@@ -361,6 +361,8 @@ Entwurf vom 31.12.2026: `dateien-vorschau*.png`. Freigegeben am 31.12.2026.
 - Das Fenster passt sich dem Inhalt an: hoch für Seiten, breit für Tabellen und Videos. Der Wechsel folgt der Bewegungskurve
 - Seiten bleiben auch im Dunkeln weiß, Text und Tabellen werden dunkel
 - Seitenzahl, Blätter und Umschalter liegen klein am unteren Rand
+- Der Dateityp hat eine feste Farbe: Word und Texte mit Seiten blau, Tabellen grün, Folien orange, reiner Text grau. In der Spalte „Art“ steht der Name, den man kennt: Word, Excel, PowerPoint, Markdown, PDF
+- Geht keine Vorschau, stehen das Symbol und in einem Satz der Grund da: zu groß, beschädigt, Kennwort oder altes Format
 
 ### Erweiterte Firewall
 
