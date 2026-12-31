@@ -319,9 +319,12 @@ Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/zusatzfunktionen*.png`, zum Auspro
 
 ### Ideenfläche
 
-Entwurf vom 30.12.2026: `ideenflaeche*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#space`. Freigegeben am 30.12.2026.
+Freigegeben am 30.12.2026, gebaut am 31.12.2026: `os/ideenblatt` in NyuOS. Vorlage: `entwuerfe/2026-12-30/ideenflaeche*.png` und `gluecksrad*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#space`. KI, Sprache und Widgets fehlen noch.
 
-- **Farbe:** Petrol. Zettel haben sechs weiche Farben, im Dunkeln gedämpft statt grell
+- **Farbe:** Petrol, Symbol `#2a9db0`, gefüllte Knöpfe `#1b7f91`. Zettel haben sechs weiche Farben, im Dunkeln gedämpft statt grell: `#f2c53d #5aa9f0 #f08a8f #6fcf97 #a98bf0 #f5a55a`
+- **Heute und Versäumtes** stehen fett und orangerot, alle anderen Tage grau. Erledigtes ist durchgestrichen und blass
+- **Gewähltes** hat einen Rand in der Akzentfarbe, darüber schweben Farben und Aktionen. Rechts sitzt der Punkt für Linien, unten rechts der für die Größe
+- **Glücksrad:** eine Karte in der Mitte, das Fenster dahinter wird dunkler. Dreht 4,6 Sekunden, schnell los und sanft ans Ziel, der Zeiger schlägt an jeder Grenze aus
 - **Fläche:** feines Punktraster, Bereiche als getönte Rahmen mit Namen oben links, Verbindungen als weiche Kurven mit einem Punkt am Ende
 - **Werkzeuge** schweben unten in der Mitte, Übersicht und Zoom unten rechts
 - **Vorschläge der KI** liegen blass und gestrichelt daneben, mit Haken und Kreuz. Oben in der Spalte steht immer, wo die KI läuft und was sie sieht
