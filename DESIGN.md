@@ -80,6 +80,15 @@ Wartet das System wirklich auf etwas, dreht sich das Logo, eine Runde in 1,25 s.
 - Untermenüs bleiben offen, solange die Maus auf sie zuhält: Linien von der Maus zu allen vier Ecken des Untermenüs spannen eine unsichtbare Fläche auf, bei jeder Bewegung neu. Verlässt die Maus sie auf einen anderen Eintrag, wechselt es sofort. Neben dem Menü bleibt es offen, unter 4 Punkten Weg zählt noch keine Richtung.
 - Symbole werden beim Verkleinern gemittelt, nie durch Weglassen von Pixeln.
 
+### Einrasten und anheften
+
+- **Vorschau beim Ziehen:** Fläche in der eigenen Farbe mit 28 % Deckkraft, Rand 2 Punkte, Rundung wie ein Fenster, 6 Punkte Abstand zum Platz. Sie wächst in 200 ms aus dem Fenster an ihren Platz und liegt immer unter dem Fenster, das gezogen wird.
+- **Plätze:** Seiten sind Hälften, Ecken Viertel, oben ist die ganze Fläche, unten sind Drittel. Hochkant liegen die Drittel übereinander.
+- **Lösen:** Weggezogen bekommt das Fenster seine alte Größe, der Zeiger bleibt auf der Titelleiste.
+- **Immer vorn:** Ein angeheftetes Fenster hat einen 2 Punkte breiten Rand in der eigenen Farbe, auf Aufnahmen fehlt er.
+- **Wach bleiben:** Tasse aus `grafik::care`, als Kachel und neben der Uhr, solange es an ist.
+- **Farbpipette:** Lupe mit 13 mal 13 Punkten und feinem Gitter, der gewählte Punkt hat einen Rahmen, darunter Farbfeld und Code. Oben schwebt eine Leiste mit Schreibweise und den letzten acht Farben.
+
 ### Fenster mit Tiefe
 
 Gilt für alle eigenen Programme.
