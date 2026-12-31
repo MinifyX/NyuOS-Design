@@ -189,7 +189,7 @@ Einstellungen, Systemmonitor und Dateien sind aus denselben Teilen gebaut.
 So sind Firewall und Aufgabenplaner im Admin Center gebaut.
 
 - Die Liste liegt links auf der hellen Fläche. Das Gewählte steht rechts daneben auf dem Rahmen, nicht in einem eigenen Fenster
-- Was man rechts ändert, gilt sofort und steht gleich in der Liste. Es gibt keinen Knopf „Speichern“. Nach dem Löschen steht unten kurz „Rückgängig“
+- Was man rechts ändert, gilt sofort und steht gleich in der Liste. Es gibt keinen Knopf „Speichern“. Ausnahme: Kann ein halb getippter Wert etwas kaputt machen, stehen unten „Verwerfen“ und „Speichern“, wie bei Umgebungsvariablen und Hosts-Datei. Nach dem Löschen steht unten kurz „Rückgängig“
 - Ist das Fenster schmal, füllt das Gewählte die Fläche, und der Pfeil führt zurück zur Liste. Ganz schmal entfällt das Symbol neben dem Titel
 - Darf man etwas nicht ändern, steht statt des Schalters ein Schloss. Rechts sagt ein Satz warum, darüber steht „Als Administrator öffnen“
 - Ist die Liste leer, sagt ein Satz, wie man anfängt
@@ -403,6 +403,15 @@ Entwurf vom 30.12.2026: `firewall*.png`, Teil des Admin Centers. Freigegeben am 
 
 - Eingehend, Ausgehend, Blockiert und Prüfen liegen oben als Auswahl. Rechts steht die gewählte Regel
 - Ganz oben sagt ein Satz, was die Regel tut. Grün heißt erlaubt, Rot blockiert, das Wort steht immer dabei
+
+### Umgebungsvariablen und Hosts-Datei
+
+Gebaut am 31.12.2026, beide im Admin Center.
+
+- Farben: Variablen `#5aa86a`, Hosts `#8a5ce6`. Der Suchpfad hat ein blaues Ordnerzeichen und steht immer oben
+- Der Suchpfad ist eine Liste, je Ordner eine Zeile mit Pfeilen zum Verschieben. Fehlt ein Ordner, steht das in `caution` darunter
+- Fehler stehen beim Tippen gleich unter dem Feld, und „Speichern“ bleibt grau, bis es passt
+- Ein doppelter Name ist kein Fehler, nur ein Hinweis in `caution`
 
 ### Glücksrad
 
