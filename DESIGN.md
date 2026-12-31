@@ -252,7 +252,7 @@ Ein eigenes Programm für „Was braucht so viel Platz?“. Zwei Hälften, mehr 
 
 ### Editor, Rechner, Bildschirmfoto und Malen
 
-Freigegeben am 30.12.2026, noch nicht gebaut. Zum Ausprobieren: `entwuerfe/2026-12-30/neue-apps-ausprobieren.html`.
+Freigegeben am 30.12.2026. Der Editor ist gebaut (`os/schreibblatt` in NyuOS), die drei anderen noch nicht. Zum Ausprobieren: `entwuerfe/2026-12-30/neue-apps-ausprobieren.html`.
 
 | Programm | Symbol | Gefüllte Knöpfe |
 | --- | --- | --- |
