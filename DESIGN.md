@@ -284,7 +284,7 @@ Freigegeben am 30.12.2026, noch nicht gebaut. Bilder: `entwuerfe/2026-12-30/graf
 
 ### Player
 
-Freigegeben am 30.12.2026, noch nicht gebaut. Bilder: `entwuerfe/2026-12-30/player*.png`, zum Anklicken in `neue-apps-ausprobieren.html`. Die Funktionen folgen der VLC-Studie von [Juxtopposed](https://www.figma.com/community/file/1691465999134370980) (CC BY 4.0), das Aussehen ist unseres.
+Freigegeben am 30.12.2026. Für Musik gebaut am 31.12.2026: `os/klangblatt` in NyuOS. Videos fehlen noch. Bilder: `entwuerfe/2026-12-30/player*.png`, zum Anklicken in `neue-apps-ausprobieren.html`. Die Funktionen folgen der VLC-Studie von [Juxtopposed](https://www.figma.com/community/file/1691465999134370980) (CC BY 4.0), das Aussehen ist unseres.
 
 - Symbol `#8a5ce6`, gefüllte Knöpfe `#7a48dd`. Die Farbe lässt sich im Player ändern
 - Unten steht genau eine Zeile. Die Zeitleiste ist dick und an den Kapiteln unterbrochen, Lesezeichen sind orange Punkte darüber. Darunter lassen sich die Untertitel zeigen
