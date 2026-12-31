@@ -366,10 +366,13 @@ Vom 31.12.2026: `entwuerfe/2026-12-31/cove*.png`, klickbar `cove-ausprobieren.ht
 - Jede Zeile hat ihre Aktionen als Knopf und noch einmal per Rechtsklick
 - Löschen und hartes Ausschalten fragen vorher und sagen, was dabei bleibt
 
-### Remotedesktop
+### Verbindungen (Bildschirme und SSH)
 
-Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/remotedesktop*.png`, klickbar `remotedesktop-ausprobieren.html`. Wartet auf Freigabe.
+Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/verbindungen*.png`, klickbar `verbindungen-ausprobieren.html`. Die Bildschirme gefallen Mini, SSH wird noch gezeigt.
 
+- **Server über SSH** sind Karten wie alle anderen, mit dunkler Konsole als Bild. Daneben lassen sich Dateien, Tunnel und Befehle einblenden
+- **Wer dort schon angemeldet ist,** wählt mit zwei großen Karten „Übernehmen“ oder „Gleichzeitig“. Mehrere Bildschirme stehen als drei kleine Zeichnungen zur Wahl: Passend, Einzeln, Alle
+- **Hilfe** trennt „Im selben Netz“ (kurzer Code) und „Übers Internet“ (Einladung und Antwort). Dass es direkt und ohne Server geht und wo das scheitert, steht darunter
 - **Farbe:** Blau `#3d6fc4`. Verbindungen sind Karten mit dem letzten Bild, darunter Name, Adresse und ein Punkt für den Zustand
 - Offene Verbindungen sind Tabs in der Titelleiste und lassen sich als eigenes Fenster herausziehen. Ist keine offen, steht dort nur der gewöhnliche Titel
 - Was drüben mitlesen oder mithören kann (Ordner, Mikrofon, Kamera), steht orange über dem Bild, solange es offen ist
