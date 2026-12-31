@@ -252,7 +252,7 @@ Ein eigenes Programm für „Was braucht so viel Platz?“. Zwei Hälften, mehr 
 
 ### Editor, Rechner, Bildschirmfoto und Malen
 
-Freigegeben am 30.12.2026. Der Editor ist gebaut (`os/schreibblatt` in NyuOS), die drei anderen noch nicht. Zum Ausprobieren: `entwuerfe/2026-12-30/neue-apps-ausprobieren.html`.
+Freigegeben am 30.12.2026. Editor und Rechner sind gebaut (`os/schreibblatt`, `os/rechenblatt`, gemeinsame Teile in `os/blatt` in NyuOS), Bildschirmfoto und Malen noch nicht. Zum Ausprobieren: `entwuerfe/2026-12-30/neue-apps-ausprobieren.html`.
 
 | Programm | Symbol | Gefüllte Knöpfe |
 | --- | --- | --- |
@@ -265,7 +265,7 @@ Freigegeben am 30.12.2026. Der Editor ist gebaut (`os/schreibblatt` in NyuOS), d
 - Das gewählte Werkzeug liegt als helle Karte in der Farbe des Programms. Jedes Werkzeug ist ein Zeichen mit Namen unter dem Zeiger.
 - Einen Schein gibt es in keinem der vier, denn neben dem Symbol steht kein großer Titel.
 - **Editor:** Die Dateien sind Tabs in der Titelleiste, ein Punkt statt des Kreuzes heißt „noch nicht gespeichert“. Suchen und Ersetzen klappt als eine Zeile über dem Text auf. Zoom, Zeilenenden und Zeichensatz stehen unten rechts und lassen sich dort anklicken. Der Text steht in UwU Console. Muster setzt man aus Bausteinen mit normalen Wörtern zusammen („Zahl, 4-stellig“), darunter steht als Satz, was gefunden wird. Beim Ersetzen zeigt jede Zeile vorher und nachher. Die Markdown-Vorschau steht rechts neben dem Text.
-- **Rechner:** Die Art (Standard, Wissenschaft, Programmierer, Umrechnen) wählt man am Namen in der Titelleiste. Über dem Ergebnis steht die ganze Rechnung. Solange sie nicht abgeschlossen ist, ist das Ergebnis `muted`. Ziffern sind weiß, Rechenzeichen getönt, nur „=“ ist gefüllt. Der Verlauf klappt rechts daneben auf und macht das Fenster breiter. Grafik, Datum, Gehalt und Währung sind eigene Arten am selben Ort. Das kleine Fenster hat nur Anzeige und Tasten und bleibt vorn.
+- **Rechner:** Die Art (Standard, Wissenschaft, Programmierer, Grafik, Umrechnen, Datum, Gehalt) wählt man am Namen in der Titelleiste. Über dem Ergebnis steht die ganze Rechnung. Solange sie nicht abgeschlossen ist, ist das Ergebnis `muted`. Ziffern sind weiß, Rechenzeichen getönt, nur „=“ ist gefüllt. Der Verlauf klappt rechts daneben auf und macht das Fenster breiter. Grafik, Datum, Gehalt und Währung sind eigene Arten am selben Ort. Das kleine Fenster hat nur Anzeige und Tasten und bleibt vorn.
 - **Aufnehmen:** Der Bildschirm wird dunkler, oben schwebt eine Leiste mit Bereich, Fenster, Bildschirm, Alles und der Verzögerung. Der gewählte Teil bleibt hell und hat einen weißen Rand, seine Größe in Punkten steht darunter.
 - **Danach** kommt unten rechts eine kleine Karte mit dem Bild. Ein Klick führt zum Bearbeiten. Es öffnet sich nie von selbst ein Fenster. Erkannter Text steht rechts neben dem Bild, Verdecktes heißt dort „[verdeckt]“. Angeheftete Bilder zeigen ihr Kreuz erst unter der Maus.
 - **Malen:** Werkzeuge stehen links auf dem Glas, Farben und Dicke oben. Die gewählte Farbe steht größer vor den anderen und hat in der Reihe einen Ring. Pfeil, Rahmen, Stift und Text sind dieselben wie beim Bildschirmfoto. Pinsel, Ebenen, Farben und Filter klappen rechts in einer Leiste auf, 290 breit, immer nur eine davon. Das Fenster wird dabei breiter, das Bild bleibt ganz zu sehen. Jeder Pinsel zeigt einen gemalten Strich, jede Ebene ein kleines Bild. Durchsichtiges ist grau-weiß kariert.
