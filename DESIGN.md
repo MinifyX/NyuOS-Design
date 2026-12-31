@@ -353,7 +353,7 @@ Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/zusatzfunktionen*.png`, zum Auspro
 - Die Suche findet auch den Namen aus Windows
 - Beim Einrichten läuft unten in der Zeile ein bunter Strich. Nur wenn ein Neustart nötig ist, erscheint unten eine Karte mit „Später“ und „Neu starten“
 - Unsicheres wie SMB 1.0 fragt vorher und gilt nur für das eine Gerät, das man nennt
-- **In der Suche:** Was nicht installiert ist, steht hinter allem Installierten. Das Symbol ist grau mit gestricheltem Rand, darunter „Nicht installiert“ und die Größe. Enter installiert es und öffnet es danach
+- **In der Suche:** Was nicht installiert ist, steht hinter allem Installierten. Das Symbol ist grau mit gestricheltem Rand, darunter „Nicht installiert“ und die Größe. Enter installiert es und öffnet es danach. Beim Laden füllt sich das Symbol von unten mit seiner Farbe, der Rand geht erst am Ende weg. Ohne Internet steht das in derselben Zeile, mit „Nochmal“. Entwurf: `entwuerfe/2026-12-31/suche-extras.png`, klickbar `suche-extras-ausprobieren.html`, noch nicht freigegeben
 
 ### Cove: VMs und Container
 
