@@ -86,7 +86,9 @@ Wartet das System wirklich auf etwas, dreht sich das Logo, eine Runde in 1,25 s.
 - **Plätze:** Seiten sind Hälften, Ecken Viertel, oben ist die ganze Fläche, unten sind Drittel. Hochkant liegen die Drittel übereinander.
 - **Lösen:** Weggezogen bekommt das Fenster seine alte Größe, der Zeiger bleibt auf der Titelleiste.
 - **Immer vorn:** Ein angeheftetes Fenster hat einen 2 Punkte breiten Rand in der eigenen Farbe, auf Aufnahmen fehlt er.
-- **Wach bleiben:** Tasse aus `grafik::care`, als Kachel und neben der Uhr, solange es an ist.
+- **Aufteilungen:** Bleibt der Zeiger 450 ms auf dem Knopf zum Vergrößern, wächst darunter in 160 ms eine Karte mit sechs kleinen Bildschirmen. Das Feld unter dem Zeiger füllt sich mit der eigenen Farbe. Verlässt man sie, bleibt sie noch 350 ms.
+- **Anfassen:** Mit gehaltener Starttaste gibt es keine eigene Anzeige, nur das Fenster bewegt sich. Das Startmenü bleibt danach zu.
+- **Wach halten:** Tasse aus `grafik::care`, als Kachel und neben der Uhr, solange es an ist.
 - **Farbpipette:** Lupe mit 13 mal 13 Punkten und feinem Gitter, der gewählte Punkt hat einen Rahmen, darunter Farbfeld und Code. Oben schwebt eine Leiste mit Schreibweise und den letzten acht Farben.
 
 ### Fenster mit Tiefe
