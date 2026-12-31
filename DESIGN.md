@@ -342,13 +342,17 @@ Freigegeben am 30.12.2026, gebaut am 31.12.2026: `os/ideenblatt` in NyuOS. Vorla
 
 ### Automationen
 
-Entwurf vom 30.12.2026: `automationen*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#auto`. Freigegeben am 30.12.2026.
+Entwurf vom 30.12.2026: `automationen*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#auto`. Freigegeben am 30.12.2026, gebaut am 31.12.2026.
 
 - **Farbe:** Koralle. Jeder Baustein trägt das farbige Symbol seines Programms, Bausteine für den Ablauf sind braunorange
 - **Auslöser** sind links rund, alle anderen Schritte haben gleichmäßig runde Ecken
 - **Linien** laufen von links nach rechts. Nach einem Lauf sind sie grün und tragen die Zahl der Elemente, ein Klick darauf zeigt die Daten
 - **Übersicht** als Karten mit der Kette der Symbole, nicht als Liste. Ausgeschaltete Karten sind blasser
 - **Rechts** steht immer, was die Automation darf
+- **Einschalten** fragt erst: Eine Karte zählt auf, was die Automation dürfen soll. Kommt später etwas dazu, fragt sie wieder
+- **Probelauf** ist ab Werk an. Ergebnisse daraus sagen „würde“, damit niemand sie für echt hält
+- **Fehler** stehen in Worten am Baustein und in der Zeile im Verlauf, dort beginnt auch der zweite Versuch
+- **Lange Pfade** brechen nach einem Schrägstrich um, nie laufen sie aus der Karte
 
 ### Aufgabenplaner
 
