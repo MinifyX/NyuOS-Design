@@ -193,7 +193,9 @@ Einstellungen, Systemmonitor und Dateien sind aus denselben Teilen gebaut.
 - Kurven sind grau. Farbe steht nur am Zeichen und dort, wo etwas auffällt.
 - **Zurück führt immer zu der Seite, die man davor gesehen hat.** Das gilt überall und in jedem Programm, auch wenn ein Knopf, die Suche oder die Seitenleiste in einen anderen Bereich geführt hat. Die Seite steht danach an derselben Stelle wie vorher, mit derselben Auswahl. Was es nicht mehr gibt, wird übersprungen. Nur wer eine Unterseite direkt geöffnet hat, kommt zum übergeordneten Bereich.
 - Unterseiten nennen den Weg im Titel: ein Pfeil zurück, die davor gesehene Seite wie „Nach Uhrzeit ›“ in `muted`, dahinter die Seite, auf der man ist. Wer von einer Hauptseite zurück kann, sieht nur den Pfeil.
-- Tabs stehen in der Titelleiste, rechts daneben die Fensterknöpfe. Sie sind 42 hoch, der aktive hat die Farbe des Inhalts. Dateien und Konsole haben sie.
+- Tabs stehen in der Titelleiste, rechts daneben die Fensterknöpfe. Sie sind 42 hoch, der aktive hat die Farbe des Inhalts. Dateien, Konsole und Editor haben sie.
+- **Tabs lassen sich überall verschieben:** Der gezogene klebt am Zeiger, die anderen gleiten zur Seite. Zieht man ihn aus der Leiste heraus, geht ein neues Fenster mit genau diesem Tab auf, samt allem Ungespeicherten.
+- **Fremde Programmnamen stehen nirgends.** Wer nach ihnen sucht, findet unser Programm, darunter steht nur, was es macht.
 - Balken haben immer zwei runde Enden, der gefüllte Teil genauso wie der Rest. Sehr kleine Anteile werden zum Punkt, nie zum Strich.
 - Wer Aussehen oder Bewegung einstellt, sieht eine kleine Vorschau. Sie läuft nur unter dem Zeiger oder mit Fokus.
 
@@ -331,11 +333,12 @@ Freigegeben am 30.12.2026. Für Musik gebaut am 31.12.2026: `os/klangblatt` in N
 
 ### Widgets auf dem Schreibtisch
 
-Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/widgets*.png`, zum Ausprobieren `entwuerfe/2026-12-30/neue-apps-ausprobieren.html#zuhause`. Wartet auf Freigabe.
+Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/widgets*.png`, zum Ausprobieren `entwuerfe/2026-12-30/neue-apps-ausprobieren.html#zuhause`. Freigegeben am 31.12.2026.
 
 - Glaskarten auf einem Raster aus Quadraten: 148 breit, 16 Abstand, Ecken 24. Jede Karte gibt es in festen Größen, der Rest rückt nie von selbst
 - Oben links das Symbol, daneben Name und Zustand. Der Schein geht vom Symbol aus. Nur bei einem Licht, das an ist, wird er stärker und nimmt dessen Farbe an
-- Regler sind breite Balken, die man an jeder Stelle anfassen kann. Klick und Ziehen wirken sofort
+- Regler sind breite Balken in der Farbe des Widgets, mit Wasserkante und Linse wie unter „Regler und Ladebalken“. Man kann sie an jeder Stelle anfassen. Die Wellen bleiben im Balken und blinken nie
+- Schalter an Steckdosen gleiten weich hinüber, dabei wechselt die Farbe mit
 - Antwortet ein Gerät nicht, springt der Schalter zurück, die Karte wackelt kurz und dort steht „Keine Antwort“
 - Beim Ziehen erscheint das Raster, das Ziel leuchtet. Fenster liegen immer darüber
 - Rechts klappt „Widgets“ auf: erst die vom PC, dann die aus Home Assistant. Rechtsklick auf eine Karte ändert Größe und Sperrbildschirm
@@ -343,15 +346,37 @@ Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/widgets*.png`, zum Ausprobieren `e
 
 ### Zusatzfunktionen in den Einstellungen
 
-Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/zusatzfunktionen*.png`, zum Ausprobieren `entwuerfe/2026-12-30/neue-apps-ausprobieren.html#zusatz`. Wartet auf Freigabe.
+Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/zusatzfunktionen*.png`, zum Ausprobieren `entwuerfe/2026-12-30/neue-apps-ausprobieren.html#zusatz`. Freigegeben am 31.12.2026.
 
 - Neun Gruppen als Karten statt einer Liste aus 130 Namen: Symbol, Name, ein Satz und wie viel davon an ist. Was es noch gar nicht gibt, ist blasser und sagt „Noch nicht da“
 - In der Gruppe steht je Funktion ein Satz, die Größe und ein Schalter. „Noch nicht da“ hat keinen Schalter. Einzelheiten klappen auf: Name in Windows, Dienst, Neustart
 - Die Suche findet auch den Namen aus Windows
 - Beim Einrichten läuft unten in der Zeile ein bunter Strich. Nur wenn ein Neustart nötig ist, erscheint unten eine Karte mit „Später“ und „Neu starten“
 - Unsicheres wie SMB 1.0 fragt vorher und gilt nur für das eine Gerät, das man nennt
+- **In der Suche:** Was nicht installiert ist, steht hinter allem Installierten. Das Symbol ist grau mit gestricheltem Rand, darunter „Nicht installiert“ und die Größe. Enter installiert es und öffnet es danach
 
-### Ideenfläche
+### Cove: VMs und Container
+
+Vom 31.12.2026: `entwuerfe/2026-12-31/cove*.png`, klickbar `cove-ausprobieren.html`. Gefällt Mini so.
+
+- **Farbe:** Petrol `#1f7f8f`. Türkis im Balken ist gerade benutzt, Grau zugeteilt und noch frei. Die Legende steht immer dabei
+- **Zahlen** wie Kerne und Speicher lassen sich ziehen und daneben eintippen
+- **Bildschirm einer VM:** eingebettet, als eigenes Fenster oder im Vollbild. Im Vollbild kommt die Leiste, wenn die Maus oben anstößt
+- **Zustand** steht als Punkt mit Wort. Abbilder: Grün „Läuft“, Orange „Container ist aus“ oder „Stapel ist aus“, Grau „Unbenutzt“, daneben von wem sie gebraucht werden
+- Jede Zeile hat ihre Aktionen als Knopf und noch einmal per Rechtsklick
+- Löschen und hartes Ausschalten fragen vorher und sagen, was dabei bleibt
+
+### Remotedesktop
+
+Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/remotedesktop*.png`, klickbar `remotedesktop-ausprobieren.html`. Wartet auf Freigabe.
+
+- **Farbe:** Blau `#3d6fc4`. Verbindungen sind Karten mit dem letzten Bild, darunter Name, Adresse und ein Punkt für den Zustand
+- Offene Verbindungen sind Tabs in der Titelleiste und lassen sich als eigenes Fenster herausziehen. Ist keine offen, steht dort nur der gewöhnliche Titel
+- Was drüben mitlesen oder mithören kann (Ordner, Mikrofon, Kamera), steht orange über dem Bild, solange es offen ist
+- Reißt die Verbindung ab, wird das letzte Bild grau und eine Karte zählt bis zum nächsten Versuch
+- Ein geänderter Ausweis ist eine rote Frage, der sichere Knopf ist der gefüllte. Zahlen dazu stehen erst unter „Mehr anzeigen“
+
+### Spark (früher Ideenfläche)
 
 Freigegeben am 30.12.2026, gebaut am 31.12.2026: `os/ideenblatt` in NyuOS. Vorlage: `entwuerfe/2026-12-30/ideenflaeche*.png` und `gluecksrad*.png`, zum Ausprobieren `neue-apps-ausprobieren.html#space`. KI, Sprache und Widgets fehlen noch.
 
@@ -387,13 +412,21 @@ Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Freigegeb
 - Unter dem Auslöser steht klein, wann sie das nächste Mal läuft
 - Das Ergebnis ist ein Punkt mit Wort: Grün „Fertig“, Rot „Fehler“, Blau „Läuft“, Grau „Beendet“. Der Fehlercode steht erst unter „Mehr anzeigen“
 
+### Getrennte Bereiche
+
+Freigegeben am 31.12.2026: `entwuerfe/2026-12-31/bereiche*.png`. In der Ersteinrichtung fragt eine eigene Seite danach (`einrichten-bereiche*.png`), ab Werk ist nichts gewählt. Wählt man einen, steht darunter, dass Cove mitkommt.
+
+### News
+
+Freigegeben am 31.12.2026: `entwuerfe/2026-12-31/news*.png`.
+
 ### Tags in „Dateien“ und in der Suche
 
 Entwurf vom 30.12.2026: `tags*.png`. Freigegeben am 31.12.2026.
 
 - „Dateien“ bleibt der gewohnte Explorer mit Tabs, Pfad, Ordnern, Spalten und Statuszeile. Tags kommen dazu und ersetzen nichts. Wer keine benutzt, sieht keine Spalte dafür und blendet sie links aus
 - Ein Tag ist ein kleines Schild mit Farbpunkt und Namen, nie nur eine Farbe. Vorschläge haben statt der Füllung nur einen Rand
-- Links stehen die Tags unter den Laufwerken. Dateien zieht man auf einen Tag, oder man nimmt die Farbzeile unten im Kontextmenü
+- Links steht ein einziger Eintrag „Tags“, ab Werk zugeklappt. Ein Klick klappt ihn auf, beim Ziehen geht er von selbst auf. Dateien zieht man auf einen Tag, oder man nimmt die Farbzeile unten im Kontextmenü
 - Ein Klick auf einen Tag zeigt Treffer aus allen Ordnern, dann gibt es die Spalte „Ordner“. „Zurück“ führt wieder in den Ordner davor
 - In der Suche über den ganzen Bildschirm steht der Tag als eigener Treffer, darunter die Dateien mit Farbpunkten. Rechts liegt die Vorschau mit ausgeschriebenen Tags
 - Bei jedem Vorschlag steht in einem Satz, woran er erkannt wurde. Übernehmen und Ablehnen lassen sich zurücknehmen
