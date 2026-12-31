@@ -404,6 +404,17 @@ Entwurf vom 30.12.2026: `firewall*.png`, Teil des Admin Centers. Freigegeben am 
 - Eingehend, Ausgehend, Blockiert und Prüfen liegen oben als Auswahl. Rechts steht die gewählte Regel
 - Ganz oben sagt ein Satz, was die Regel tut. Grün heißt erlaubt, Rot blockiert, das Wort steht immer dabei
 
+### Bildgröße
+
+Gebaut am 31.12.2026. Farbe `#2f8f7f`, Verlauf im Zeichen `#4cbfa6` nach `#1f7f78`.
+
+- Links steht das Bild auf einer ruhigen Fläche, rechts die Wahl in fester Breite. Durchsichtiges bekommt ein Schachbrett
+- Die fertigen Größen sind Karten mit Namen und Maß. Felder für eigene Maße kommen erst, wenn man „Eigene“ wählt
+- Unten steht immer, was herauskommt: alte und neue Maße, alte und geschätzte neue Dateigröße. Der Knopf nennt die Zahl der Bilder
+- Beim Vergrößern liegt „Vorher“ links und „Nachher“ rechts einer Linie, die man zieht. Der Ausschnitt lässt sich verschieben
+- Mehrere Bilder stehen als kleine Reihe unter dem großen
+- Fortschritt und Ergebnis erscheinen auf derselben Karte wie die Maße, ohne eigenes Fenster
+
 ### Umgebungsvariablen und Hosts-Datei
 
 Gebaut am 31.12.2026, beide im Admin Center.
