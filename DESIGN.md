@@ -424,6 +424,16 @@ Gebaut am 31.12.2026, beide im Admin Center.
 - Fehler stehen beim Tippen gleich unter dem Feld, und „Speichern“ bleibt grau, bis es passt
 - Ein doppelter Name ist kein Fehler, nur ein Hinweis in `caution`
 
+### Registrierung
+
+Gebaut am 31.12.2026. Farbe `#3f8f9f`. Bild: `entwuerfe/2026-12-31/registrierung.png`
+
+- Links steht die Datei als Text mit Farben, rechts jede Änderung mit altem und neuem Wert. Wer rechts auf etwas zeigt, sieht links die Zeile dazu. Im schmalen Fenster steht nur die rechte Seite
+- Löschen ist rot. Heikles bekommt einen Hinweis in einfachen Worten, zum Beispiel „Startet etwas von selbst“
+- Jede Änderung hat einen Haken und lässt sich abwählen. Was schon so dasteht, ist blass
+- Unten steht, wie viel gewählt ist. Der alte Stand wird immer vorher gesichert, danach erscheint unten kurz „Rückgängig“. Was nicht ging, bleibt gewählt und ist rot
+- Ohne geöffnete Datei zeigt die Seite die Sicherungen, die neueste zuerst
+
 ### Glücksrad
 
 Entwurf vom 30.12.2026: `gluecksrad*.png`. Freigegeben am 30.12.2026.
