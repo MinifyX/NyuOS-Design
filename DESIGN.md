@@ -173,6 +173,16 @@ Einstellungen, Systemmonitor und Dateien sind aus denselben Teilen gebaut.
 - Balken haben immer zwei runde Enden, der gefüllte Teil genauso wie der Rest. Sehr kleine Anteile werden zum Punkt, nie zum Strich.
 - Wer Aussehen oder Bewegung einstellt, sieht eine kleine Vorschau. Sie läuft nur unter dem Zeiger oder mit Fokus.
 
+### Bereiche mit Liste und Einzelheiten
+
+So sind Firewall und Aufgabenplaner im Admin Center gebaut.
+
+- Die Liste liegt links auf der hellen Fläche. Das Gewählte steht rechts daneben auf dem Rahmen, nicht in einem eigenen Fenster
+- Was man rechts ändert, gilt sofort und steht gleich in der Liste. Es gibt keinen Knopf „Speichern“. Nach dem Löschen steht unten kurz „Rückgängig“
+- Ist das Fenster schmal, füllt das Gewählte die Fläche, und der Pfeil führt zurück zur Liste. Ganz schmal entfällt das Symbol neben dem Titel
+- Darf man etwas nicht ändern, steht statt des Schalters ein Schloss. Rechts sagt ein Satz warum, darüber steht „Als Administrator öffnen“
+- Ist die Liste leer, sagt ein Satz, wie man anfängt
+
 ### Einstellungen
 
 - Eine Einstellung ist eine Zeile: links der Name, rechts die Auswahl. 52 hoch, mit einer Erklärung darunter 60. Zusammengehöriges steht in einer Karte, getrennt durch feine Linien.
@@ -342,7 +352,12 @@ Entwurf vom 30.12.2026: `automationen*.png`, zum Ausprobieren `neue-apps-ausprob
 
 ### Aufgabenplaner
 
-Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Freigegeben am 31.12.2026. Liste mit Symbol, Zeit und Ergebnis, rechts die Einzelheiten der gewählten Aufgabe.
+Entwurf vom 30.12.2026: `aufgabenplaner*.png`, Teil des Admin Centers. Freigegeben und gebaut am 31.12.2026. Liste mit Symbol, Zeit und Ergebnis, rechts die Einzelheiten der gewählten Aufgabe.
+
+- „Neue Aufgabe“ fragt nur nach dem Programm. Sie ist erst aus, alles andere stellt man rechts ein
+- Wochentage sind sieben gleich breite Knöpfe von Mo bis So, die gewählten gefüllt in `accent`
+- Unter dem Auslöser steht klein, wann sie das nächste Mal läuft
+- Das Ergebnis ist ein Punkt mit Wort: Grün „Fertig“, Rot „Fehler“, Blau „Läuft“, Grau „Beendet“. Der Fehlercode steht erst unter „Mehr anzeigen“
 
 ### Tags in „Dateien“ und in der Suche
 
