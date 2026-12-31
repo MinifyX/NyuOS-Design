@@ -44,9 +44,22 @@ Ein offener Ring mit einem Punkt. Ein Stück des Rings trägt den Regenbogen.
 
 - Entwurf auf 64 × 64: Radius 22, Strich 10, Punkt mit Radius 6.
 - Rundherum bleibt so viel frei, wie der Punkt breit ist.
+- Steht es als Absender mit Namen oder `nyuos.de` auf einem Bild, gilt der größere Abstand aus „Bilder zum Teilen“.
 - Zeichen nicht unter 16, Schriftzug nicht unter 80 Punkten Breite.
 - Nicht verzerren, kippen oder umfärben. Einfarbig nur mit den Dateien dafür.
 - Unter dem bunten Bogen liegt nie Schwarz, sonst scheint es an den Kanten durch.
+
+### Bilder zum Teilen
+
+Gilt für Instagram, Vorschaubilder und alles andere, das NyuOS nach außen zeigt.
+
+- Text, Bild und Fußzeile haben je einen eigenen Bereich. Keiner ragt in einen anderen, auch nicht mit einer Ecke.
+- Zwischen Text, Karten und Fußzeile bleiben mindestens 5 % der Bildbreite frei, bei 1080 Punkten also 56.
+- Logo, Name und `nyuos.de` stehen immer auf ruhigem Grund. Nichts liegt dahinter: kein großes Logo, keine Karte, kein Foto.
+- Zum Rand bleiben links und rechts mindestens 80, oben und unten 72 Punkte, gemessen bei 1080 Breite.
+- Wird es eng, wird das Bild kleiner. Der Abstand bleibt.
+- Vor dem Veröffentlichen nachmessen und das fertige Bild ansehen.
+- Was noch nicht gebaut ist, trägt den Hinweis „geplant, noch nicht gebaut“.
 
 ### Drücken
 
