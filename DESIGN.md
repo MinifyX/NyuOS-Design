@@ -58,6 +58,7 @@ Gilt für Instagram, Vorschaubilder und alles andere, das NyuOS nach außen zeig
 - Logo, Name und `nyuos.de` stehen immer auf ruhigem Grund. Nichts liegt dahinter: kein großes Logo, keine Karte, kein Foto.
 - Zum Rand bleiben links und rechts mindestens 80, oben und unten 72 Punkte, gemessen bei 1080 Breite.
 - Wird es eng, wird das Bild kleiner. Der Abstand bleibt.
+- Das Hauptmotiv ist immer ganz zu sehen: Ringe, Fenster und Knöpfe enden nie am Rand einer Karte. Ein Ausschnitt ist nur erlaubt, wenn er an einer sauberen Kante endet, etwa an einer Liste (Mini, 1. Januar 2027).
 - Vor dem Veröffentlichen nachmessen und das fertige Bild ansehen.
 - Was noch nicht gebaut ist, trägt den Hinweis „geplant, noch nicht gebaut“.
 
