@@ -8,7 +8,7 @@ Zum Ausprobieren: [nyuos.de/design](https://nyuos.de/design/)
 
 Das System ist ruhig und grau, die Programme bringen die Farbe mit. Bunt wird es nur an kleinen Stellen, vor allem am Logo. Die Regenbogenfarben stehen für die Vielfalt der Systeme, die hier zusammenkommen, und für Pride.
 
-System-Programme heißen nach dem, was sie tun: „Dateien“, „Einstellungen“, „Konsole“. Nyu tritt im System nicht als Figur auf. Wer möchte, stellt sich einen Hintergrund mit Nyu ein.
+System-Programme heißen nach dem, was sie tun: „Dateien“, „Einstellungen“, „Konsole“. Nyu tritt im System nicht als Figur auf. Einzige Ausnahme sind später versteckte Easter Eggs, die nur findet, wer danach sucht. Wer möchte, stellt sich einen Hintergrund mit Nyu ein.
 
 ## Farben
 
