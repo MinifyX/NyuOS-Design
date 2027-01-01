@@ -532,7 +532,7 @@ Eine Karte für alles, was der Mensch selbst entscheiden muss: Internet, Mikrofo
 
 ## Schrift
 
-UwU Sans für alles, UwU Console in der Konsole. Text 14, Titelleisten und Statuszeilen 13, Datum 12. Kreise, Bögen und Haken haben immer glatte Kanten, auch in alten Programmen.
+UwU Sans für alles, UwU Console in der Konsole. Was beide nicht haben, kommt aus Noto Sans, Noto Sans CJK und den bunten Emojis von Noto, in derselben Größe und auf derselben Grundlinie. In Konsole und Editor belegen chinesische, japanische, koreanische und bunte Zeichen zwei Felder. Text 14, Titelleisten und Statuszeilen 13, Datum 12. Kreise, Bögen und Haken haben immer glatte Kanten, auch in alten Programmen.
 
 ## Zeiger
 
