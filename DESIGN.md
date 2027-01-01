@@ -168,6 +168,16 @@ Ab Werk bleibt es bei Leiste und Milchglas, beides lässt sich einzeln umstellen
 - Die drei Materialien heißen Milchglas, Glas und Fest. „Fest“ hat gar keine Durchsicht.
 - Glas gibt es nur für die Bedienung über dem Inhalt, nie im Inhalt selbst und nie Glas auf Glas. Wer weniger Durchsicht will, bekommt dichte Flächen.
 
+### Infobereich „Im Hintergrund“
+
+[Hell](entwuerfe/2027-01-01/infobereich-hell.png), [dunkel](entwuerfe/2027-01-01/infobereich-dunkel.png).
+
+- Neben der Uhr stehen die angehefteten Programme und rechts davon der Pfeil. Läuft nichts im Hintergrund, ist auch der Pfeil weg.
+- Der Pfeil öffnet die Karte wie das Kontrollzentrum: vier Kacheln nebeneinander, 94 × 82, Symbol 30, darunter der Name. Unten steht das gewählte Programm mit seinem Zustand und „⋯“.
+- Oben rechts schaltet ein Zeichen zwischen Kacheln und Liste um. Es zeigt, wohin es geht. In der Liste ist eine Zeile 48 hoch, das Symbol 24, der Zustand steht unter dem Namen.
+- Den Namen bestimmt immer das System, nur der Zustand kommt vom Programm.
+- Ein Menü des Programms öffnet neben der Leiste, nie darunter. Solange es offen ist, verschwindet das Schild am Symbol.
+
 ### Kalender an der Uhr
 
 - Oben Uhrzeit und Datum, darunter der Monat mit „Heute“ und zwei Pfeilen. Ein Klick auf „Dezember 2026“ zeigt die Monate des Jahres.
