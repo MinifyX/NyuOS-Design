@@ -562,12 +562,13 @@ Eigene Bilder liegen im Ordner „Bilder\Wallpaper“ des Benutzers und erschein
 
 **Echte Fotos statt KI-Bilder (Mini, 02.01.2027):** Motive für Feiertage und neue Hintergründe sind Fotos von echten Menschen, mit freier Lizenz (CC0, gemeinfrei, CC BY, CC BY-SA) oder selbst aufgenommen. Name, Lizenz und Quelle stehen beim Bild, erkennbare Leute und Marken sind nicht darauf. Auch gezeichnete Landschaften nehmen wir nicht, sie wirken comichaft. Ausnahme: fehlende Tageszeiten unserer eigenen Orte, aus den eigenen Aufnahmen gerechnet. Das ist freigegeben.
 
-**Wetter und andere Effekte auf Fotos:**
+**Wetter und andere Effekte auf Fotos** (freigegeben am 02.01.2027, noch nicht gebaut, zum Anklicken: `entwuerfe/2027-01-02/hintergrund-wetter-ausprobieren.html`):
 
 - Lieber zu wenig als zu viel. Scheint die Sonne, bleibt das Bild, wie es ist, ohne Strahlen.
 - Die Größe richtet sich nach der Entfernung. Auf einem fernen Meer sieht man keine einzelnen Tropfen.
 - Tropfen an der Scheibe laufen herunter, kleben bleiben nur kleine.
 - Schnee liegt als geschlossene Decke auf Flächen, mit Kappen auf Büschen. Straßen und Wasser bleiben frei. Nie als verstreute Flecken.
+- Bei Regen stehen flache Pfützen mit weichem Rand auf ebenen Flächen, in der Ferne schmaler. Danach trocknen sie langsam.
 
 ## Konsole
 
