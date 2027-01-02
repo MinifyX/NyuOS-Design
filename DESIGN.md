@@ -158,6 +158,70 @@ Zu sehen in `entwuerfe/2026-12-29/tiefe.png`, `dunkel.png` und `entwuerfe/2026-1
 - Unten im Startmenü stehen links Bild und Name, ein Klick darauf öffnet „Konto“. Rechts stehen Sperren und ganz außen Ausschalten. Hinter Ausschalten liegt ein kleines Menü mit Abmelden, Neustart und Ausschalten. Es fragt nach, wenn noch etwas offen ist.
 - Mitteilungen kommen immer in die Pille oben in der Mitte. Wer die Pille abschaltet, bekommt sie als Karten unten rechts. Fragen des Systems stehen in der Mitte, siehe „Fragen und Bestätigen“.
 
+### Symbole in der Leiste
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [leiste-ausprobieren.html](entwuerfe/2027-01-02/leiste-ausprobieren.html). Maße bei 1920 × 1080. Bewegungen mit `--ease`. Heute ist die Leiste 50 hoch, mit diesem Entwurf wird „Normal“ 56.
+
+- **Symbol:** Feld 54 × 56, Zeichen 36 groß, 6 von oben. Das Feld reagiert bis zum Bildschirmrand
+- **Strich darunter:** 4 hoch. Offen 5 breit, vorn 18, „will etwas“ 18 und orange. Er wird zum Fortschrittsbalken, es gibt keinen zweiten
+- **Klick:** Kein Fenster öffnet eins, ein Fenster kommt nach vorn oder wird klein, mehrere zeigen die Vorschau. Mittlere Maustaste öffnet ein neues Fenster
+- **Fläche über der Leiste:** Vorschau und Sprungliste liegen auf Glas, 12 über der Leiste, mittig zum Symbol und 12 vom Rand. Immer nur eine davon ist offen
+
+**Sprungliste**
+
+- Rechtsklick, 480 ms halten oder Umschalt+F10. Nach dem Halten zählt das Loslassen nicht als Klick
+- 336 breit, Ecken 20, Zeilen 42. Reihenfolge: Angeheftet, Zuletzt geöffnet, Aufgaben, Linie, Programm, „Von der Leiste lösen“, „Alle Fenster schließen“
+- Höchstens fünf angeheftete und fünf letzte Einträge. Jede Zeile hat Nadel und Kreuz, Entfernen lässt sich zurücknehmen
+- „Zuletzt geöffnet“ lässt sich abschalten, Angeheftetes bleibt
+
+**Fortschritt**
+
+- Balken 36 × 6 unter dem Symbol, dazu ein Zeichen in einem Kreis von 19 unten rechts
+
+| Zustand | Balken | Zeichen |
+| --- | --- | --- |
+| Läuft | grün, füllt sich | keins |
+| Dauer unbekannt | ein Drittel pendelt | keins |
+| Angehalten | orange, gestrichelt | Pause |
+| Fehler | rot, bleibt stehen | Ausrufezeichen |
+| Wartet auf Kennwort | leer | Schloss |
+| Fertig | voll, nach 1,7 s weg | Haken |
+
+- Hat ein Programm mehrere Vorgänge, gewinnt der, der auf eine Antwort wartet
+- In der Vorschau steht derselbe Vorgang in Worten, mit Anhalten und Abbrechen
+
+**Fenstervorschau**
+
+- Öffnet nach 380 ms, beim Wechsel zum nächsten Symbol nach 70 ms und gleitet dorthin. Verlässt die Maus sie, geht sie nach 300 ms zu
+- Je Fenster eine Karte, 256 breit, Bild höchstens 240 × 146 im echten Seitenverhältnis. Die Bilder leben mit. Ab sieben Fenstern wird daraus eine Liste ohne Bilder
+- Bleibt die Maus 320 ms auf einem Bild, steht das Fenster groß an seinem Platz, alle anderen blenden aus. Bei den nächsten Bildern nach 60 ms
+- **Bildsperre:** Hat ein Fenster sie gesetzt, sind kleines und großes Bild eine neutrale Fläche mit Schloss und „Bild gesperrt“. Eingegebene Kennwörter kommen nie ins kleine Bild, auch nicht mit offenem Auge
+- **Tasten:** Pfeil hoch öffnet, links und rechts wählen, Eingabe zeigt, Entf schließt, Esc führt zurück zum Symbol
+- **Player:** Darunter Cover 56, Titel, Zeitbalken, Zurück, Wiedergabe, Weiter. Ohne Maus mit Pfeil runter erreichbar
+
+**Zähler**
+
+- Oben rechts am Symbol, 19 hoch, dunkel auf hell und umgekehrt. Nie rot, Rot heißt Fehler. Ab 100 steht „99+“
+- Bei „Nicht stören“ wird daraus ein grauer Punkt ohne Zahl, und nichts hüpft
+- Für alle und je Programm abschaltbar. Die Zahl steht auch im Namen für Screenreader
+
+**Archive mit Kennwort**
+
+- Die Frage liegt als Karte, 456 breit, im Archivfenster, nicht über dem Bildschirm. Feld mit Auge, darunter eine feste Zeile für Feststelltaste oder Fehler
+- Falsch heißt „Das Kennwort stimmt nicht“. Die Eingabe bleibt stehen und ist markiert, nichts wackelt, nichts halb Entpacktes bleibt liegen. Das gilt auch, wenn es sich bei alten ZIPs erst beim Entpacken zeigt
+- „Für diesen Vorgang merken“ gibt es nur, wenn noch ein Archiv folgt. „Im Kennwortspeicher merken“ ist ab Werk aus
+- Sind auch die Namen verschlüsselt, steht „Inhalt ist verschlüsselt“ statt der Liste
+- Ist das Fenster nicht vorn, wartet der Vorgang. Ein Klick auf das Symbol holt die Frage nach vorn
+- **Packen:** Kennwort zweimal, Stärke in Worten und „Vergisst du das Kennwort, kann es niemand zurückholen“. „Namen mitverschlüsseln“ gibt es nur bei 7z
+
+**Mehrere Bildschirme**
+
+- Ab Werk hat jeder Bildschirm dieselbe Leiste. Einstellbar: nur auf dem Hauptbildschirm, offene Programme nur beim Fenster, eigene Leiste je Bildschirm
+- Ein Fenster gehört dem Bildschirm, auf dem seine Mitte liegt. Überschreitet sie beim Ziehen die Grenze, fliegt das Symbol in 620 ms auf die andere Leiste
+- Ein Symbol lässt sich auch selbst hinüberziehen, seine Fenster gehen mit. Nötige Einstellungen schalten sich dabei um, „Rückgängig“ nimmt alles zurück
+- Je Bildschirm: Angeheftetes, Ausrichtung, Größe (48, 56, 64 hoch), Infobereich, Uhr. „Wieder überall gleich“ nimmt die Leiste von Bildschirm 1
+- **Abgesteckt:** Fenster und Symbole kommen auf den Hauptbildschirm und gehen beim Anstecken an ihren alten Platz zurück. Was man inzwischen selbst verschoben hat, bleibt
+
 ### Dock und Glas
 
 Ab Werk bleibt es bei Leiste und Milchglas, beides lässt sich einzeln umstellen.
@@ -192,6 +256,30 @@ Ab Werk bleibt es bei Leiste und Milchglas, beides lässt sich einzeln umstellen
 - Beim Umbenennen ist nur der Name markiert, die Endung nicht.
 - Der leere Papierkorb ist offen zu sehen, aus dem vollen schauen Blätter heraus.
 - Beim Ziehen hängen die Dateien gestapelt am Zeiger: vorn die angefasste mit Namen, dahinter bis zu zwei weitere, dazu die Anzahl. Die zweite Zeile nennt die Größe oder das Ziel, zum Beispiel „Nach „Urlaub 2026““ oder „In den Papierkorb“. Die Karte neigt sich leicht mit der Bewegung.
+
+### Symbole auf dem Schreibtisch
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [schreibtisch-symbole-ausprobieren.html](entwuerfe/2027-01-02/schreibtisch-symbole-ausprobieren.html).
+
+**Grundsatz:** Sortieren, Stapel und Bereiche ändern nur, was man sieht. Keine Datei wandert von selbst in einen anderen Ordner.
+
+- **Rechtsklick:** höchstens zwei Ebenen. Oben „Ansicht“, „Sortieren“, „Immer sortieren“ und „Symbole ausblenden“, darunter „Neuer Bereich“, „Anordnungen …“ und „Aufräumen …“, unten Hintergrundbild und Einstellungen. Zeilen sind 38 hoch, das Menü 258 breit
+- **Sortieren:** nach Name, Art, Größe, Geändert oder Zuletzt benutzt, auf Wunsch Ordner zuerst. Der Papierkorb bleibt immer vorn. Einmal sortieren lässt sich zurücknehmen. „Immer sortieren“ merkt sich die alten Plätze und bringt sie beim Ausschalten zurück
+- **Bewegung:** Jedes Symbol gleitet in 700 ms an seinen Platz, das nächste startet 9 ms später, alles mit `--ease`
+- **Größe:** 24 bis 128, ab Werk 54. Im Menü Sehr klein 28, Klein 42, Mittel 54, Groß 76. Stufenlos mit Regler, Zahl oder Strg und Mausrad. Bis 32 gibt es eigene, einfachere Zeichnungen: volle Farbfläche, weißes Zeichen
+- **Raster:** unabhängig von der Größe. Abstand 0 bis 60, ab Werk 10. Im Menü Eng 2, Mittel 10, Weit 30. Unter „Mehr“ waagerecht und senkrecht einzeln. Beim Ändern ist das Raster 1,1 s lang zu sehen
+- **Platz für ein Symbol:** bei Größe 54 und Abstand 10 sind es 116 × 110. Er wird nie schmaler als 66 und nie niedriger als 34, und die ganze Fläche lässt sich anklicken
+- **Nie übereinander:** Wird es enger, kürzt das System erst den Namen. Der ganze steht unter dem Zeiger und bei Fokus. Was nicht mehr passt, rutscht auf den nächsten freien Platz und kehrt zurück, sobald wieder Platz ist. Reicht auch das nicht, rückt alles enger zusammen, zuletzt werden die Symbole kleiner
+- **Name:** unten in zwei Zeilen, unter Größe 36 oder bei sehr engem Abstand in einer. Auf Wunsch rechts daneben wie in einer Liste
+- **Lesbar auf jedem Bild:** Schriftfarbe richtet sich nach der Helligkeit genau hinter dem Namen. Ist sie dort unruhig, kommt eine leichte Fläche dahinter. Im Entwurf gemessen: mindestens 5,6 zu 1 auf beiden Fotos, hell und dunkel
+- **Ausblenden:** alle, einzelne, beim Teilen oder nach einer Weile. Doppelklick auf eine leere Stelle ist ab Werk aus. Solange alles weg ist, steht neben der Uhr „Symbole zeigen“
+- **Stapel:** je Art einer, die obersten drei liegen leicht gedreht (9°) übereinander, oben rechts die Anzahl. Ein Klick öffnet daneben eine Glasfläche mit höchstens vier Spalten
+- **Bereiche:** Glas mit Ecken 20, Titelzeile 46 hoch, innen 12 Rand. Ein Bereich kann eine Art von selbst aufnehmen, dann steht das rechts im Titel
+- **Einrollen:** Der Rahmen schrumpft in 550 ms auf die Titelzeile und behält seine Breite. Die Symbole werden von seiner Unterkante abgeschnitten, rücken 16 nach oben und blenden aus. Keins ist je außerhalb zu sehen. Rechts im Titel stehen dann bis zu vier kleine Vorschauen, 20 groß. Hält man etwas 260 ms darüber, geht er auf und nach dem Ablegen wieder zu. Eingerollte Symbole erreicht Tab nicht
+- **Zwei Bildschirme:** Jedes Symbol hat seinen Platz je Bildschirm. Wird einer abgesteckt, sind seine Symbole auf dem anderen zu Besuch und kehren beim Anstecken genau zurück
+- **Anordnungen:** merken Plätze, Bereiche, Größe und Sortierung, nie Dateien. Jede zeigt ein kleines Bild
+- **Aufräumen:** zeigt, was seit 3, 6 oder 12 Monaten nicht geöffnet wurde. Auf dem Schreibtisch sind diese Symbole markiert, der Rest ist blass, und der Platz für den Ordner „Aufgeräumt“ ist gestrichelt. Erst nach „Ja“ wird verschoben, danach steht oben „Rückgängig“
+- **Farbe:** Blau `#2f8fe0`, gefüllte Knöpfe `#2373bd`
 
 ## System-Programme
 
@@ -357,6 +445,24 @@ Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/widgets*.png`, zum Ausprobieren `e
 - Rechts klappt „Widgets“ auf: erst die vom PC, dann die aus Home Assistant. Rechtsklick auf eine Karte ändert Größe und Sperrbildschirm
 - Verläufe haben eine Farbe und nennen den Wert unter der Maus
 
+### Foto-Widgets
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [foto-widgets-ausprobieren.html](entwuerfe/2027-01-02/foto-widgets-ausprobieren.html). Sie gehören zu „Fotos“ und liegen auf demselben Raster wie alle Widgets.
+
+- **Stile:** Ganzes Bild, Sofortbild, Kreis, Collage, Stapel, dazu „Heute vor einem Jahr“. Ecken 24, beim Sofortbild und bei den Karten im Stapel 16
+- **Größen** in Feldern, Breite mal Höhe: Klein 1 × 1, Mittel 2 × 2, Groß 3 × 3, Breit 2 × 1, Quer 3 × 2, Hoch 2 × 3. Den Kreis gibt es nur in Klein, Mittel und Groß, das Sofortbild nicht in Breit. Was nicht geht, ist blass und nicht weg
+- **Rand:** ohne, 6 oder 12, immer weiß, auch im Dunkeln. Das Sofortbild hat mindestens 14, unten steht Platz für Ort oder Datum
+- **Ausschnitt:** Das Hauptmotiv ist von selbst ganz zu sehen. In der Vorschau lässt sich das Bild ziehen und vergrößern, „Automatisch“ stellt es zurück
+- **Wechsel:** Das neue Bild blendet in 1,15 s über das alte, nie mit hartem Schnitt. In der Collage wechselt immer nur ein Feld, im Stapel rutscht die vordere Karte zur Seite und nach hinten. Ein Klick blättert den Stapel
+- **Inhalt:** Ein Bild, Album oder Alle Bilder. Beim Umschalten ändern Auswahl und Fenster nie ihre Größe
+- **„Nur echte Fotos“** ist ab Werk an, bei Alben und bei allen Bildern. Es lässt Screenshots, Dokumente und Bilder mit viel Text weg. „Weggelassen ansehen“ zeigt jedes davon mit Grund, ein Klick lässt es wieder zu
+- Bei „Alle Bilder“ steht immer: „Auch Screenshots und Dokumente können auftauchen“, und dass der Schalter hilft, aber nicht ganz sicher ist
+- **Sperr- und Anmeldebildschirm** haben eine eigene Auswahl, vorausgewählt ist ein Album. Dort sind die Widgets größer, höchstens 1,5-mal, und es gibt höchstens zwei. Sie stehen rechts, Uhr und PIN links
+- „Alle Bilder“ gilt dort erst nach einer roten Karte: „Jeder sieht diese Bilder“, „Auch ohne Anmeldung. Nimm lieber ein Album.“ Der gefüllte Knopf heißt „Album wählen“, der andere „Trotzdem alle“. Die Karte bleibt danach stehen
+- **„Heute vor einem Jahr“** zeigt Bilder vom selben Tag aus früheren Jahren, darauf den Ort und die Jahre zum Anklicken. Die Überschrift nennt den echten Abstand, etwa „Heute vor 5 Jahren“. Gibt es vom Tag nichts, steht dort „Aus dieser Woche“. Mindestens Mittel
+- **Rechtsklick:** Nächstes Bild, Dieses nicht mehr, In „Fotos“ öffnen, Anpassen, Entfernen. Bei Erinnerungen auch „Nicht mehr erinnern“, für dieses Bild oder für Tag, Woche, Monat oder Jahr. Alles davon lässt sich gleich danach rückgängig machen
+- Fehlt das Bild oder ist das Album leer, bleibt das Widget liegen, sagt in einem Satz warum und hat einen Knopf für ein anderes
+
 ### Bildschirm teilen
 
 Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/bildschirm-teilen*.png`, zum Anklicken `bildschirm-teilen-ausprobieren.html`.
@@ -367,6 +473,104 @@ Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/bildsc
 - Solange geteilt wird, steht das Gerät als Pille neben der Uhr, ein Klick auf das Kreuz beendet
 - Ein unverschlüsseltes Gerät sagt das in der Liste und noch einmal vor dem Teilen
 - Reißt die Verbindung ab, kommt oben eine Pille mit Countdown, „Jetzt“ und „Beenden“. Der Fehlercode steht unter „Mehr anzeigen“
+
+### Handy-Bildschirm
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [handy-ausprobieren.html](entwuerfe/2027-01-02/handy-ausprobieren.html).
+
+- **Farbe:** Violett `#a03fb2`, im Dunkeln `#dc8fea` für Schrift und Zeichen. Das Zeichen ist ein Handy
+- **Nie ab Werk:** Man findet es in der Suche und unter Einstellungen › Zusatzfunktionen. Nach der Installation ist der Empfang aus, bis man ihn einschaltet. In öffentlichen Netzen bleibt er aus, und das steht dabei
+- **Nur ansehen und anhören:** Der PC steuert das Handy nie, auch nicht bei Android. Klicks auf das Bild tun nichts
+- **Anleitung:** links drei Schritte mit Symbol, rechts ein Bild mit PC und Handy. iPhone und Android sind gleich aufgebaut. Entwickleroptionen kommen nirgends vor
+- **Zweiter Weg:** Nur bei Android steht unter den Schritten „Dein Handy findet den PC nicht?“. Erst dort kommen die NyuOS-App und ihr QR-Code, in denselben zwei Flächen
+- **Koppeln:** Der Code steht groß auf dem PC und wird am Handy getippt. Nach einem Fehler kommt ein neuer. Gemerkte Handys fragen nicht mehr und lassen sich entfernen
+- **Fenster:** Hochkant stehen die Knöpfe rechts neben dem Handy, quer darunter, nie auf dem Bild. Jeder hat Zeichen und Namen, „Beenden“ steht mit Abstand. Dreht man das Handy, dreht sich das Fenster mit der Bewegungskurve mit
+- **In der Leiste** steht der Name des Handys, solange etwas zu sehen ist. Das Kreuz daneben beendet es mit einem Klick
+- **Pause** macht das Bild unscharf. **Nicht erreichbar** macht es grau und zählt bis zum nächsten Versuch, der Fehlercode steht unter „Mehr anzeigen“
+
+### Updates
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [updates-ausprobieren.html](entwuerfe/2027-01-02/updates-ausprobieren.html).
+
+- **Farbe:** Petrol `#12868f`, gefüllte Knöpfe `#0f7680`. Sicherheit hat ein Schild, in Meldungen auf Orange `#c9731a`, nie auf Rot
+- **Zustand oben:** eine große Karte mit Symbol im Ring, einem Wort („Alles aktuell“, „Lädt“, „Bereit zum Neustart“), einem Satz und einem Knopf. Der Ring zeigt den Fortschritt
+- **Einträge** stehen in den Gruppen System, Treiber und Programme: alte und neue Fassung, Größe und ein Schild für die Art (Sicherheit, Fehlerbehebung, Neues). Der Balken steht an der Stelle der zweiten Zeile, die Höhe bleibt gleich. Bei Programmen anderer Hersteller steht keine Art, weil NyuOS sie nicht sicher kennt
+- **Fassungen** sind Karten nebeneinander, links die älteste: Weg zurück, Läuft, die neue mit Ring. Alle drei bleiben, solange Platz ist
+- **Ankommen:** ein Punkt am Zahnrad. Eine Mitteilung gibt es nur, wenn etwas zu tun ist. Was keinen Neustart braucht, kommt still, offene Programme beim Schließen mit einem Balken unter ihrem Symbol
+- **Neustart:** nie ungefragt. Ist etwas nicht gespeichert, fragt NyuOS zuerst
+- **Ausschaltmenü:** „Aktualisieren und ausschalten“ mit Restzeit, darunter „Nur ausschalten“. Schlafen, Sperren und Abmelden gehen immer
+- **Pause** gilt für Neues und Fehlerbehebungen, bis zu einem Datum oder „Bis ich es wieder einschalte“. In der Zeile darunter steht, dass Sicherheitsupdates trotzdem kommen
+- **„Was ist neu“** ist eine Karte unten rechts mit höchstens drei Dingen, der Schalter zum Abstellen ist darauf
+
+**Sicherheitsupdates mit Neustart**
+
+- Die Meldung kommt alle 3 Stunden oben in der Mitte mit drei Karten zur Wahl. Zweimal genügt ein Klick zum Verschieben. Sie sagt ehrlich, wie oft schon verschoben wurde, und immer „Kommt spätestens beim Ausschalten“
+- Beim dritten Mal öffnet „Später“ eine Warnkarte: ein konkreter Satz, was passieren kann, seit wann die Lücke bekannt ist und ob sie ausgenutzt wird. Erst der Haken macht „Trotzdem verschieben“ frei, gefüllt bleibt „Jetzt neu starten“. Danach ist bis zum nächsten Morgen Ruhe, am Zahnrad bleibt ein Schild
+- Liegt eins bereit, fehlt „Nur ausschalten“, und ein Satz im Menü sagt warum. Ausnahme ist ein fast leerer Akku: Dann steht vorher da, dass der PC ohne Update ausschaltet
+- Im Spiel, im Vollbild, beim Vorführen und Teilen wartet die Meldung, bis es vorbei ist
+
+**Beim Neustart und danach**
+
+- Ein Ring um das ruhende Logo, darunter die Restzeit. Kein Knopf zum Abbrechen. Dauert es länger, steht genau das da. Was bei Stromausfall gilt, steht unter „Mehr anzeigen“
+- „Siehst du alles?“ zählt 15 Sekunden im Ring herunter, vorausgewählt ist „Nein, zurück“
+- Nach zwei Fehlstarts sagt eine Karte, was läuft, warum und was mit den Dateien ist. Der Code steht unter „Mehr anzeigen“
+
+**„Geht etwas nicht?“**
+
+- Zeitleiste mit einer Spalte je Tag: oben die Probleme mit Anzahl, unten alle Änderungen als Zeichen. Ein Strich zeigt, seit wann es nicht geht
+- Der Verdacht steht immer in Worten („Starker Verdacht“, „Möglich“, „Kaum Verdacht“) und mit Begründung. „Gefunden“ heißt es erst nach dem Ausprobieren
+- Beim Ausprobieren ist jede Änderung eine Kachel: „Aktiv“, „Zurückgesetzt“ mit gestricheltem Rand, „Scheidet aus“ blass mit Haken
+- Das Rettungssystem zeigt dieselbe Zeitleiste, immer dunkel und mit den Pfeiltasten bedienbar. Einen einzelnen Treiber nimmt man dort nur nach Fehlstarts ohne Anmeldung zurück
+
+### VPN
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [vpn-ausprobieren.html](entwuerfe/2027-01-02/vpn-ausprobieren.html).
+
+- **Farbe:** Grün vom Netzwerk `#1f9d76`, gefüllte Knöpfe `#17805f`. Das Zeichen ist ein Schlüssel. Jede Verbindung hat ihr eigenes Symbol mit eigener Farbe, daneben Name, Art und Server
+- **Wegbild:** Links der PC, in der Mitte der Schlüssel, rechts die Ziele. Dick und grün geht durchs VPN, dünn und grau direkt. Darunter sagt ein Satz dasselbe in Worten. Es steht überall, wo man wählt, was hindurchgeht
+- **Kontrollzentrum:** Der Kreis der Kachel schaltet das zuletzt benutzte VPN, der Pfeil öffnet die Liste in derselben Fläche. Unter der Liste steht für die gewählte Verbindung „Alles“ oder „Nur Firma“. Das geht auch, während sie läuft, und jede Verbindung merkt sich ihre Wahl
+- **Wechseln:** Es läuft immer nur eine Verbindung. Schaltet man eine andere ein, trennt sich erst die alte, dann dreht sich am Schlüssel der neuen ein kleiner Bogen
+- **Fachwörter** wie „Full Tunnel“, „Split Tunnel“ und „Split DNS“ stehen nur klein und grau rechts neben der Überschrift
+- **Vorgegeben:** Legt die Firma etwas fest, steht dort ein Schloss mit „Von der Firma festgelegt“. Die Auswahl bleibt zu sehen, ist aber grau
+- **In der Leiste** steht der Schlüssel nur, solange ein VPN an ist oder etwas nicht stimmt. Verbinden, Fehler und Anhalten haben je ein eigenes kleines Zeichen daran, nie nur eine Farbe
+- **Hinzufügen:** Datei, Code oder von Hand. Vor dem Speichern kommt immer eine Zusammenfassung. Schlüssel und Kennwörter sind überall nur Punkte. Was NyuOS aus einer Datei nicht übernimmt, steht als neutraler Hinweis mit Infozeichen da
+- **Interne Namen:** Jede Domain ist eine Zeile mit Schalter. „Testen“ zeigt die Adresse und darunter, wer gefragt wurde und auf welchem Weg
+- **Von selbst in fremden WLANs** gilt nur für eine Verbindung. Nimmt eine zweite es der ersten weg, steht kurz „Gilt jetzt für „Firma“ statt „Zuhause““ mit „Rückgängig“ da
+- **Keine Antwort** ist orange, **abgebrochen** ist rot. Ist das Internet angehalten, sagen es Pille, Kachel und Leiste zugleich. „Jetzt“ ist gefüllt, „Ohne VPN weiter“ steht daneben
+- **Die Pille** hält mindestens 12 Abstand zum Titel der Seite darunter
+
+### Verschlüsselte Laufwerke
+
+Freigegeben am 2.1.2027, noch nicht gebaut.
+
+- **Farbe:** Violett `#7a48dd`, Zeichen ist ein Schloss. Grün heißt verschlüsselt oder offen, Orange gesperrt, das Wort steht immer dabei
+- **Im Alltag merkt man nichts:** Der PC startet bis zur gewohnten Anmeldung. Eine PIN beim Start gibt es nur freiwillig in den Einstellungen, ab Werk ist sie aus. Ohne Sicherheitschip kommt das Kennwort gleich beim Start und meldet auch an. Es bleibt bei einer Eingabe
+- **Nachfrage:** Hat sich am Start etwas geändert, steht dort „Kurz bestätigen“: ein Satz mit dem Grund und ein Feld für die gewohnte PIN. Danach ist man angemeldet
+- **Wiederherstellen** kommt nur bei neuem oder leerem Chip und nach zu vielen Fehlern. Links groß das Kamerabild mit Rahmen, es erkennt den QR-Code und geht von selbst weiter. Rechts stehen „USB-Stick anstecken“ und „Wörter eintippen“. Ohne Kamera steht der Stick groß links, und rechts steht „Keine Kamera gefunden“
+- **Kamerabild:** Unten ein Satz, was zu tun ist, oben links „Kamera an, das Bild bleibt hier“. Erkannt heißt grüner Rahmen und Haken
+- **Acht Wörter statt Ziffern:** Felder mit Nummern, vier je Reihe. Nach drei Buchstaben ergänzt sich ein eindeutiges Wort, der ergänzte Teil ist markiert. Was es nicht gibt, wird sofort rot
+- **Ablegen:** Oben die Wörter mit dem QR-Code, darunter sechs Karten: Handy, Passwort-App, USB-Stick, NAS, Drucken, Abschreiben. Eine erledigte Karte hat einen grünen Haken, den Ort und das Datum. Überall entsteht dasselbe Bild: QR-Code, darunter die acht Wörter. Auf dem Laufwerk, das er öffnen soll, lässt er sich nicht ablegen, und der Grund steht da
+- **Jetzt ausprobieren:** Danach scannt man einmal. Ohne Kamera gehen der Stick oder zwei Wörter
+- **Fortschritt:** Balken, Restzeit in Worten, Prozent und „Pause“ in der Zeile des Laufwerks. Angehalten ist der Balken grau
+- **Ausschalten** fragt nach. Gefüllt und rot ist „Ausschalten“, links steht „Nicht ausschalten“
+- **BitLocker-Laufwerke in „Dateien“:** graues Zeichen mit orangem Schloss. Kennwort und Schlüssel stehen zum Umschalten nebeneinander, die 48 Ziffern in acht Gruppen, jede wird beim Tippen geprüft. Offen hat das Laufwerk einen grünen Streifen mit „Nur lesen“
+
+### Bildschirmschoner
+
+Freigegeben am 2.1.2027, noch nicht gebaut.
+
+- Einstellungen › Sperrbildschirm › Bildschirmschoner, ab Werk aus. Die Farbe ist die von „Aussehen“
+- Fünf Arten als Karten, jede zeigt klein genau das, was später läuft: Fotos, Uhr, Hintergrund, Musik, Schwarz
+- Beide Zeiten liegen auf einem Balken mit zwei Griffen: hell ist Arbeit, farbig der Bildschirmschoner, dunkel der ausgeschaltete Bildschirm. Ein Griff schiebt den anderen vor sich her
+- **Fotos:** Quelle wie bei den Foto-Widgets, der Hinweis „Wer vorbeigeht, sieht diese Bilder“ steht daneben. Übergang 2 Sekunden, Hochkantbilder zu zweit, kein Motiv wird angeschnitten
+- **Hintergrund** läuft wie draußen oder als Zeitraffer. Ohne Musik kommt statt des Visualizers die Uhr
+- Start auch über eine Ecke: Die Maus muss dort 0,7 Sekunden bleiben, ein Streifen reicht nicht
+- Jede Taste und jeder Klick beendet, danach kommt das Anmelden. Wer das abschaltet, liest „Jeder kann danach an deinen PC“. Bei Filmen, Spielen und Präsentationen wartet er
+- **OLED schonen** ist an, sobald NyuOS einen OLED erkennt. Es heißt „verringert Einbrennen“, nie „verhindert“
+- Mit OLED-Schonung ist der Grund echtes Schwarz. Fotos, Uhr, Cover und Titel wandern gleichmäßig über die Fläche, nach 10 Minuten wird alles noch einmal dunkler. Cover und Titel wandern zusammen, der Titel steht immer darunter
+- **Schwarz** zeigt nur alle fünf Minuten kurz die Uhr, jedes Mal woanders
+- Im Alltag: Bild um 1 bis 2 Punkte verschieben, Leiste nach einer Minute Ruhe abdunkeln, auf Wunsch ausblenden. Die Pflege macht der Bildschirm selbst, NyuOS nimmt ihm dafür nie den Strom
+- Zwei kleine Bildschirme zeigen die Belastung mit und ohne. Solange sie gerechnet und nicht gemessen ist, steht „Rechenbeispiel“ dabei
 
 ### Zusatzfunktionen in den Einstellungen
 
@@ -479,6 +683,65 @@ Entwurf vom 31.12.2026: `dateien-vorschau*.png`. Freigegeben am 31.12.2026.
 - Der Dateityp hat eine feste Farbe: Word und Texte mit Seiten blau, Tabellen grün, Folien orange, reiner Text grau. In der Spalte „Art“ steht der Name, den man kennt: Word, Excel, PowerPoint, Markdown, PDF
 - Geht keine Vorschau, stehen das Symbol und in einem Satz der Grund da: zu groß, beschädigt, Kennwort oder altes Format
 
+### Vergleichen
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [vergleichen-ausprobieren.html](entwuerfe/2027-01-02/vergleichen-ausprobieren.html).
+
+**Farben und Zeichen**
+
+| Was | Zeichen | Fläche | Schrift hell | Schrift dunkel |
+| --- | --- | --- | --- | --- |
+| Nur links | Zwei Felder, links gefüllt | `#c8577f` | `#b8456f` | `#f29ab8` |
+| Nur rechts | Zwei Felder, rechts gefüllt | `#1f9d8a` | `#157f70` | `#6fd3c0` |
+| Geändert | Stift | `#e0a030` | `#a8690c` | `#f0b95c` |
+| Links oder rechts neuer | Uhr | `#e0a030` | `#a8690c` | `#f0b95c` |
+
+- Programm in Indigo: Symbol `#7f90ea` nach `#4a59b5`, gefüllte Knöpfe `#4a59b5`, dunkel `#5b6bd0`
+- Geänderte Stellen haben 13 % der Flächenfarbe, die gewählte 23 %. Geänderte Wörter haben 42 %, Ecken 4 und einen Strich von 2 darunter. Farbe steht nie allein, immer mit Zeichen oder Wort
+
+**Fenster**
+
+- Einstieg 780 × 766 neben „Dateien“, im Vergleich 1590 × 972. Es wächst in 600 ms
+- Zwei Ablageflächen, 204 hoch, Ecken 18, innen ein gestrichelter Rand. Ziehen, anklicken oder in „Dateien“ zwei Dinge markieren und Rechtsklick „Vergleichen“. Darunter „Zuletzt verglichen“, vier Zeilen zu 56
+- Werkzeugzeile 66 hoch, Namen der beiden Seiten 58, Statuszeile 42
+- „3 von 7“ mit Pfeilen steht immer oben rechts, 210 breit, auch mit Alt und Pfeil hoch oder runter. Nach dem letzten geht es vorn weiter
+- „Mehr“ enthält „Byte für Byte“. Das kommt nie von selbst
+
+**Text**
+
+- Zeilen 28 hoch, Schrift UwU Console 15,5. Zwischen den Seiten liegen 92 Punkte mit geschwungenen Bändern und Knöpfen von 28 zum Übernehmen. Die Übersicht am Rand ist 34 breit
+- Beide Seiten rollen so mit, dass dieselbe Stelle auf gleicher Höhe steht. Beide lassen sich beschreiben, gespeichert wird je Seite
+- „Untereinander“ zeigt erst links, dann rechts, mit „Links nehmen“ und „Rechts nehmen“
+- „Leerzeichen egal“ und „Groß/Klein egal“ zählen sofort neu
+
+**Ordner und ZIP**
+
+- Ein gemeinsamer Baum, Zeilen 40. Der Zustand steht in der Mitte, 148 × 28, links und rechts davon Größe und Zeit. Die neuere Zeit ist fett
+- „Größe und Zeit“ oder „Inhalt“. Gleiches lässt sich ausblenden, Doppelklick öffnet die Datei, Zurück führt an dieselbe Stelle
+- „Abgleichen“ zeigt erst die Liste, 1040 breit, Zeilen 46. Es löscht nie, warnt in Orange vor neueren Fassungen und lässt sich rückgängig machen
+
+**Bilder**
+
+- „Schieber“, „Nebeneinander“ und „Unterschiede“. Der Griff ist 42 groß, der Strich 3 breit
+- Unterschiede leuchten auf dem abgedunkelten grauen Bild und haben einen weißen Rahmen. Die Empfindlichkeit steht ab Werk auf 60 %
+
+**PDF, Word und Präsentationen**
+
+- Drei Spalten: Übersicht 166, Seiten, „Was ist anders“ 342. Kleine Seiten in der Übersicht sind 104 breit, darunter Zeichen und Seitenzahl
+- Geöffnet wird mit der ganzen Breite: beide Seiten samt Rand passen, das ist 100 %. Quer gerollt wird erst beim Vergrößern
+- Seiten liegen 22 auseinander und bleiben im Dunkeln weiß. Erst werden Seiten einander zugeordnet, dann Absätze, dann Wörter. Fehlt eine Seite, bleibt gegenüber ein leerer Platz mit Rand und Satz
+- „Was ist anders“ sagt es in Worten: „590 Euro“, Pfeil, „640 Euro“. Ein Klick führt hin
+- „Seiten“, „Nur Text“ und „Übereinander“. Scans ohne Text werden als Bild verglichen, das steht in der Statuszeile, „Nur Text“ fehlt dann
+
+**Andere Arten**
+
+- **Tabellen:** Zelle für Zelle, Zeilen 40. Eingefügte Zeilen bekommen gegenüber „Zeile fehlt hier“
+- **Musik:** Angaben und Länge, Zeilen 54. Darunter steht, dass der Klang nicht verglichen wird
+- **Unbekannt:** ein Satz, ob der Inhalt gleich ist, und ein Knopf zu den Bytes
+- **Bytes:** 16 je Zeile, dahinter die lesbaren Zeichen. Unten steht die Stelle
+
+**Rollbalken:** 12 breit, der Griff 6 mit runden Enden, ohne Pfeile und ohne Spur
+
 ### Erweiterte Firewall
 
 Entwurf vom 30.12.2026: `firewall*.png`, Teil des Admin Centers. Freigegeben am 31.12.2026.
@@ -569,6 +832,20 @@ Eigene Bilder liegen im Ordner „Bilder\Wallpaper“ des Benutzers und erschein
 - Tropfen an der Scheibe laufen herunter, kleben bleiben nur kleine.
 - Schnee liegt als geschlossene Decke auf Flächen, mit Kappen auf Büschen. Straßen und Wasser bleiben frei. Nie als verstreute Flecken.
 - Bei Regen stehen flache Pfützen mit weichem Rand auf ebenen Flächen, in der Ferne schmaler. Danach trocknen sie langsam.
+
+### Hintergrund nach Wetter
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [hintergrund-wetter-ausprobieren.html](entwuerfe/2027-01-02/hintergrund-wetter-ausprobieren.html).
+
+- Einstellungen › Hintergrund › Wetter, ab Werk aus. Die Farbe ist die von „Aussehen“. Links stehen die lebende Vorschau, Tageszeit, Bild und Region, rechts je Wetter eine Zeile mit Effekt und Stärke. Ein Klick auf die Zeile zeigt das Wetter sofort
+- An der Region steht, was der Wetterdienst erfährt: die Gegend auf etwa 10 km und die IP-Adresse. „Mehr anzeigen“ nennt die gerundeten Zahlen
+- „Jetzt ansehen“ räumt das Fenster weg und legt unten eine Glasleiste mit sieben Wettern und vier Tageszeiten auf den Schreibtisch. „Noch einmal“ zeigt dasselbe Wetter anders
+- **Klar** ist ab Werk das unveränderte Bild. Zur Wahl stehen „Sanftes Licht“, das sich über Minuten ändert, und „Glitzern“ nur auf dem Wasser
+- **Regen** hat fünf Fassungen: feiner Landregen, dicke Tropfen, Regen mit Wind, kräftiger Schauer, letzte Tropfen. In jeder wechseln Größe, Dichte, Wind und Wolken. Alles geht in 2,6 Sekunden weich über, neue Wolken blenden ein
+- **An der Scheibe:** Kleine Tropfen sitzen und wachsen. Nur wenige schwere laufen zugleich, ruckelnd, nehmen andere mit und hinterlassen Reste. Danach trocknet es in etwa 20 Sekunden
+- **Schnee und Pfützen** folgen einer Karte je Bild. Die Decke wächst in etwa 20 Sekunden und taut schneller, Pfützen trocknen langsamer
+- **Gewitter** ist nur ein ferner Schein in den Wolken: gut eine Sekunde heller, drei Sekunden dunkler, etwa alle 15 Sekunden. Nie ein Blitz, nie ein Blinken
+- Ein Bild ohne Himmel bekommt Licht, Tropfen und Nebel, aber keine Wolken. Das steht in der Leiste
 
 ## Konsole
 
