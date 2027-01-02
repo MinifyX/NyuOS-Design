@@ -357,6 +357,17 @@ Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/widgets*.png`, zum Ausprobieren `e
 - Rechts klappt „Widgets“ auf: erst die vom PC, dann die aus Home Assistant. Rechtsklick auf eine Karte ändert Größe und Sperrbildschirm
 - Verläufe haben eine Farbe und nennen den Wert unter der Maus
 
+### Bildschirm teilen
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/bildschirm-teilen*.png`, zum Anklicken `bildschirm-teilen-ausprobieren.html`.
+
+- Petrol `#1a7f95`. Der Einstieg ist eine breite Kachel im Kontrollzentrum, die Liste öffnet in derselben Fläche. Gesucht wird nur, solange sie offen ist
+- Vor dem Teilen zeigt ein gezeichneter Fernseher, was dort zu sehen sein wird: ganzer Bildschirm, ein Fenster oder ein zweiter Bildschirm
+- Was privat ist, trägt ein geschlossenes Auge und „Siehst nur du“ und fehlt auch in der Vorschau
+- Solange geteilt wird, steht das Gerät als Pille neben der Uhr, ein Klick auf das Kreuz beendet
+- Ein unverschlüsseltes Gerät sagt das in der Liste und noch einmal vor dem Teilen
+- Reißt die Verbindung ab, kommt oben eine Pille mit Countdown, „Jetzt“ und „Beenden“. Der Fehlercode steht unter „Mehr anzeigen“
+
 ### Zusatzfunktionen in den Einstellungen
 
 Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/zusatzfunktionen*.png`, zum Ausprobieren `entwuerfe/2026-12-30/neue-apps-ausprobieren.html#zusatz`. Freigegeben am 31.12.2026.
