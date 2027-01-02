@@ -160,7 +160,7 @@ Zu sehen in `entwuerfe/2026-12-29/tiefe.png`, `dunkel.png` und `entwuerfe/2026-1
 
 ### Symbole in der Leiste
 
-Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [leiste-ausprobieren.html](entwuerfe/2027-01-02/leiste-ausprobieren.html). Maße bei 1920 × 1080. Bewegungen mit `--ease`. Heute ist die Leiste 50 hoch, mit diesem Entwurf wird „Normal“ 56.
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/leiste*.png`, zum Ausprobieren: [leiste-ausprobieren.html](entwuerfe/2027-01-02/leiste-ausprobieren.html). Maße bei 1920 × 1080. Bewegungen mit `--ease`. Heute ist die Leiste 50 hoch, mit diesem Entwurf wird „Normal“ 56.
 
 - **Symbol:** Feld 54 × 56, Zeichen 36 groß, 6 von oben. Das Feld reagiert bis zum Bildschirmrand
 - **Strich darunter:** 4 hoch. Offen 5 breit, vorn 18, „will etwas“ 18 und orange. Er wird zum Fortschrittsbalken, es gibt keinen zweiten
@@ -259,7 +259,7 @@ Ab Werk bleibt es bei Leiste und Milchglas, beides lässt sich einzeln umstellen
 
 ### Symbole auf dem Schreibtisch
 
-Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [schreibtisch-symbole-ausprobieren.html](entwuerfe/2027-01-02/schreibtisch-symbole-ausprobieren.html).
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/schreibtisch-symbole*.png`, zum Ausprobieren: [schreibtisch-symbole-ausprobieren.html](entwuerfe/2027-01-02/schreibtisch-symbole-ausprobieren.html).
 
 **Grundsatz:** Sortieren, Stapel und Bereiche ändern nur, was man sieht. Keine Datei wandert von selbst in einen anderen Ordner.
 
@@ -270,7 +270,7 @@ Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [schreibtisch-symb
 - **Raster:** unabhängig von der Größe. Abstand 0 bis 60, ab Werk 10. Im Menü Eng 2, Mittel 10, Weit 30. Unter „Mehr“ waagerecht und senkrecht einzeln. Beim Ändern ist das Raster 1,1 s lang zu sehen
 - **Platz für ein Symbol:** bei Größe 54 und Abstand 10 sind es 116 × 110. Er wird nie schmaler als 66 und nie niedriger als 34, und die ganze Fläche lässt sich anklicken
 - **Nie übereinander:** Wird es enger, kürzt das System erst den Namen. Der ganze steht unter dem Zeiger und bei Fokus. Was nicht mehr passt, rutscht auf den nächsten freien Platz und kehrt zurück, sobald wieder Platz ist. Reicht auch das nicht, rückt alles enger zusammen, zuletzt werden die Symbole kleiner
-- **Name:** unten in zwei Zeilen, unter Größe 36 oder bei sehr engem Abstand in einer. Auf Wunsch rechts daneben wie in einer Liste
+- **Name:** unten in zwei Zeilen, unter Größe 36 oder bei sehr engem Abstand in einer. Auf Wunsch rechts daneben wie in einer Liste. Gekürzt wird nur so weit, wie Nachbar, Rand oder Bereich es verlangen, immer mit „…“ und wenn möglich mit Endung: „Mietang….pdf“
 - **Lesbar auf jedem Bild:** Schriftfarbe richtet sich nach der Helligkeit genau hinter dem Namen. Ist sie dort unruhig, kommt eine leichte Fläche dahinter. Im Entwurf gemessen: mindestens 5,6 zu 1 auf beiden Fotos, hell und dunkel
 - **Ausblenden:** alle, einzelne, beim Teilen oder nach einer Weile. Doppelklick auf eine leere Stelle ist ab Werk aus. Solange alles weg ist, steht neben der Uhr „Symbole zeigen“
 - **Stapel:** je Art einer, die obersten drei liegen leicht gedreht (9°) übereinander, oben rechts die Anzahl. Ein Klick öffnet daneben eine Glasfläche mit höchstens vier Spalten
@@ -447,7 +447,7 @@ Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/widgets*.png`, zum Ausprobieren `e
 
 ### Foto-Widgets
 
-Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [foto-widgets-ausprobieren.html](entwuerfe/2027-01-02/foto-widgets-ausprobieren.html). Sie gehören zu „Fotos“ und liegen auf demselben Raster wie alle Widgets.
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/foto-widgets*.png`, zum Ausprobieren: [foto-widgets-ausprobieren.html](entwuerfe/2027-01-02/foto-widgets-ausprobieren.html). Sie gehören zu „Fotos“ und liegen auf demselben Raster wie alle Widgets.
 
 - **Stile:** Ganzes Bild, Sofortbild, Kreis, Collage, Stapel, dazu „Heute vor einem Jahr“. Ecken 24, beim Sofortbild und bei den Karten im Stapel 16
 - **Größen** in Feldern, Breite mal Höhe: Klein 1 × 1, Mittel 2 × 2, Groß 3 × 3, Breit 2 × 1, Quer 3 × 2, Hoch 2 × 3. Den Kreis gibt es nur in Klein, Mittel und Groß, das Sofortbild nicht in Breit. Was nicht geht, ist blass und nicht weg
@@ -490,7 +490,7 @@ Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [handy-ausprobiere
 
 ### Updates
 
-Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [updates-ausprobieren.html](entwuerfe/2027-01-02/updates-ausprobieren.html).
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/updates*.png`, zum Ausprobieren: [updates-ausprobieren.html](entwuerfe/2027-01-02/updates-ausprobieren.html).
 
 - **Farbe:** Petrol `#12868f`, gefüllte Knöpfe `#0f7680`. Sicherheit hat ein Schild, in Meldungen auf Orange `#c9731a`, nie auf Rot
 - **Zustand oben:** eine große Karte mit Symbol im Ring, einem Wort („Alles aktuell“, „Lädt“, „Bereit zum Neustart“), einem Satz und einem Knopf. Der Ring zeigt den Fortschritt
@@ -524,7 +524,7 @@ Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [updates-ausprobie
 
 ### VPN
 
-Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [vpn-ausprobieren.html](entwuerfe/2027-01-02/vpn-ausprobieren.html).
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/vpn*.png`, zum Ausprobieren: [vpn-ausprobieren.html](entwuerfe/2027-01-02/vpn-ausprobieren.html).
 
 - **Farbe:** Grün vom Netzwerk `#1f9d76`, gefüllte Knöpfe `#17805f`. Das Zeichen ist ein Schlüssel. Jede Verbindung hat ihr eigenes Symbol mit eigener Farbe, daneben Name, Art und Server
 - **Wegbild:** Links der PC, in der Mitte der Schlüssel, rechts die Ziele. Dick und grün geht durchs VPN, dünn und grau direkt. Darunter sagt ein Satz dasselbe in Worten. Es steht überall, wo man wählt, was hindurchgeht
@@ -541,7 +541,7 @@ Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [vpn-ausprobieren.
 
 ### Verschlüsselte Laufwerke
 
-Freigegeben am 2.1.2027, noch nicht gebaut.
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/verschluesselung*.png`, zum Ausprobieren: [verschluesselung-ausprobieren.html](entwuerfe/2027-01-02/verschluesselung-ausprobieren.html).
 
 - **Farbe:** Violett `#7a48dd`, Zeichen ist ein Schloss. Grün heißt verschlüsselt oder offen, Orange gesperrt, das Wort steht immer dabei
 - **Im Alltag merkt man nichts:** Der PC startet bis zur gewohnten Anmeldung. Eine PIN beim Start gibt es nur freiwillig in den Einstellungen, ab Werk ist sie aus. Ohne Sicherheitschip kommt das Kennwort gleich beim Start und meldet auch an. Es bleibt bei einer Eingabe
@@ -557,7 +557,7 @@ Freigegeben am 2.1.2027, noch nicht gebaut.
 
 ### Bildschirmschoner
 
-Freigegeben am 2.1.2027, noch nicht gebaut.
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/bildschirmschoner*.png`, zum Ausprobieren: [bildschirmschoner-ausprobieren.html](entwuerfe/2027-01-02/bildschirmschoner-ausprobieren.html).
 
 - Einstellungen › Sperrbildschirm › Bildschirmschoner, ab Werk aus. Die Farbe ist die von „Aussehen“
 - Fünf Arten als Karten, jede zeigt klein genau das, was später läuft: Fotos, Uhr, Hintergrund, Musik, Schwarz
@@ -599,13 +599,26 @@ Vom 31.12.2026: `entwuerfe/2026-12-31/cove*.png`, klickbar `cove-ausprobieren.ht
 Entwurf vom 31.12.2026: `entwuerfe/2026-12-31/verbindungen*.png`, klickbar `verbindungen-ausprobieren.html`. Die Bildschirme gefallen Mini, SSH wird noch gezeigt.
 
 - **Server über SSH** sind Karten wie alle anderen, mit dunkler Konsole als Bild. Daneben lassen sich Dateien, Tunnel und Befehle einblenden
-- **Wer dort schon angemeldet ist,** wählt mit zwei großen Karten „Übernehmen“ oder „Gleichzeitig“. Mehrere Bildschirme stehen als drei kleine Zeichnungen zur Wahl: Passend, Einzeln, Alle
+- **Wer dort schon angemeldet ist,** wählt mit zwei großen Karten „Übernehmen“ oder „Gleichzeitig“. Hat der andere PC mehrere Bildschirme, stehen sie als drei kleine Zeichnungen zur Wahl: Passend, Einzeln, Alle. Deine eigenen wählst du wie unter „Eigene Bildschirme für eine Verbindung“
 - **Hilfe** trennt „Im selben Netz“ (kurzer Code) und „Übers Internet“ (Einladung und Antwort). Dass es direkt und ohne Server geht und wo das scheitert, steht darunter
 - **Farbe:** Blau `#3d6fc4`. Verbindungen sind Karten mit dem letzten Bild, darunter Name, Adresse und ein Punkt für den Zustand
 - Offene Verbindungen sind Tabs in der Titelleiste und lassen sich als eigenes Fenster herausziehen. Ist keine offen, steht dort nur der gewöhnliche Titel
 - Was drüben mitlesen oder mithören kann (Ordner, Mikrofon, Kamera), steht orange über dem Bild, solange es offen ist
 - Reißt die Verbindung ab, wird das letzte Bild grau und eine Karte zählt bis zum nächsten Versuch
 - Ein geänderter Ausweis ist eine rote Frage, der sichere Knopf ist der gefüllte. Zahlen dazu stehen erst unter „Mehr anzeigen“
+
+#### Eigene Bildschirme für eine Verbindung
+
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/verbindungen-bildschirme*.png`, zum Ausprobieren: [verbindungen-bildschirme-ausprobieren.html](entwuerfe/2027-01-02/verbindungen-bildschirme-ausprobieren.html).
+
+- **Auswahl beim Anmelden:** Die eigenen Bildschirme stehen gezeichnet auf einem Tisch, in echter Anordnung und Größe, auch hochkant. Ein Klick nimmt einen dazu oder heraus. Gewählte zeigen den anderen PC und haben einen blauen Rahmen, auf den übrigen steht „Bleibt bei dir“
+- **Schnellwahl:** „Dieser“, „Alle“ und „Auswählen“. Darunter sagt ein Satz dasselbe in Worten: „Auf 1 und 2, 3 bleibt bei dir“. Einer bleibt immer gewählt
+- **Hauptbildschirm:** Ab zwei gewählten steht unter jedem ein Stern zum Umstellen
+- **„Erkennen“** zeigt 2,6 Sekunden lang die Nummern, in der Zeichnung und auf dem Bildschirm selbst
+- **Merken** gilt je Verbindung und lässt sich abschalten. Wer abbricht, ändert nichts
+- **Nur ein Bildschirm angeschlossen:** Die Auswahl fehlt ganz, es bleibt das kleine Anmeldefenster
+- **Während es läuft:** „Bildschirme“ in der Leiste oben öffnet dieselbe Auswahl, „Umstellen“ übernimmt sie. Drüben bleibt alles offen. Die Leiste zieht sich im Vollbild nach 4,5 Sekunden zurück
+- **Abgezogen:** Die Fenster rücken auf einen anderen gewählten Bildschirm, oben steht, wohin. Beim Anstecken kommen sie zurück
 
 ### Spark (früher Ideenfläche)
 
@@ -685,7 +698,7 @@ Entwurf vom 31.12.2026: `dateien-vorschau*.png`. Freigegeben am 31.12.2026.
 
 ### Vergleichen
 
-Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [vergleichen-ausprobieren.html](entwuerfe/2027-01-02/vergleichen-ausprobieren.html).
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/vergleichen*.png`, zum Ausprobieren: [vergleichen-ausprobieren.html](entwuerfe/2027-01-02/vergleichen-ausprobieren.html).
 
 **Farben und Zeichen**
 
@@ -825,7 +838,7 @@ Eigene Bilder liegen im Ordner „Bilder\Wallpaper“ des Benutzers und erschein
 
 **Echte Fotos statt KI-Bilder (Mini, 02.01.2027):** Motive für Feiertage und neue Hintergründe sind Fotos von echten Menschen, mit freier Lizenz (CC0, gemeinfrei, CC BY, CC BY-SA) oder selbst aufgenommen. Name, Lizenz und Quelle stehen beim Bild, erkennbare Leute und Marken sind nicht darauf. Auch gezeichnete Landschaften nehmen wir nicht, sie wirken comichaft. Ausnahme: fehlende Tageszeiten unserer eigenen Orte, aus den eigenen Aufnahmen gerechnet. Das ist freigegeben.
 
-**Wetter und andere Effekte auf Fotos** (freigegeben am 02.01.2027, noch nicht gebaut, zum Anklicken: `entwuerfe/2027-01-02/hintergrund-wetter-ausprobieren.html`):
+**Wetter und andere Effekte auf Fotos** (Einzelheiten unter „Hintergrund nach Wetter“):
 
 - Lieber zu wenig als zu viel. Scheint die Sonne, bleibt das Bild, wie es ist, ohne Strahlen.
 - Die Größe richtet sich nach der Entfernung. Auf einem fernen Meer sieht man keine einzelnen Tropfen.
@@ -835,7 +848,7 @@ Eigene Bilder liegen im Ordner „Bilder\Wallpaper“ des Benutzers und erschein
 
 ### Hintergrund nach Wetter
 
-Freigegeben am 2.1.2027, noch nicht gebaut. Zum Ausprobieren: [hintergrund-wetter-ausprobieren.html](entwuerfe/2027-01-02/hintergrund-wetter-ausprobieren.html).
+Freigegeben am 2.1.2027, noch nicht gebaut. Bilder: `entwuerfe/2027-01-02/hintergrund-wetter*.png`, zum Ausprobieren: [hintergrund-wetter-ausprobieren.html](entwuerfe/2027-01-02/hintergrund-wetter-ausprobieren.html).
 
 - Einstellungen › Hintergrund › Wetter, ab Werk aus. Die Farbe ist die von „Aussehen“. Links stehen die lebende Vorschau, Tageszeit, Bild und Region, rechts je Wetter eine Zeile mit Effekt und Stärke. Ein Klick auf die Zeile zeigt das Wetter sofort
 - An der Region steht, was der Wetterdienst erfährt: die Gegend auf etwa 10 km und die IP-Adresse. „Mehr anzeigen“ nennt die gerundeten Zahlen
