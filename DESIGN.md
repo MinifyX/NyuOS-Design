@@ -560,6 +560,15 @@ Eigene Bilder liegen im Ordner „Bilder\Wallpaper“ des Benutzers und erschein
 - Umbenannt wird direkt am Namen, mit dem Stift oder F2. Bilder von NyuOS haben keinen Stift.
 - Das Sperrbild folgt dem Schreibtisch oder bekommt ein eigenes Bild aus derselben Auswahl.
 
+**Echte Fotos statt KI-Bilder (Mini, 02.01.2027):** Motive für Feiertage und neue Hintergründe sind Fotos von echten Menschen, mit freier Lizenz (CC0, gemeinfrei, CC BY, CC BY-SA) oder selbst aufgenommen. Name, Lizenz und Quelle stehen beim Bild, erkennbare Leute und Marken sind nicht darauf. Auch gezeichnete Landschaften nehmen wir nicht, sie wirken comichaft. Ausnahme: fehlende Tageszeiten unserer eigenen Orte, aus den eigenen Aufnahmen gerechnet. Das ist freigegeben.
+
+**Wetter und andere Effekte auf Fotos:**
+
+- Lieber zu wenig als zu viel. Scheint die Sonne, bleibt das Bild, wie es ist, ohne Strahlen.
+- Die Größe richtet sich nach der Entfernung. Auf einem fernen Meer sieht man keine einzelnen Tropfen.
+- Tropfen an der Scheibe laufen herunter, kleben bleiben nur kleine.
+- Schnee liegt als geschlossene Decke auf Flächen, mit Kappen auf Büschen. Straßen und Wasser bleiben frei. Nie als verstreute Flecken.
+
 ## Konsole
 
 Vier Farbschemata zur Wahl, dazu eigene Farben. Schriftgröße auch mit Strg und Mausrad, die Eingabemarke ist einstellbar. Jede Änderung ist sofort zu sehen.
@@ -679,6 +688,7 @@ Für Convertibles und Tablets, gewünscht am 29.12.2026, noch nicht gebaut.
 - Immer als ganzer Desktop im Format 16:9, gern als Seite zum Anklicken.
 - Mit den echten Symbolen der Programme, sonst mit gezeichneten. Nie Emojis oder Buchstaben als Symbol.
 - In Programmen trägt die Akzentfarbe, nicht der Regenbogen.
+- Fotos in Entwürfen sind echt. Gezeichnete Platzhalter für Urlaubsbilder oder Cover wirken flach.
 - In `entwuerfe` liegt je Thema nur die gültige Fassung. Kommt eine neue, wird die alte gelöscht.
 - Bedienung liegt neben dem, was man bearbeitet, nie darüber.
 
